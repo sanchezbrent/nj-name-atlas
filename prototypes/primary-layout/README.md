@@ -1,4 +1,4 @@
-# Primary layout prototype — checkpoint UI-1.9
+# Primary layout prototype — checkpoint UI-1.10
 
 This is the separate interface path toward the shared Atlas release. It does not
 modify the editorial branch, either published edition, a content checkpoint or an
@@ -44,9 +44,12 @@ review. GitHub stores the overlay/tooling and checks, not another content copy.
 - A map and a distinct selected-town preview instead of three competing columns.
 - A stronger selected-town outline using the existing halo/outline paths, keeping
   category fills, map geometry, zoom and selection logic unchanged.
-- The original hover preview below the map canvas, so its full text cannot cover
-  towns or nearby click targets. The map stays in place when that text changes;
-  devices without hover and printed pages omit this pointer-only preview area.
+- On desktops with hover, the original full hover preview temporarily uses the
+  selected-town panel's space beside the map. It stays in view as the map scrolls;
+  moving off the map restores the selected town without changing selection.
+  Keyboard focus keeps the selected-town controls available. Narrow pointer
+  layouts retain the preview below the map; devices without hover and printed
+  pages omit it. No preview can cover geography or move the map under the pointer.
 - A phone map bar containing the same county/statewide controls and town stepper.
   It stays visible while exploring the map, becomes ordinary scrolling content
   on short screens or when enlarged, and stays static in the town index.
@@ -173,8 +176,9 @@ separate. Design approval never marks the 564-by-two copy review complete.
 
 ## Checkpoint and remaining work
 
-UI-1.8 adds phone map navigation, retaining search/index result navigation, the finder,
-annotation refinements and prior checkpoints. Research, workbook exports and editorial
+UI-1.10 keeps desktop hover previews visible beside the map, retaining phone map
+navigation, search/index result navigation, the finder and prior checkpoints.
+Research, workbook exports and editorial
 remediation remain on their existing path. See
 [the recorded QA](../../project/PRIMARY_LAYOUT_PROTOTYPE.md) for actual checks and
 limits. Remaining milestones are user review of the prototype, a deliberately

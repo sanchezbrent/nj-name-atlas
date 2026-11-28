@@ -916,3 +916,67 @@ release/live readback. Provisional next work: 30–60 active minutes for another
 bounded UI adjustment, 2–4 hours for PERF-2, or 45–90 minutes for selected-source
 integration after inputs are ready; exclude waits. The existing publication
 standard and open editorial release gate remain unchanged.
+
+## Checkpoint UI-1.10 — visible desktop map previews
+
+Stage: bounded implementation and local QA complete; draft PR #7 records CI.
+UI-1.9 kept geography clear, but its preview below the tall map could fall outside
+the viewport. On desktops wider than 900px that report hover, the same original
+preview now temporarily occupies the selected-town card's column. Each card
+sticks independently within that column, so a second card cannot push a southern
+preview out of view. Moving off the map restores the selected-town card. Hover
+does not change the selected town, route, filters, story or map viewport.
+
+The wrapper is presentational. Narrow layouts and reading use display:contents,
+retaining the selected story's phone/reading position. Narrow pointer layouts
+keep a separate preview after the map; they do not receive the desktop visibility
+guarantee. Devices reporting no hover and print omit the preview. Print explicitly
+resets desktop stickiness. Keyboard-visible focus anywhere in the atlas, or focus
+inside the selected story, keeps that story available instead of substituting the
+hover card. Index and reading modes also retain the original selected story.
+
+This changes bounded markup and CSS only. There is no additional JavaScript,
+observer, listener, stored selection, dependency or content copy. The original
+preview node and complete text are moved once by the builder. Original runtime,
+data, styles, metadata/CSP, IDs and the six assets outside Primary retain their
+existing preservation contract; the approved UI-1.8 adapter bytes are unchanged.
+
+Validation:
+
+- 29 Python tests and 40 actual-adapter assertions pass. Compositions against
+  checkpoints 23/24 and main pass their selected source's project/script checks,
+  16 fake-storage notebook assertions and corpus guards (5,941 for each editorial
+  snapshot; 5,921 for main). Publishing files, baselines and the content pin stay
+  unchanged. Live main readback remains
+  `8b5597b728731cd6df4ee470caaedbe7041e1ffb`.
+- Native Montague/Wantage pointer entry leaves Lafayette selected at #town=1913.
+  With fonts settled, map document-top is 672.4765625px and height is 679px across
+  those previews. Their rectangles never intersect the map. Pointer exit restores
+  Lafayette; native click selects Wantage. Tab restores the selected panel and
+  focuses the original zoom control. Reading/return, index/map, zoom/native pan
+  and reset remain usable. Light/dark appearances were checked; no console errors
+  were sampled. No browser notes were inspected or changed.
+- Lower Township's southern preview at 960x500 is fully visible from y=16 to
+  241.890625px while the map remains separate. At 390x844, selected story, legend
+  and map retain their sequence; width is 390px with no horizontal overflow, all
+  564 paths remain, and the pointer preview is below the map. Native touch media,
+  enlarged text, assistive technology, print, every history/source path and
+  checkpoint-24 rendered acceptance are not certified by these sampled checks.
+
+| Identity | SHA-256 |
+| --- | --- |
+| Builder | `7b4e9b77d4e0a97b7ac7cf1839767a752a3201a98ef3676725968413fd228a2d` |
+| CSS | `f7004de39a2c31807f370e4e2cd2e7ae38323f50411a188726067a1970832777` |
+| Navigation, unchanged | `2fdf89043c1540703c26b5b50398fe6fded4ab96c8e33176df6fcf7634aeccce` |
+| Checkpoint 23 Primary | `32c29806990e59a46377ecc7ddb2e091d886454751340de555c052b5bc098ec9` |
+| Main-source Primary rehearsal | `cc622d31b89a9f8ba080f91c4606e54cb0009f7854de51f543fa5711774ac51b` |
+| Checkpoint 24 Primary rehearsal | `1530ea7899a6cd878befea7e20b57d1f8fd7fd11e8cdfb39127195722dd374d5` |
+
+Screenshot: `name-atlas-primary-review/ui-1.10-hover.png`, outside Git. Carry this
+UI-only checkpoint into PR #8 and verify composition without advancing PERF-2.
+Stop after this bounded refinement is recorded. Remaining milestones are design
+acceptance, PERF-2, deliberate selection of a completed editorial snapshot and
+combined acceptance, then separately authorized release/live readback. Provisional
+active work: 30–60 minutes for another bounded UI revision, 2–4 hours for PERF-2,
+or 45–90 minutes for selected-source integration after inputs are ready; exclude
+waits. Editorial progress and the existing open publication gate remain separate.
