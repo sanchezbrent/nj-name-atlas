@@ -239,7 +239,8 @@ def transform(source, css):
     require(map_view["inner"] < map_wrap["start"] < map_wrap["inner"] < map_hover["start"]
             < map_hover["end"] < map_wrap["close"] < map_wrap["end"] < map_view["close"]
             and map_hover["tag"] == "p", "Map preview container moved upstream.")
-    preview = ('<div class="layout-map-preview"><p class="layout-map-preview-hint">'
+    preview = ('<div class="layout-map-preview"><p class="layout-map-preview-label">Map preview</p>'
+               '<p class="layout-map-preview-hint">'
                'Hover over a town to preview its story.</p>' + doc.raw(map_hover) + '</div>')
     advanced = source[tour["start"]:explore["close"]]
     more = '<details id="layout-more" class="layout-more"><summary>More ways to explore</summary><div class="layout-more-body">\n' + browse_fields + '\n' + advanced + '\n</div></details>'
@@ -316,10 +317,15 @@ def reader_flow(source):
     story_markup = doc.raw(story)
     for start, end, replacement in sorted(story_edits, reverse=True):
         story_markup = story_markup[:start-story["start"]] + replacement + story_markup[end-story["start"]:]
-    # DOM and phone order: search, selected story, exposed legend, map. Desktop
-    # places the same story beside the map with explicit grid positions.
+    # Keep one preview and one selected story. The wrapper is a desktop side
+    # rail; display:contents retains their independent phone/reading positions.
+    preview = doc.one(cls="layout-map-preview")
+    require(map_panel["inner"] < preview["start"] < preview["end"] < map_panel["close"],
+            "Map preview moved before reader layout composition.")
+    rail = '<div class="layout-story-column">' + story_markup + "\n" + doc.raw(preview) + '</div>'
     edits = [(story["start"], story["end"], ""), (filters["start"], filters["end"], ""),
-             (map_panel["start"], map_panel["start"], story_markup + "\n" + doc.raw(filters) + "\n")]
+             (preview["start"], preview["end"], ""),
+             (map_panel["start"], map_panel["start"], rail + "\n" + doc.raw(filters) + "\n")]
     candidate = source
     for start, end, replacement in sorted(edits, reverse=True):
         candidate = candidate[:start] + replacement + candidate[end:]

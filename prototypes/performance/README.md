@@ -15,7 +15,7 @@ at the same origin under `/nj-name-atlas/young-explorers/`. Use a fresh preview
 origin; do not inspect existing notes. The default source remains checkpoint 23,
 `cbc5b9646a866ff03359f94877bc24a130b24d67`. `--source-ref` accepts a full immutable
 commit and validates that commit's own approved asset baseline. `--reader-layout`
-first composes the current Primary layout (UI-1.9); without it both original layouts are retained.
+first composes the current Primary layout (UI-1.10); without it both original layouts are retained.
 
 Only runtime operations change:
 

@@ -224,6 +224,7 @@
 }
 #nj-name-atlas.primary-layout-preview:not(.is-reading) .map-panel { grid-column: 1; grid-row: 3; }
 #nj-name-atlas.primary-layout-preview:not(.is-reading) .story { grid-column: 2; grid-row: 3; }
+#nj-name-atlas.primary-layout-preview .layout-story-column { display: contents; }
 #nj-name-atlas.primary-layout-preview .layout-map-heading h2 { font-size: 1.25rem; font-weight: 500; }
 #nj-name-atlas.primary-layout-preview .layout-map-heading p { display: none; }
 #nj-name-atlas.primary-layout-preview .map-browse-toolbar { margin-top: 10px; }
@@ -235,12 +236,26 @@
 #nj-name-atlas.primary-layout-preview .map-scope-controls button { min-height: 44px; min-width: 44px; padding: 8px 10px; border: 1px solid var(--soft-rule); border-radius: 6px; font-size: .875rem; line-height: 1.4; text-align: center; }
 #nj-name-atlas.primary-layout-preview .map-scope-controls button[aria-pressed="true"] { border-color: var(--layout-accent); background: var(--layout-accent-wash); color: var(--ink); }
 #nj-name-atlas.primary-layout-preview .map-wrap { max-width: 500px; margin: 0 auto; border-radius: 9px; }
-/* Keep the same hover content outside the geographic canvas. Growth below the
-   map must never move towns away from the pointer or cover nearby targets. */
-#nj-name-atlas.primary-layout-preview .layout-map-preview { max-width: 500px; min-height: 4rem; margin: 12px auto 0; padding-top: 12px; border-top: 1px solid var(--soft-rule); overflow-anchor: none; }
+/* One original preview in its own card. It never occupies geographic space or
+   changes the selected town. Narrow pointer layouts place it after the map. */
+#nj-name-atlas.primary-layout-preview .layout-map-preview { order: 1; width: 100%; max-width: 620px; min-height: 4rem; margin: 0 auto; padding: 20px; border: 1px solid var(--soft-rule); border-radius: 14px; background: var(--control); overflow-anchor: none; pointer-events: none; }
+#nj-name-atlas.primary-layout-preview .layout-map-preview-label { margin: 0 0 8px; color: var(--layout-accent); font-size: .875rem; font-weight: 500; }
 #nj-name-atlas.primary-layout-preview .layout-map-preview-hint { margin: 0; color: var(--secondary-ink); font-size: .875rem; line-height: 1.5; }
 #nj-name-atlas.primary-layout-preview .layout-map-preview:has(#atlas-map-hover:not([hidden])) .layout-map-preview-hint { display: none; }
 #nj-name-atlas.primary-layout-preview #atlas-map-hover { position: static; inset: auto; width: auto; max-width: none; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; pointer-events: none; }
+#nj-name-atlas.primary-layout-preview.is-reading .layout-map-preview,
+#nj-name-atlas.primary-layout-preview:has(#atlas-map-view[hidden]) .layout-map-preview { display: none; }
+@media (min-width: 901px) and (any-hover: hover) {
+  #nj-name-atlas.primary-layout-preview:not(.is-reading) .layout-story-column { display: block; position: relative; min-width: 0; grid-column: 2; grid-row: 3; align-self: stretch; }
+  #nj-name-atlas.primary-layout-preview:not(.is-reading) .layout-story-column > :is(.story, .layout-map-preview) { position: sticky; top: 16px; }
+  #nj-name-atlas.primary-layout-preview:not(.is-reading) .layout-map-preview:not(:has(#atlas-map-hover:not([hidden]))),
+  #nj-name-atlas.primary-layout-preview:has(:focus-visible) .layout-map-preview,
+  #nj-name-atlas.primary-layout-preview:not(.is-reading) .layout-story-column:has(.story:focus-within) .layout-map-preview { display: none; }
+  /* Only the hovered card is shown; no second card can push it off-screen.
+     Preserve keyboard focus and the width read by the original ResizeObserver.
+     display:none would change that width to zero and dismiss the hover. */
+  #nj-name-atlas.primary-layout-preview:not(.is-reading):not(:has(:focus-visible)):not(:has(#atlas-map-view[hidden])) .layout-story-column:not(:has(.story:focus-within)):has(#atlas-map-hover:not([hidden])) .story { position: absolute; top: 0; left: 0; width: 100%; visibility: hidden; pointer-events: none; }
+}
 @media (any-hover: none) {
   #nj-name-atlas.primary-layout-preview .layout-map-preview { display: none; }
 }
@@ -407,6 +422,8 @@
   #nj-name-atlas.primary-layout-preview .reader-context { display: none; }
   #nj-name-atlas.primary-layout-preview .layout-map-navigation { display: none; }
   #nj-name-atlas.primary-layout-preview .layout-map-preview { display: none; }
+  #nj-name-atlas.primary-layout-preview:not(.is-reading) .layout-story-column { display: contents; }
+  #nj-name-atlas.primary-layout-preview:not(.is-reading) .layout-story-column > .story { position: static; top: auto; }
   #nj-name-atlas.primary-layout-preview .map-panel { width: 75%; margin: auto; }
   #nj-name-atlas.primary-layout-preview .story,
   #nj-name-atlas.primary-layout-preview.is-reading .story { display: block; break-before: page; border: 0; }

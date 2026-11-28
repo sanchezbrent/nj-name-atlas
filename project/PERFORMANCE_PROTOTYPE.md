@@ -175,3 +175,42 @@ Stop after this bounded compatibility update. Remaining stages and estimates
 remain PERF-2 (2–4 active hours), selected editorial integration with fresh browser
 acceptance (45–90 active minutes after inputs are selected), then separately
 scoped packaging and release/live readback. No editorial completion ETA is given.
+
+## UI-1.10 compatibility — November 28, 2026
+
+Layout head `6b62f39ee6e8ad002ce45d451a0257673b79920d` is integrated through an
+ordinary feature-branch merge. Desktop hover now temporarily uses the selected
+card's space beside the map, with independent sticky positioning. Pointer exit
+restores the selected card; keyboard focus preserves access to its controls.
+Narrow pointer layouts retain the dock below the map. See the UI checkpoint for
+the complete behavior, responsive fallback, identities and QA limits.
+
+The retained-renderer browser check caught a CSS/observer interaction before this
+checkpoint was accepted: display:none collapsed the original story width, so the
+existing size observer dismissed the preview. The corrected UI keeps that width
+unchanged using absolute placement and visibility:hidden while previewing. No
+performance renderer, runtime guard, JavaScript or observer change is required.
+Sampled width remains 538.203125px before/during hover. Montague and Lower previews
+remain visible across successive observations with Wantage still selected.
+The southern dock fits at y=16..241.890625 on a 960x500 viewport. At 390x844 the
+original selected story is visible, all 564 paths remain, the dock is outside the
+map and document width is 390px. No sampled console errors; no notes accessed.
+
+38 Python tests, 92 existing renderer/dropdown assertions and 40 navigation
+assertions pass. All three final compositions pass their selected source's
+project/script, invented-storage notebook and corpus checks. Default source is
+still checkpoint 23; checkpoint 24 and main remain independent rehearsals.
+Publishing files, baselines, the editorial branch and PERF-1 runtime helper stay
+unchanged. The combined checkpoint-23 Primary output SHA-256 is
+`616ae0a6ce45d9b079fb3adcb4ce36ebf830b3977403536466bed0671b30cd16`;
+Young's output remains
+`0ce5ad2d19bbadfab99be0662b295bcca9425d6514a090e275eb1cd01f8e273d`.
+Receipts record the full composition, including layout builder
+`e60b6849d39295e5d36d5d65b1d381dba6d89c8575544fd23efcf31ce088515d`.
+Native touch media, assistive technology, enlarged text, print and every source
+path are not certified by the sampled browser checks. Publication is independent.
+
+Stop at this compatibility checkpoint; PERF-2 is not started. Remaining active
+work estimates stay 30–60 minutes for a bounded UI revision, 2–4 hours for PERF-2
+and 45–90 minutes for deliberately selected editorial integration with fresh
+browser acceptance, excluding waits. Packaging/release remain separately scoped.
