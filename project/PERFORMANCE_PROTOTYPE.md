@@ -148,3 +148,30 @@ Stop at PERF-1 for review after the draft PR and its checks are recorded.
 3. Packaging/source consolidation follows the editorial handoff, with preserved
    standalone delivery and explicit integrity mappings. Scope/estimate pending
    that handoff. Release and live-host readback remain separately authorized.
+
+## UI-1.9 compatibility — November 28, 2026
+
+The UI-only fix from PR #7 is integrated into this prototype branch. The same
+hover preview now lives below the geographic canvas, so long descriptions cannot
+cover northern towns. The layout's pointer, selection and story code is unchanged;
+the retained renderer still calls the same original preview function by ID.
+The CLI help and active reproduction instructions now refer to the current layout.
+No PERF-2 change, content checkpoint, publishing source or baseline is introduced.
+
+This integration uses layout head `c0b2256` (full SHA is recorded in the merge),
+keeps checkpoint 23 as the default, and rehearses checkpoint 24 independently.
+The runtime helper remains identical to PERF-1. The layout builder retains the
+explicit optional receipt filename added by PERF-1 when the UI change is merged.
+The earlier PERF-1 output hashes above identify that earlier composition; new
+receipts identify UI-1.9 plus PERF-1 and include all current code/input hashes.
+
+Verification and CI results are recorded in draft PR #8. Required checks include
+38 Python tests, the existing 92 map/dropdown and 40 navigation assertions, and
+the three selected-source compositions. Browser acceptance covers the docked
+preview in both the layout and combined performance preview; screenshots stay
+outside Git. Source/editorial work and publication clearance remain independent.
+
+Stop after this bounded compatibility update. Remaining stages and estimates
+remain PERF-2 (2–4 active hours), selected editorial integration with fresh browser
+acceptance (45–90 active minutes after inputs are selected), then separately
+scoped packaging and release/live readback. No editorial completion ETA is given.

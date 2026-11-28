@@ -857,3 +857,62 @@ and separately authorized release/live readback. Editorial work continues on its
 own path. Provisional next active work: 30–60 minutes for a bounded UI revision or
 45–90 minutes for selected-source integration, excluding waits. No editorial or
 publication completion ETA is asserted.
+
+## Checkpoint UI-1.9 — hover previews outside the map
+
+Stage: implementation/local QA complete; draft PR #7 records CI and review.
+The large preview formerly covered northern towns. The builder now moves the
+same `atlas-map-hover` element into ordinary flow directly below the map canvas,
+before its caption. A quiet idle hint occupies that area when no town is pointed
+at. Preview text, qualifications, relationship cues and original pointer handlers
+are retained. Nothing is copied into another story or selected-town state.
+
+The preview has static positioning and cannot overlap the SVG. Its content grows
+below the map, so switching towns does not change the canvas position/height.
+Devices reporting no hover and printed pages omit this pointer-only area. The
+original town selection and touch/search/index/reading controls remain available.
+There is no new JavaScript or observer; UI-1.8 navigation bytes are unchanged.
+The new source-location guard rejects an upstream move of the preview instead of
+silently relocating an unrelated region. All original IDs/scripts/styles/data and
+metadata retain the existing preservation contract; only the approved UI adapter
+extends the original script container, exactly as before this checkpoint.
+
+Validation:
+
+- 29 Python tests and 40 original-adapter assertions pass. The new negative test
+  rejects upstream preview relocation. Each composition passes its own selected
+  checkpoint's project/script check, 16 invented-storage notebook assertions and
+  corpus guards: 5,941 for checkpoints 23/24 and 5,921 for main.
+- Native pointer entry into Montague and Wantage (context click followed by menu
+  dismissal) shows each full original preview outside the canvas while Lafayette
+  remains selected. Preview/SVG rectangles do not intersect. With fonts settled,
+  the canvas document-top stays 673.4765625px and its height stays 677px across
+  those two previews; no town shifts under the pointer.
+- Native click selects Wantage; zoom/pan and reading/return remain usable. At
+  390x844, there is no horizontal overflow and all 564 municipality paths remain;
+  the preview stays outside the canvas. Dark appearance and reading-view hiding
+  were checked. No console errors were observed. Touch-device hover media,
+  print, assistive technology and every source/history path are not certified by
+  these sampled checks. Original scripts and Young bytes remain exact.
+- The frozen content pin remains checkpoint 23. Publishing files, baselines and
+  the editorial path are untouched. Main remains
+  `8b5597b728731cd6df4ee470caaedbe7041e1ffb` at this checkpoint's readback.
+
+| Identity | SHA-256 |
+| --- | --- |
+| Builder | `1fe42125fe427429f86bd338559cbaada60c2a141332344b59f6246b45acbb2e` |
+| CSS | `bb506c09457e321e45c2c50cde73ddf185342b822171e1c1db7307650c795b39` |
+| Navigation, unchanged | `2fdf89043c1540703c26b5b50398fe6fded4ab96c8e33176df6fcf7634aeccce` |
+| Checkpoint 23 Primary | `06e9d817678baeab95c1f051437533bb5bfb130937635a43591463d8c257147b` |
+| Main-source Primary rehearsal | `5e002d2c33b0bd163bc5bf64c033a9f93cba4301936bfa23be4f729fae24334a` |
+| Checkpoint 24 Primary rehearsal | `459c2f5636daeecd176494ac9fab8e596f8d31588e3258b5e1c5aae0e298673c` |
+
+Screenshots stay outside Git in `name-atlas-primary-review/ui-1.9-hover.png`.
+Carry the accepted UI-only change into the independent performance prototype in
+PR #8 and recheck composition, without advancing PERF-2 or any editorial pin.
+Stop after this bounded fix is recorded. Remaining stages are design review,
+PERF-2 and deliberate selected-editorial integration, then separately authorized
+release/live readback. Provisional next work: 30–60 active minutes for another
+bounded UI adjustment, 2–4 hours for PERF-2, or 45–90 minutes for selected-source
+integration after inputs are ready; exclude waits. The existing publication
+standard and open editorial release gate remain unchanged.

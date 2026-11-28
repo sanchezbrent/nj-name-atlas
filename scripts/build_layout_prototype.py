@@ -235,9 +235,17 @@ def transform(source, css):
     for field in (county, town):
         browse_fields += '<div class="layout-browse-field">' + doc.raw(field_labels[field["attrs"]["id"]]) + doc.raw(field) + '</div>'
     browse_fields += '</fieldset>'
+    map_view, map_wrap, map_hover = doc.one(id="atlas-map-view"), doc.one(id="atlas-map-wrap"), doc.one(id="atlas-map-hover")
+    require(map_view["inner"] < map_wrap["start"] < map_wrap["inner"] < map_hover["start"]
+            < map_hover["end"] < map_wrap["close"] < map_wrap["end"] < map_view["close"]
+            and map_hover["tag"] == "p", "Map preview container moved upstream.")
+    preview = ('<div class="layout-map-preview"><p class="layout-map-preview-hint">'
+               'Hover over a town to preview its story.</p>' + doc.raw(map_hover) + '</div>')
     advanced = source[tour["start"]:explore["close"]]
     more = '<details id="layout-more" class="layout-more"><summary>More ways to explore</summary><div class="layout-more-body">\n' + browse_fields + '\n' + advanced + '\n</div></details>'
     edits = [
+        (map_hover["start"], map_hover["end"], ""),
+        (map_wrap["end"], map_wrap["end"], "\n" + preview),
         (scope["start"], scope["end"], ""),
         (stepper["start"], stepper["start"], '<div class="layout-map-navigation">' + doc.raw(scope)),
         (browse_status["end"], browse_status["end"], '</div>'),

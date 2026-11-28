@@ -1,4 +1,4 @@
-# Primary layout prototype — checkpoint UI-1.8
+# Primary layout prototype — checkpoint UI-1.9
 
 This is the separate interface path toward the shared Atlas release. It does not
 modify the editorial branch, either published edition, a content checkpoint or an
@@ -44,6 +44,9 @@ review. GitHub stores the overlay/tooling and checks, not another content copy.
 - A map and a distinct selected-town preview instead of three competing columns.
 - A stronger selected-town outline using the existing halo/outline paths, keeping
   category fills, map geometry, zoom and selection logic unchanged.
+- The original hover preview below the map canvas, so its full text cannot cover
+  towns or nearby click targets. The map stays in place when that text changes;
+  devices without hover and printed pages omit this pointer-only preview area.
 - A phone map bar containing the same county/statewide controls and town stepper.
   It stays visible while exploring the map, becomes ordinary scrolling content
   on short screens or when enlarged, and stays static in the town index.

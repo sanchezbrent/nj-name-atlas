@@ -151,7 +151,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-ref', default=json.loads((layout.PROTOTYPE / 'checkpoint.json').read_text())['content_commit'])
     parser.add_argument('--output-dir', type=Path, required=True)
-    parser.add_argument('--reader-layout', action='store_true', help='Compose Primary UI-1.8 before the runtime experiment.')
+    parser.add_argument('--reader-layout', action='store_true', help='Compose the current Primary layout before the runtime experiment.')
     parser.add_argument('--verify', action='store_true')
     parser.add_argument('--serve', action='store_true')
     parser.add_argument('--port', type=int, default=8942)
