@@ -235,6 +235,15 @@
 #nj-name-atlas.primary-layout-preview .map-scope-controls button { min-height: 44px; min-width: 44px; padding: 8px 10px; border: 1px solid var(--soft-rule); border-radius: 6px; font-size: .875rem; line-height: 1.4; text-align: center; }
 #nj-name-atlas.primary-layout-preview .map-scope-controls button[aria-pressed="true"] { border-color: var(--layout-accent); background: var(--layout-accent-wash); color: var(--ink); }
 #nj-name-atlas.primary-layout-preview .map-wrap { max-width: 500px; margin: 0 auto; border-radius: 9px; }
+/* Keep the same hover content outside the geographic canvas. Growth below the
+   map must never move towns away from the pointer or cover nearby targets. */
+#nj-name-atlas.primary-layout-preview .layout-map-preview { max-width: 500px; min-height: 4rem; margin: 12px auto 0; padding-top: 12px; border-top: 1px solid var(--soft-rule); overflow-anchor: none; }
+#nj-name-atlas.primary-layout-preview .layout-map-preview-hint { margin: 0; color: var(--secondary-ink); font-size: .875rem; line-height: 1.5; }
+#nj-name-atlas.primary-layout-preview .layout-map-preview:has(#atlas-map-hover:not([hidden])) .layout-map-preview-hint { display: none; }
+#nj-name-atlas.primary-layout-preview #atlas-map-hover { position: static; inset: auto; width: auto; max-width: none; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; pointer-events: none; }
+@media (any-hover: none) {
+  #nj-name-atlas.primary-layout-preview .layout-map-preview { display: none; }
+}
 /* Use the runtime's two existing strokes; retain the original category fill. */
 #nj-name-atlas.primary-layout-preview .selected-halo { stroke-width: 6.5; }
 #nj-name-atlas.primary-layout-preview .selected-outline { stroke: var(--layout-accent); stroke-width: 2.5; }
@@ -397,6 +406,7 @@
   #nj-name-atlas.primary-layout-preview .story-tools,
   #nj-name-atlas.primary-layout-preview .reader-context { display: none; }
   #nj-name-atlas.primary-layout-preview .layout-map-navigation { display: none; }
+  #nj-name-atlas.primary-layout-preview .layout-map-preview { display: none; }
   #nj-name-atlas.primary-layout-preview .map-panel { width: 75%; margin: auto; }
   #nj-name-atlas.primary-layout-preview .story,
   #nj-name-atlas.primary-layout-preview.is-reading .story { display: block; break-before: page; border: 0; }

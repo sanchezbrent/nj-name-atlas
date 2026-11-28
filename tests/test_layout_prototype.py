@@ -43,6 +43,13 @@ class LayoutBoundaryTests(unittest.TestCase):
         with self.assertRaises(layout.ContractError):
             layout.transform(self.source.replace('id="atlas-search"', 'id="new-search"', 1), self.css)
 
+    def test_preview_moving_outside_the_map_is_not_silently_relocated(self):
+        source = layout.Document(self.source)
+        preview = source.raw(source.one(id="atlas-map-hover"))
+        moved = self.source.replace(preview, "", 1).replace('</main>', preview + '</main>', 1)
+        with self.assertRaisesRegex(layout.ContractError, 'Map preview container moved upstream'):
+            layout.transform(moved, self.css)
+
     def test_duplicate_ids_fail_closed(self):
         with self.assertRaisesRegex(layout.ContractError, "Duplicate"):
             layout.transform(self.source.replace("</main>", '<div id="atlas-search"></div></main>', 1), self.css)
