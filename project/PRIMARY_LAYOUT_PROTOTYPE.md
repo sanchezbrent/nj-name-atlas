@@ -916,4 +916,3 @@ release/live readback. Provisional next work: 30–60 active minutes for another
 bounded UI adjustment, 2–4 hours for PERF-2, or 45–90 minutes for selected-source
 integration after inputs are ready; exclude waits. The existing publication
 standard and open editorial release gate remain unchanged.
-
