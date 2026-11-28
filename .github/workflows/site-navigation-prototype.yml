@@ -1,0 +1,43 @@
+name: Isolated site navigation prototype
+on:
+  pull_request:
+    paths:
+      - 'prototypes/site-navigation/**'
+      - 'scripts/build_site_navigation_prototype.py'
+      - 'scripts/build_layout_prototype.py'
+      - 'scripts/build_performance_prototype.py'
+      - 'prototypes/primary-layout/**'
+      - 'prototypes/performance/**'
+      - 'tests/site_navigation.mjs'
+      - 'tests/test_site_navigation_prototype.py'
+      - 'project/SITE_NAVIGATION_PROTOTYPE.md'
+      - '.github/workflows/site-navigation-prototype.yml'
+permissions:
+  contents: read
+concurrency:
+  group: site-navigation-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  site-contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read prototype and immutable source history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test source boundaries and native edition-link adapter
+        run: |
+          python3 -m unittest discover -s tests -p test_site_navigation_prototype.py -v
+          node tests/site_navigation.mjs
+      - name: Compose frozen content with the accepted layout
+        run: python3 scripts/build_site_navigation_prototype.py --verify --output-dir "$RUNNER_TEMP/atlas-site-layout"
+      - name: Compose frozen content with the retained renderer
+        run: python3 scripts/build_site_navigation_prototype.py --retained-map --verify --output-dir "$RUNNER_TEMP/atlas-site-performance"
+      - name: Rehearse the next completed editorial checkpoint
+        run: python3 scripts/build_site_navigation_prototype.py --retained-map --verify --source-ref 726a90d1ef1449f1913aac38db16d805946a71b2 --output-dir "$RUNNER_TEMP/atlas-site-next"
+      - name: Compose independently from this branch source
+        run: python3 scripts/build_site_navigation_prototype.py --verify --source-ref "$(git rev-parse HEAD)" --output-dir "$RUNNER_TEMP/atlas-site-source"
+      - name: Prove publishing sources and pins were not modified
+        run: git diff --exit-code HEAD -- docs project/asset-baseline.json project/content-baseline.json prototypes/primary-layout/checkpoint.json

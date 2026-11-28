@@ -1,0 +1,137 @@
+{
+  "stage": "INTEGRATION-97",
+  "source_commit": "a8e1cc3bf2d449ec79c238a1d7357141fac10a46",
+  "content_checkpoint_97": "4536f510acb4eaf96abff69a47f0a180c9e140df",
+  "design_stack_commit": "0ffe7866e19bf15318a5fcc5c8dd1590cf1171f9",
+  "design_component_commit": "77a35bb5f0384f46c43e207cafb7e82caf6f4b25",
+  "asset_evidence": {
+    ".nojekyll": {
+      "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": false,
+      "before_bytes": 0,
+      "after_bytes": 0
+    },
+    "404.html": {
+      "before": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "after": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "changed": false,
+      "before_bytes": 352,
+      "after_bytes": 352
+    },
+    "index.html": {
+      "before": "6d89eae2378a6c196ccab18367df67bb1ea9ba031c96e504b76e41954635a19e",
+      "after": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "changed": true,
+      "before_bytes": 1663,
+      "after_bytes": 1683
+    },
+    "primary/index.html": {
+      "before": "e3c149aee53508e97a110c9a5c59b2bae1cc85dc7699daee5020255ce5e55728",
+      "after": "39660a0fe15798ab60931b1e07a295a453908e04f1b3a42d638e92f847c954e1",
+      "changed": true,
+      "before_bytes": 7424793,
+      "after_bytes": 7474149
+    },
+    "robots.txt": {
+      "before": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "after": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "changed": false,
+      "before_bytes": 26,
+      "after_bytes": 26
+    },
+    "styles.css": {
+      "before": "4a48be8713047fb8a78a0855cf2e7fe3226375fe54c384a98bfb61e8ebbeeb97",
+      "after": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "changed": true,
+      "before_bytes": 1745,
+      "after_bytes": 5122
+    },
+    "young-explorers/index.html": {
+      "before": "5c96f4e135420f90b0cdd477d6fb9572c1d29b173526c184b8da619315ff07cc",
+      "after": "615dd365d8393b9f521adb27013d2691592e64324a117a74f700335f63405b46",
+      "changed": true,
+      "before_bytes": 7503137,
+      "after_bytes": 7510737
+    }
+  },
+  "source_baseline_sha256": {
+    "asset-baseline.json": "cd34e8667ebce87cbdfc48f4e288576f336fba230adae11116112bee8b26cd61",
+    "content-baseline.json": "895a4b58c477c5061c1d2216aa86b42887cb2a5bbb1bdcb3daffc5e6ea7d6ebc",
+    "public-copy-baseline.json": "7416a2503229a7337b72ea5460aaeb62882c17d192c133ec101da5fee62c4988",
+    "public-copy-corrections.json": "5b02ad604c89555c1e11bec12de74fd0d4217b93811b633dfb2d9f0b99f5e5cf"
+  },
+  "committed_baselines_changed": false,
+  "original_design_pin_changed": false,
+  "asset_count": 7,
+  "changed_assets": [
+    "index.html",
+    "primary/index.html",
+    "styles.css",
+    "young-explorers/index.html"
+  ],
+  "content_checks": {
+    "python_tests": 26,
+    "script_syntax_checks": 6,
+    "notebook_assertions": 16,
+    "runtime_assertions": 5944,
+    "source_specific_renderer_assertions": 92,
+    "strict_scan": {
+      "primary": 0,
+      "young-explorers": 0
+    }
+  },
+  "design_checks": {
+    "python_tests": 47,
+    "layout_navigation_assertions": 40,
+    "edition_navigation_assertions": 21
+  },
+  "fresh_rendered_qa": {
+    "content_interactions_passed": 353,
+    "design_interactions_passed": 87,
+    "failures": 0,
+    "screenshots": 36,
+    "agent_visually_reviewed": 10,
+    "town_edition_layout_content_cases": 16,
+    "viewport_sizes": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        960,
+        500
+      ]
+    ],
+    "known_young_tour_availability_limits": 2
+  },
+  "discovery": {
+    "primary": {
+      "status": "UNCHANGED",
+      "active_stops": 10,
+      "active_connections": 11,
+      "holds": 36
+    },
+    "young-explorers": {
+      "status": "UNCHANGED",
+      "active_stops": 10,
+      "active_connections": 11,
+      "holds": 36
+    }
+  },
+  "human_publication_signoffs": 0,
+  "publication_cleared": false,
+  "release": "BLOCKED",
+  "merged": false,
+  "deployed": false,
+  "limits": [
+    "Bounded agent QA of the new build, not statewide rendered or human acceptance",
+    "External source websites and live host not inspected",
+    "Physical devices, assistive technology, formal contrast, print and downloads not certified",
+    "All source questions and holds continue"
+  ]
+}

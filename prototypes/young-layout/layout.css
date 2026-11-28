@@ -1,0 +1,51 @@
+/* Young keeps its learning path; navigation and layout come from the shared reader. */
+#nj-name-atlas.young-layout-preview { box-shadow: none; }
+#nj-name-atlas.young-layout-preview .masthead .subtitle { max-width: 55ch; margin-top: 12px; font-size: 1rem; }
+#nj-name-atlas.young-layout-preview .young-edition-tag { margin: 0 0 10px; font-size: .875rem; }
+#nj-name-atlas.young-layout-preview .layout-more-body > .young-starters { flex-basis: 100%; margin: 0; padding: 0 0 16px; border-bottom: 1px solid var(--soft-rule); }
+#nj-name-atlas.young-layout-preview .young-starters-heading { gap: 12px; }
+#nj-name-atlas.young-layout-preview .young-starters-heading h2 { font-size: 1.125rem; }
+#nj-name-atlas.young-layout-preview .young-starter-town,
+#nj-name-atlas.young-layout-preview .young-card-status { font-size: .875rem; }
+#nj-name-atlas.young-layout-preview #young-find-town { min-height: 44px; }
+#nj-name-atlas.young-layout-preview .layout-map-navigation .map-stepper:not([hidden]) { display: grid !important; }
+#nj-name-atlas.young-layout-preview #atlas-tour-chooser:not([hidden]),
+#nj-name-atlas.young-layout-preview #atlas-county-index:not([hidden]) { display: block; }
+#nj-name-atlas.young-layout-preview .tour-chooser label { font-size: 1rem; font-style: normal; }
+#nj-name-atlas.young-layout-preview .tour-chooser select { min-height: 44px; font-size: 1rem; }
+#nj-name-atlas.young-layout-preview #young-open-story { display: none; }
+#nj-name-atlas.young-layout-preview #young-pilot-preview { margin: 18px 0 0; padding: 0; border: 0; background: transparent; }
+#nj-name-atlas.young-layout-preview #young-pilot-preview h3 { margin: 0 0 10px; font-size: 1rem; }
+#nj-name-atlas.young-layout-preview #young-pilot-preview-copy { font-size: 1rem; line-height: 1.6; }
+#nj-name-atlas.young-layout-preview #young-pilot-preview .small { display: none; }
+#nj-name-atlas.young-layout-preview.is-reading #young-pilot-preview { display: none; }
+#nj-name-atlas.young-layout-preview.is-reading #young-learning { margin-top: 20px; }
+#nj-name-atlas.young-layout-preview #young-intro-copy { font-size: 1.125rem; line-height: 1.75; max-width: 65ch; }
+#nj-name-atlas.young-layout-preview .young-intro { border: 0; padding: 0; background: transparent; }
+#nj-name-atlas.young-layout-preview .young-label,
+#nj-name-atlas.young-layout-preview .young-helper,
+#nj-name-atlas.young-layout-preview .small { font-size: .875rem; }
+#nj-name-atlas.young-layout-preview .young-words { margin-top: 24px; }
+#nj-name-atlas.young-layout-preview .young-word-buttons button,
+#nj-name-atlas.young-layout-preview .young-definition-close,
+#nj-name-atlas.young-layout-preview .young-note-actions button,
+#nj-name-atlas.young-layout-preview .young-trail button { min-height: 44px; font-size: 1rem; }
+#nj-name-atlas.young-layout-preview .young-investigate { margin-top: 24px; padding: 20px; border-radius: 8px; }
+#nj-name-atlas.young-layout-preview #young-question { font-size: 1.25rem; line-height: 1.45; }
+#nj-name-atlas.young-layout-preview .young-disclosure { margin-top: 16px; border-radius: 8px; }
+#nj-name-atlas.young-layout-preview .young-disclosure > summary,
+#nj-name-atlas.young-layout-preview #young-full-record > summary { min-height: 44px; }
+#nj-name-atlas.young-layout-preview .young-summary-title { font-size: 1rem; }
+#nj-name-atlas.young-layout-preview .young-summary-hint { font-size: .875rem; }
+#nj-name-atlas.young-layout-preview #young-notebook textarea { font-size: 1rem; line-height: 1.6; }
+#nj-name-atlas.young-layout-preview.is-reading #young-full-record { margin-top: 24px; }
+#nj-name-atlas.young-layout-preview.is-reading .young-full-record-body { padding-top: 18px; }
+#nj-name-atlas.young-layout-preview .legend-count { font-size: .875rem; }
+@media (max-width: 600px) {
+  #nj-name-atlas.young-layout-preview .masthead h1 span { white-space: normal; }
+  #nj-name-atlas.young-layout-preview .young-starter-buttons { grid-template-columns: minmax(0, 1fr); }
+  #nj-name-atlas.young-layout-preview .young-investigate { padding: 16px; }
+}
+@media print {
+  #nj-name-atlas.young-layout-preview .layout-more { display: none; }
+}
