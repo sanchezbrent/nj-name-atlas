@@ -934,6 +934,13 @@ guarantee. Devices reporting no hover and print omit the preview. Print explicit
 resets desktop stickiness. Keyboard-visible focus anywhere in the atlas, or focus
 inside the selected story, keeps that story available instead of substituting the
 hover card. Index and reading modes also retain the original selected story.
+The hidden selected card keeps its exact measured width. The combined renderer
+check caught that display:none changed it to zero, triggering the original size
+observer and dismissing the preview. Absolute placement with visibility:hidden
+removes that card from flow and interaction while preserving its width; no
+observer or runtime patch is needed. Desktop width stays 538.203125px before,
+during and after sampled hover transitions. The preview remains visible across
+successive observations after the original size observer has settled.
 
 This changes bounded markup and CSS only. There is no additional JavaScript,
 observer, listener, stored selection, dependency or content copy. The original
@@ -966,11 +973,11 @@ Validation:
 | Identity | SHA-256 |
 | --- | --- |
 | Builder | `7b4e9b77d4e0a97b7ac7cf1839767a752a3201a98ef3676725968413fd228a2d` |
-| CSS | `f7004de39a2c31807f370e4e2cd2e7ae38323f50411a188726067a1970832777` |
+| CSS | `aba79477f56ef31a3abe6ddfc4283083937a9cfef95bc126af28b412ccb3aefa` |
 | Navigation, unchanged | `2fdf89043c1540703c26b5b50398fe6fded4ab96c8e33176df6fcf7634aeccce` |
-| Checkpoint 23 Primary | `32c29806990e59a46377ecc7ddb2e091d886454751340de555c052b5bc098ec9` |
-| Main-source Primary rehearsal | `cc622d31b89a9f8ba080f91c4606e54cb0009f7854de51f543fa5711774ac51b` |
-| Checkpoint 24 Primary rehearsal | `1530ea7899a6cd878befea7e20b57d1f8fd7fd11e8cdfb39127195722dd374d5` |
+| Checkpoint 23 Primary | `b5de5d741ffab0977e522ba04e17b7dba4ecfe363a7698574339b4f440264583` |
+| Main-source Primary rehearsal | `f4d1e3800a2aad0be22fecd5bb1660bc39a4b55de8a108306e6f9dba9421ad48` |
+| Checkpoint 24 Primary rehearsal | `7edb69823d00f8262a9471944eb00441de7b38dd9bc865d8ba5686d217e1b3b5` |
 
 Screenshot: `name-atlas-primary-review/ui-1.10-hover.png`, outside Git. Carry this
 UI-only checkpoint into PR #8 and verify composition without advancing PERF-2.
