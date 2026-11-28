@@ -45,7 +45,7 @@ behavior with isolated fake storage. Its negative tests prove that accidental
 asset changes and private files are rejected.
 
 The current remediation branch has blocked copy proposals; see
-[checkpoint 81](project/PUBLIC_COPY_CHECKPOINT_81.md). Agent text review is complete
+[checkpoint 82](project/PUBLIC_COPY_CHECKPOINT_82.md). Agent text review is complete
 for 564 towns in both editions. Human acceptance and publication QA remain open. The frozen source baseline
 and the candidate public projection have separate identity records.
 
