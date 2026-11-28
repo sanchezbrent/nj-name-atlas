@@ -71,7 +71,8 @@
     "Production docs now contains the generated current-source design build",
     "Prototype preservation tests read the pinned unpatched editorial Git blobs instead of trying to reapply overlays to generated docs",
     "Quality CI fetches one immutable source commit and verifies exact reproduction of all seven publishing assets",
-    "Seven-asset allowlist, CSP, strict scanner, content/copy/source/date/lesson guards and notebook storage keys remain unchanged"
+    "Seven-asset allowlist, CSP, strict scanner, content/copy/source/date/lesson guards and notebook storage keys remain unchanged",
+    "Historical prototype CI composes the current pinned pre-design source instead of reapplying overlays to generated HEAD, and additionally reproduces all seven production assets; original checkpoint-23/24 compositions and negative tests remain active."
   ],
   "new_dependencies": 0,
   "research_or_workbook_changes": 0,
