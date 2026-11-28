@@ -1,0 +1,125 @@
+{
+  "stage": "OWNER_AUTHORIZED_COMBINED_RELEASE_CANDIDATE",
+  "editorial_source_commit": "a8e1cc3bf2d449ec79c238a1d7357141fac10a46",
+  "content_bearing_checkpoint_97": "4536f510acb4eaf96abff69a47f0a180c9e140df",
+  "design_stack_commit": "3915a966c99b6ae38c4e8567457ca267c6fd3762",
+  "previous_main": "8b5597b728731cd6df4ee470caaedbe7041e1ffb",
+  "owner_deployment_authorization": {
+    "date": "2026-11-28",
+    "statements": [
+      "Publish to the live GitHub Pages address",
+      "deployment is unblocked again"
+    ],
+    "supersedes": "Earlier no-merge/no-deployment boundary for this requested combined build"
+  },
+  "statewide_human_editorial_signoffs": 0,
+  "copy_certification": "OPEN; authorization to deploy does not assert statewide human editorial acceptance",
+  "source_holds": "ALL_CONTINUE",
+  "primary_output_unchanged_from_owner_review": true,
+  "asset_evidence": {
+    ".nojekyll": {
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "before_bytes": 0,
+      "after_bytes": 0,
+      "changed": false
+    },
+    "404.html": {
+      "before_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "after_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "before_bytes": 352,
+      "after_bytes": 352,
+      "changed": false
+    },
+    "index.html": {
+      "before_sha256": "6d89eae2378a6c196ccab18367df67bb1ea9ba031c96e504b76e41954635a19e",
+      "after_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "before_bytes": 1663,
+      "after_bytes": 1683,
+      "changed": true
+    },
+    "primary/index.html": {
+      "before_sha256": "56d590582a0d67a08e6a9d0f071a4f88ecd1b68e4f43e55d50fbb1b0e07c2ef2",
+      "after_sha256": "39660a0fe15798ab60931b1e07a295a453908e04f1b3a42d638e92f847c954e1",
+      "before_bytes": 11667921,
+      "after_bytes": 7474149,
+      "changed": true
+    },
+    "robots.txt": {
+      "before_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "after_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "before_bytes": 26,
+      "after_bytes": 26,
+      "changed": false
+    },
+    "styles.css": {
+      "before_sha256": "4a48be8713047fb8a78a0855cf2e7fe3226375fe54c384a98bfb61e8ebbeeb97",
+      "after_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "before_bytes": 1745,
+      "after_bytes": 5122,
+      "changed": true
+    },
+    "young-explorers/index.html": {
+      "before_sha256": "5e28671d49921dd6f986d020ef18678848192d2b0a02b361688ada4cdfb7fb60",
+      "after_sha256": "2924d04816919c16bed59a83f1df5e1a5f14545191ccbd77a230105d7c061d01",
+      "before_bytes": 11797861,
+      "after_bytes": 7555993,
+      "changed": true
+    }
+  },
+  "build_contract_changes": [
+    "Production docs now contains the generated current-source design build",
+    "Prototype preservation tests read the pinned unpatched editorial Git blobs instead of trying to reapply overlays to generated docs",
+    "Quality CI fetches one immutable source commit and verifies exact reproduction of all seven publishing assets",
+    "Seven-asset allowlist, CSP, strict scanner, content/copy/source/date/lesson guards and notebook storage keys remain unchanged",
+    "Historical prototype CI composes the current pinned pre-design source instead of reapplying overlays to generated HEAD, and additionally reproduces all seven production assets; original checkpoint-23/24 compositions and negative tests remain active."
+  ],
+  "new_dependencies": 0,
+  "research_or_workbook_changes": 0,
+  "young_reading_stepper_fix": "Override the inherited Young display:none rule only for the shared map/reading controls; no selection or lesson logic changes.",
+  "automated_checks": {
+    "python_tests": 71,
+    "script_syntax_checks": 6,
+    "notebook_assertions": 16,
+    "runtime_assertions": 5944,
+    "layout_assertions": 40,
+    "edition_link_assertions": 21,
+    "source_renderer_assertions": 92,
+    "strict_scan": {
+      "primary": 0,
+      "young-explorers": 0
+    },
+    "exact_production_reproduction": 7
+  },
+  "fresh_browser_qa": {
+    "content_interactions": 353,
+    "shared_design_interactions": 95,
+    "young_feature_interactions": 115,
+    "total_passes": 563,
+    "screenshots": 40,
+    "agent_visually_reviewed": 10,
+    "failures": 0,
+    "page_errors": 0,
+    "prior_hidden_young_tour_limits": "RESOLVED by deliberate guarded UI exposure and fresh tour QA",
+    "statewide_human_editorial_signoffs": 0,
+    "limits": [
+      "Bounded agent QA; not statewide human editorial certification",
+      "Physical devices, assistive technology, formal contrast, external source verification and native print/download acceptance not certified",
+      "Original source questions/holds continue; private archive remains incomplete with Pages disabled"
+    ]
+  },
+  "discovery": {
+    "primary": {
+      "status": "UNCHANGED",
+      "active_stops": 10,
+      "active_connections": 11,
+      "holds": 36
+    },
+    "young-explorers": {
+      "status": "UNCHANGED",
+      "active_stops": 10,
+      "active_connections": 11,
+      "holds": 36
+    }
+  }
+}

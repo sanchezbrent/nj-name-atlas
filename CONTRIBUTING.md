@@ -7,7 +7,7 @@ checks pass; a second person's review is encouraged when available.
 Run `python3 scripts/check_project.py` and
 `python3 -m unittest discover -s tests -v` and `node tests/notebook.mjs` and `node tests/corpus.mjs` from the repository root. Python 3.10+
 and Node.js 22+ are sufficient; there is nothing to install from npm or pip.
-Run `python3 scripts/audit_public_copy.py` to report potentially exposed process language in both standalone payloads. This audit is deliberately nonblocking while known published leaks remain; it is **not** publication clearance. After cleanup, run it with `--strict` and complete the required human review for all 564 municipalities in each edition. See [the publication standard](project/PUBLICATION_STANDARD.md) and [open remediation register](project/PUBLIC_COPY_REMEDIATION.md).
+Run `python3 scripts/audit_public_copy.py --strict` to inspect process-language candidates in every shipped data store. The remediation branch intentionally blocks CI while candidates remain. A scanner pass is **not** publication clearance: complete the required contextual and human review for all 564 municipalities in each edition. See [the publication standard](project/PUBLICATION_STANDARD.md), [open remediation register](project/PUBLIC_COPY_REMEDIATION.md) and [structural checkpoint](project/PUBLIC_COPY_CHECKPOINT_1.md).
 
 Run `python3 scripts/preview.py` for a loopback preview at
 `http://127.0.0.1:8780/nj-name-atlas/`. The preview serves only website files.
@@ -37,3 +37,5 @@ Do not file new issues or send messages automatically on someone else's behalf.
 
 Checkpoint handoffs must include the general progress tracker and active-work ETA,
 with research coverage separated from website and release work. Stop at checkpoints.
+
+The production pages now compose the current reviewed editorial snapshot with the shared design adapters. Before editing generated assets, read project/production-build.json and project/combined-release-evidence.json. Run `python3 scripts/check_design_build.py` to verify all seven output identities. Prototype negative tests load the pinned pre-design Git blobs; production checks still inspect the actual shipped pages. Quality CI fetches only that immutable source for reproduction. Keep the copy/content baselines and correction maps exact; a reviewed presentation change may update only its asset identities and evidence.

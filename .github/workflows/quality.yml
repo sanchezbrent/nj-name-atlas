@@ -20,11 +20,17 @@ jobs:
           persist-credentials: false
       - name: Verify public files, protected history, payload scope and script syntax
         run: python3 scripts/check_project.py
+      - name: Read the immutable source for prototype preservation checks
+        run: |
+          source_ref=$(python3 -c "import json,re; r=json.load(open('project/production-build.json'))['editorial_source_commit']; assert re.fullmatch('[0-9a-f]{40}',r); print(r)")
+          git fetch --no-tags --depth=1 origin "$source_ref"
+      - name: Prove all seven publishing assets reproduce from the reviewed inputs
+        run: python3 scripts/check_design_build.py
       - name: Prove rejection of changed history, private files and unsafe asset paths
         run: python3 -m unittest discover -s tests -v
       - name: Exercise the original notebook controller with isolated fake storage
         run: node tests/notebook.mjs
       - name: Verify all rewritten stories and reviewed categories through the actual guards
         run: node tests/corpus.mjs
-      - name: Report public-copy process-leak candidates (not yet a publication sign-off)
-        run: python3 scripts/audit_public_copy.py
+      - name: Block publication on remaining public-copy candidates
+        run: python3 scripts/audit_public_copy.py --strict
