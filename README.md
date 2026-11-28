@@ -14,6 +14,7 @@ Sources, qualified dates and unresolved explanations remain visible.
 ## Continue the project
 
 - [Current state and remaining work](project/CURRENT_STATE.md)
+- [Start design integration from the reviewed candidate](project/DESIGN_INTEGRATION.md)
 - [Public editorial and research boundary](project/PUBLICATION_STANDARD.md) · [Open reader-copy cleanup](project/PUBLIC_COPY_REMEDIATION.md)
 - [Development and contribution guide](CONTRIBUTING.md)
 - [Recovery and rollback](project/RECOVERY.md)

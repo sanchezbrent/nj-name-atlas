@@ -2,6 +2,9 @@
 
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
+For the new design prototype, start with the [design integration guide](DESIGN_INTEGRATION.md).
+It identifies the complete reviewed content candidate and the integration gates.
+
 **Current remediation candidate:** [Copy proposals checkpoint 97](PUBLIC_COPY_CHECKPOINT_97.md).
 Agent text review remains 564/564 per edition across all 21 counties. All 14,681
 copy proposals are unchanged. Strict candidates remain zero in both editions.
