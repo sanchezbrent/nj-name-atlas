@@ -2,6 +2,20 @@
 
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
+For the new design prototype, start with the [design integration guide](DESIGN_INTEGRATION.md).
+It identifies the complete reviewed content candidate and the integration gates.
+
+**Current remediation candidate:** [Copy proposals checkpoint 97](PUBLIC_COPY_CHECKPOINT_97.md).
+Agent text review remains 564/564 per edition across all 21 counties. All 14,681
+copy proposals are unchanged. Strict candidates remain zero in both editions.
+Targeted agent rendered QA now covers 564/564 towns per edition at desktop/mobile
+sizes; 0 per edition remain unsampled. Human/publication sign-offs remain
+zero; release remains BLOCKED. All source holds continue. Website files, payloads,
+scripts, tests and baselines remain byte exact from checkpoint 50.
+Stop after the final four-town checkpoint. No unsampled towns or next town batch remain. Human/publication acceptance and separately scoped follow-up remain open. Nothing merged or deployed; live Pages is unchanged.
+The implementation/browser statements below describe the earlier publication,
+not fresh acceptance of this remediation candidate.
+
 The November 19 candidate brings the completed C57 narratives and Review27
 categories into the existing standalone atlas. C21 remains factual authority.
 Both editions retain all 564 rewritten stories, summaries, journeys and sidebar

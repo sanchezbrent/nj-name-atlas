@@ -14,6 +14,7 @@ Sources, qualified dates and unresolved explanations remain visible.
 ## Continue the project
 
 - [Current state and remaining work](project/CURRENT_STATE.md)
+- [Start design integration from the reviewed candidate](project/DESIGN_INTEGRATION.md)
 - [Public editorial and research boundary](project/PUBLICATION_STANDARD.md) · [Open reader-copy cleanup](project/PUBLIC_COPY_REMEDIATION.md)
 - [Development and contribution guide](CONTRIBUTING.md)
 - [Recovery and rollback](project/RECOVERY.md)
@@ -34,7 +35,7 @@ python3 scripts/check_project.py
 python3 -m unittest discover -s tests -v
 node tests/notebook.mjs
 node tests/corpus.mjs
-python3 scripts/audit_public_copy.py  # report-only until existing copy is repaired
+python3 scripts/audit_public_copy.py --strict  # scanner pass does not certify publication clearance
 python3 scripts/preview.py
 ```
 
@@ -43,6 +44,11 @@ website files. CI checks approved asset identities, private-file boundaries,
 564-profile narrative coverage and guarded categories, script syntax, edition links and original notebook
 behavior with isolated fake storage. Its negative tests prove that accidental
 asset changes and private files are rejected.
+
+The current remediation branch has blocked copy proposals; see
+[checkpoint 97](project/PUBLIC_COPY_CHECKPOINT_97.md). Agent text review is complete
+for 564 towns in both editions. Human acceptance and publication QA remain open. The frozen source baseline
+and the candidate public projection have separate identity records.
 
 ## Notes and publishing
 
