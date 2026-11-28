@@ -4,7 +4,21 @@
 
 Implementation tracking: [Issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
 
-## Current checkpoint 96 — November 28, 2026
+## Current checkpoint 97 — November 28, 2026
+
+[Checkpoint 97](PUBLIC_COPY_CHECKPOINT_97.md) adds four towns to bounded agent
+rendered QA in both editions, for **564/564 per edition** at desktop/mobile sizes.
+The unchanged website/payloads and all 14,681 proposals are preserved. All required
+checks pass: 26 Python tests, six syntax checks, 16 notebook and 5,944 runtime
+assertions; unchanged strict scanner **0 primary / 0 Young**. Discovery eligibility
+and all source holds remain unchanged. Two hidden Young tour UI limits are
+recorded; broader rendered and human acceptance remain open.
+
+Agent text review remains **564/564 per edition**; human/publication sign-offs
+remain **zero**. **Release BLOCKED.** Nothing merged or deployed; live Pages is
+unchanged. Stop after the final four-town checkpoint. No unsampled towns or next town batch remain. Human/publication acceptance and separately scoped follow-up remain open.
+
+## Historical checkpoint 96 — November 28, 2026
 
 [Checkpoint 96](PUBLIC_COPY_CHECKPOINT_96.md) adds twelve towns to bounded agent
 rendered QA in both editions, for **560/564 per edition** at desktop/mobile sizes.
