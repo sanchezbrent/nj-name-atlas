@@ -5,6 +5,10 @@ candidate browser checks are recorded in the draft PR. This is a preparation
 checkpoint. It does not merge either path, finish editorial acceptance or release
 the website.
 
+## Current source refresh
+
+The rehearsal manifest now selects [checkpoint 97](EDITORIAL_DESIGN_INTEGRATION_97.md) at `a8e1cc3bf2d449ec79c238a1d7357141fac10a46`. That record contains the component mapping, current fresh QA and seven-asset evidence. The original INTEGRATION-1 checkpoint-88 evidence below is retained as history; publication remains blocked.
+
 ## Selected inputs and result
 
 The saved editorial input is [PR #5 checkpoint 88](https://github.com/sanchezbrent/nj-name-atlas/blob/f8d58de77ec3caa022a415ece178e354412f7496/project/PUBLIC_COPY_CHECKPOINT_88.md),
