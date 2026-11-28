@@ -116,7 +116,7 @@ def validate_destination(destination):
     return destination
 
 
-def build(ref, destination, *, retained_map=False):
+def build(ref, destination, *, retained_map=False, young_layout=False):
     destination = validate_destination(destination)
     # Existing builders validate the selected source's own baseline and recover
     # every original runtime byte before this separate presentation layer runs.
@@ -124,6 +124,10 @@ def build(ref, destination, *, retained_map=False):
         base = Path(folder)
         upstream = (performance.build(ref, base, reader_layout=True) if retained_map else layout.build(ref, base))
         assets = {p: (base / p).read_bytes() for p in layout.ASSETS}
+    young_report = None
+    if young_layout:
+        candidate, young_report = layout.transform_young(assets['young-explorers/index.html'].decode())
+        assets['young-explorers/index.html'] = candidate.encode()
     result, editions = dict(assets), {}
     result['index.html'] = transform_landing(assets['index.html'].decode()).encode()
     result['styles.css'] += ('\n/* Site entry overlay (SITE-1). */\n' + (PROTOTYPE / 'landing.css').read_text()).encode()
@@ -140,6 +144,9 @@ def build(ref, destination, *, retained_map=False):
               'builder_sha256': layout.digest(Path(__file__).read_bytes()),
               'site_input_sha256': {p: layout.digest((PROTOTYPE / p).read_bytes()) for p in
                                    ('edition-navigation.js', 'edition-navigation.css', 'landing.css')}}
+    if young_layout:
+        report['young_layout'] = young_report
+        report['young_layout_css_sha256'] = layout.digest((layout.YOUNG_PROTOTYPE / 'layout.css').read_bytes())
     destination.mkdir(parents=True, exist_ok=True)
     for path, data in result.items():
         target = destination / path
@@ -154,12 +161,13 @@ def main():
     parser.add_argument('--source-ref', default=json.loads((layout.PROTOTYPE / 'checkpoint.json').read_text())['content_commit'])
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--retained-map', action='store_true', help='Compose PERF-1 before the site navigation layer.')
+    parser.add_argument('--young-layout', action='store_true', help='Apply the shared reader layout while preserving Young learning features.')
     parser.add_argument('--verify', action='store_true')
     parser.add_argument('--serve', action='store_true')
     parser.add_argument('--port', type=int, default=8943)
     args = parser.parse_args()
     try:
-        report = build(args.source_ref, args.output_dir, retained_map=args.retained_map)
+        report = build(args.source_ref, args.output_dir, retained_map=args.retained_map, young_layout=args.young_layout)
         if args.verify:
             layout.verify_runtime(args.source_ref, args.output_dir.resolve(), report, marker=MARKER)
         print(json.dumps(report), flush=True)

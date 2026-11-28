@@ -20,6 +20,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PROTOTYPE = ROOT / "prototypes/primary-layout"
+YOUNG_PROTOTYPE = ROOT / "prototypes/young-layout"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 ASSETS = (".nojekyll", "404.html", "index.html", "primary/index.html", "robots.txt", "styles.css", "young-explorers/index.html")
 MARKER = ".layout-preview.json"
@@ -120,7 +121,7 @@ def navigation_extension():
     return "\n/* Primary layout navigation overlay (UI-1.8). */\n" + script + bridge + "\n/* End primary layout navigation overlay. */\n"
 
 
-def verify_preservation(source, candidate):
+def verify_preservation(source, candidate, *, edition="primary"):
     before, after = Document(source), Document(candidate)
     scripts = [n for n in after.nodes if n["tag"] == "script"]
     extension = navigation_extension()
@@ -138,8 +139,16 @@ def verify_preservation(source, candidate):
             and len(after.blocks("style")) == len(original_styles) + 1,
             "Original styles changed or overlay missing.")
     require(before.ids() <= after.ids(), "An existing DOM ID was removed.")
-    require(after.ids() - before.ids() == {"layout-map-heading", "layout-more", "primary-layout-overlay"},
+    overlay_id = "young-layout-overlay" if edition == "young-explorers" else "primary-layout-overlay"
+    require(after.ids() - before.ids() == {"layout-map-heading", "layout-more", overlay_id},
             "Unexpected prototype DOM IDs.")
+    if edition == "young-explorers":
+        for id in ("young-learning", "young-full-record"):
+            require(before.raw(before.one(id=id)) == after.raw(after.one(id=id)),
+                    "Young learning, notebook or full-record markup changed.")
+        for cls in ("young-starters", "young-teachers"):
+            require(before.raw(before.one(cls=cls)) == after.raw(after.one(cls=cls)),
+                    "Young starter or teacher guidance changed.")
     before_meta = [before.raw(n) for n in before.nodes if n["tag"] == "meta"]
     after_meta = [after.raw(n) for n in after.nodes if n["tag"] == "meta"]
     require(before_meta == after_meta, "CSP or metadata changed.")
@@ -154,13 +163,20 @@ def verify_preservation(source, candidate):
     }
 
 
-def transform(source, css):
+def transform(source, css, *, edition="primary"):
+    require(edition in ("primary", "young-explorers"), "Unknown reader edition.")
+    young = edition == "young-explorers"
     doc = Document(source)
-    for id in REQUIRED_IDS:
+    required_ids = (tuple(id for id in REQUIRED_IDS if id != "atlas-pilot-story") +
+                    ("young-learning", "young-full-record", "young-notebook")) if young else REQUIRED_IDS
+    for id in required_ids:
         doc.one(id=id)
     root = doc.one(id="nj-name-atlas")
-    require(root["attrs"].get("class") == "atlas-sheet", "Expected the unchanged Primary root class.")
-    require("primary-layout-overlay" not in doc.ids(), "Prototype is already applied.")
+    root_class = "atlas-sheet young-edition" if young else "atlas-sheet"
+    preview_class = "young-layout-preview" if young else "primary-layout-preview"
+    overlay_id = "young-layout-overlay" if young else "primary-layout-overlay"
+    require(root["attrs"].get("class") == root_class, "Expected the unchanged edition root class.")
+    require(overlay_id not in doc.ids(), "Prototype is already applied.")
     require("</style" not in css.lower(), "Invalid style overlay.")
     require(len(doc.blocks("script")) == 4, "Unexpected script ownership; review integration contract.")
     runtime = [n for n in doc.nodes if n["tag"] == "script"][-1]
@@ -198,13 +214,17 @@ def transform(source, css):
             "Reading tools changed upstream.")
     head, masthead = doc.one(tag="head"), doc.one(tag="header", cls="masthead")
     expected_masthead = '<header class="masthead">\n    <h1>New Jersey</h1>\n    <p class="subtitle">An atlas of names</p>\n    <p class="edition">564 municipalities <span aria-hidden="true">·</span> 21 counties</p>\n  </header>'
+    if young:
+        expected_masthead = '<header class="masthead">\n    <p class="young-edition-tag">Young Explorers</p><h1>Why is your town <span>called that?</span></h1>\n    <p class="subtitle">Explore the names, follow the clues, and get to know New Jersey.</p>\n    <p class="edition">New Jersey · An Atlas of Names</p>\n  </header>'
     require(doc.raw(masthead) == expected_masthead, "Masthead changed upstream; reconcile UI copy before applying.")
     explore = doc.one(tag="aside", cls="explore")
     title, search = doc.one(id="explore-heading"), doc.one(id="atlas-search")
-    require(source[title["inner"]:title["close"]] == "Explore", "Search heading changed upstream.")
+    require(source[title["inner"]:title["close"]] == ("Find your town" if young else "Explore"), "Search heading changed upstream.")
     tour = doc.one(id="atlas-tour-chooser")
     map_panel, origin = doc.one(tag="section", cls="map-panel"), doc.one(cls="referent-block")
-    require(source[map_panel["inner"]:map_panel["close"]].lstrip().startswith('<div class="map-browse-toolbar">'), "Map heading changed upstream.")
+    young_map_heading = doc.one(cls="young-map-heading") if young else None
+    map_start = doc.raw(young_map_heading) if young else '<div class="map-browse-toolbar">'
+    require(source[map_panel["inner"]:map_panel["close"]].lstrip().startswith(map_start), "Map heading changed upstream.")
     filters = doc.one(id="atlas-filters")
     require(filters["tag"] == "details", "Origin legend container changed upstream.")
     filter_summaries = [n for n in doc.nodes if n["tag"] == "summary" and filters["inner"] < n["start"] < filters["close"]]
@@ -216,7 +236,8 @@ def transform(source, css):
     require(filter_label_end >= 0, "Origin filter hint moved upstream.")
     require(explore["inner"] < tour["start"] < tour["end"] < explore["close"], "Advanced tools moved upstream.")
     search_tag = source[search["start"]:search["inner"]]
-    require(search_tag.count('placeholder="Town or former name"') == 1, "Search markup changed upstream.")
+    old_placeholder = 'placeholder="Search a town or an older name"' if young else 'placeholder="Town or former name"'
+    require(search_tag.count(old_placeholder) == 1, "Search markup changed upstream.")
     county, town, results = doc.one(id="atlas-county"), doc.one(id="atlas-town"), doc.one(id="atlas-results")
     field_labels = {}
     for field in (county, town):
@@ -243,7 +264,11 @@ def transform(source, css):
                '<p class="layout-map-preview-hint">'
                'Hover over a town to preview its story.</p>' + doc.raw(map_hover) + '</div>')
     advanced = source[tour["start"]:explore["close"]]
-    more = '<details id="layout-more" class="layout-more"><summary>More ways to explore</summary><div class="layout-more-body">\n' + browse_fields + '\n' + advanced + '\n</div></details>'
+    starters = doc.one(cls="young-starters") if young else None
+    starter_markup = '\n' + doc.raw(starters) if young else ''
+    more = '<details id="layout-more" class="layout-more"><summary>More ways to explore</summary><div class="layout-more-body">\n' + browse_fields + starter_markup + '\n' + advanced + '\n</div></details>'
+    map_heading = '<div class="layout-map-heading"><h2 id="layout-map-heading">Choose a place</h2><p>Select a town to discover its name story.</p></div>'
+    new_masthead = ('<header class="masthead">\n    <p class="young-edition-tag">Young Explorers</p>\n    <h1>Why is your town <span>called that?</span></h1>\n    <p class="subtitle">Explore the names, follow the clues, and get to know New Jersey.</p>\n  </header>' if young else '<header class="masthead">\n    <p class="layout-brand">New Jersey Name Atlas</p>\n    <h1>Why is your town <span>called that?</span></h1>\n  </header>')
     edits = [
         (map_hover["start"], map_hover["end"], ""),
         (map_wrap["end"], map_wrap["end"], "\n" + preview),
@@ -251,9 +276,9 @@ def transform(source, css):
         (stepper["start"], stepper["start"], '<div class="layout-map-navigation">' + doc.raw(scope)),
         (browse_status["end"], browse_status["end"], '</div>'),
         (runtime["close"]-len("\n})();\n"), runtime["close"]-len("\n})();\n"), navigation_extension()),
-        (head["close"], head["close"], '<style id="primary-layout-overlay">\n' + css + '\n</style>\n'),
-        (root["start"], root["inner"], source[root["start"]:root["inner"]].replace('class="atlas-sheet"', 'class="atlas-sheet primary-layout-preview"')),
-        (masthead["start"], masthead["end"], '<header class="masthead">\n    <p class="layout-brand">New Jersey Name Atlas</p>\n    <h1>Why is your town <span>called that?</span></h1>\n  </header>'),
+        (head["close"], head["close"], '<style id="' + overlay_id + '">\n' + css + '\n</style>\n'),
+        (root["start"], root["inner"], source[root["start"]:root["inner"]].replace('class="' + root_class + '"', 'class="' + root_class + ' ' + preview_class + '"')),
+        (masthead["start"], masthead["end"], new_masthead),
         (title["inner"], title["close"], "Find your town"),
         (filters["start"], filters["inner"], '<section class="origin-filters" id="atlas-filters" aria-label="Map colors and name origins">'),
         (filters["close"], filters["end"], '</section>'),
@@ -261,20 +286,60 @@ def transform(source, css):
         (filter_summary["inner"], filter_label_end, "Map colors: current-name origins"),
         (filter_summary["close"], filter_summary["end"], '</h3><p class="layout-legend-instruction">Choose a category to filter towns.</p></div>'),
         (clear_origin["inner"], clear_origin["close"], "Clear origin filter"),
-        (search["start"], search["inner"], search_tag.replace('placeholder="Town or former name"', 'placeholder="Search a town or an older name"')),
+        (search["start"], search["inner"], search_tag.replace(old_placeholder, 'placeholder="Search a town or an older name"')),
         (county_label["start"], town["end"], ""),
         (results["end"], results["end"], "\n" + more),
         (tour["start"], explore["close"], ""),
-        (map_panel["inner"], map_panel["inner"], '<div class="layout-map-heading"><h2 id="layout-map-heading">Choose a place</h2><p>Select a town to discover its name story.</p></div>'),
-        (origin["end"], origin["end"], '<p class="layout-reading-hint">Read the full story, follow earlier names, and explore its sources.</p>'),
+        (young_map_heading["start"] if young else map_panel["inner"], young_map_heading["end"] if young else map_panel["inner"], map_heading),
     ]
+    if young:
+        edits.append((starters["start"], starters["end"], ""))
+    else:
+        edits.append((origin["end"], origin["end"], '<p class="layout-reading-hint">Read the full story, follow earlier names, and explore its sources.</p>'))
     ordered = sorted(edits)
     require(all(a[1] <= b[0] for a, b in zip(ordered, ordered[1:])), "Overlapping layout transformations.")
     candidate = source
     for start, end, replacement in reversed(ordered):
         candidate = candidate[:start] + replacement + candidate[end:]
-    candidate = reader_flow(candidate)
-    return candidate, verify_preservation(source, candidate)
+    candidate = young_reader_flow(candidate) if young else reader_flow(candidate)
+    return candidate, verify_preservation(source, candidate, edition=edition)
+
+
+def transform_young(source):
+    """Share the accepted finder/navigation CSS while retaining Young learning."""
+    css = (PROTOTYPE / "layout.css").read_text().replace("primary-layout-preview", "young-layout-preview")
+    css += "\n" + (YOUNG_PROTOTYPE / "layout.css").read_text()
+    return transform(source, css, edition="young-explorers")
+
+
+def young_reader_flow(source):
+    doc = Document(source)
+    story, filters, map_panel = doc.one(id="atlas-story"), doc.one(id="atlas-filters"), doc.one(cls="map-panel")
+    tools, title = doc.one(cls="story-tools"), doc.one(id="atlas-title")
+    navigation, compact = doc.one(cls="story-navigation"), doc.one(id="young-pilot-preview")
+    learning, full, onward = doc.one(id="young-learning"), doc.one(id="young-full-record"), doc.one(id="atlas-onward")
+    require(filters["end"] < map_panel["start"] < story["start"], "Young browse surfaces moved upstream.")
+    require(story["inner"] < tools["start"] < tools["end"] < title["start"] < navigation["start"]
+            < navigation["end"] < compact["start"] < compact["end"] < learning["start"] < learning["end"]
+            < full["start"] < full["end"] < onward["start"] < onward["end"] < story["close"],
+            "Young learning/reading surfaces moved upstream.")
+    navigation_markup = source[navigation["start"]:compact["start"]]
+    edits = [(tools["start"], tools["end"], ""), (title["end"], title["end"], "\n" + doc.raw(tools)),
+             (navigation["start"], compact["start"], ""),
+             (learning["end"], learning["end"], "\n" + doc.raw(onward) + "\n" + navigation_markup),
+             (onward["start"], onward["end"], "")]
+    markup = doc.raw(story)
+    for start, end, value in sorted(edits, reverse=True):
+        markup = markup[:start-story["start"]] + value + markup[end-story["start"]:]
+    preview = doc.one(cls="layout-map-preview")
+    require(map_panel["inner"] < preview["start"] < preview["end"] < map_panel["close"], "Young map preview moved upstream.")
+    rail = '<div class="layout-story-column">' + markup + "\n" + doc.raw(preview) + '</div>'
+    edits = [(story["start"], story["end"], ""), (filters["start"], filters["end"], ""),
+             (preview["start"], preview["end"], ""),
+             (map_panel["start"], map_panel["start"], rail + "\n" + doc.raw(filters) + "\n")]
+    for start, end, value in sorted(edits, reverse=True):
+        source = source[:start] + value + source[end:]
+    return source
 
 
 def reader_flow(source):

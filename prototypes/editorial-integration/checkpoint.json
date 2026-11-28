@@ -6,5 +6,6 @@
   "design_commit": "77a35bb5f0384f46c43e207cafb7e82caf6f4b25",
   "design_pr": "https://github.com/sanchezbrent/nj-name-atlas/pull/9",
   "status": "Current reviewed public projection with UI-1.10/PERF-1/SITE-1; bounded integration candidate; human/publication sign-offs zero; release BLOCKED",
-  "publication_cleared": false
+  "publication_cleared": false,
+  "young_reader_layout": true
 }

@@ -114,7 +114,8 @@ def rehearse(ref, destination):
     with tempfile.TemporaryDirectory(prefix='atlas-integration-stage-', dir=destination.parent) as folder:
         staging = Path(folder)
         preview = staging / 'site'
-        composition = site.build(ref, preview, retained_map=True)
+        composition = site.build(ref, preview, retained_map=True,
+                                 young_layout=checkpoint.get('young_reader_layout', False))
         checks = validate_composition(ref, preview)
         source = composition['source_asset_sha256']
         output = composition['output_asset_sha256']
