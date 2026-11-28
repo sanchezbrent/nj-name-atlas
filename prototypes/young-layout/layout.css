@@ -9,6 +9,7 @@
 #nj-name-atlas.young-layout-preview .young-card-status { font-size: .875rem; }
 #nj-name-atlas.young-layout-preview #young-find-town { min-height: 44px; }
 #nj-name-atlas.young-layout-preview .layout-map-navigation .map-stepper:not([hidden]) { display: grid !important; }
+#nj-name-atlas.young-layout-preview.is-reading .story-tools .map-stepper { display: grid !important; }
 #nj-name-atlas.young-layout-preview #atlas-tour-chooser:not([hidden]),
 #nj-name-atlas.young-layout-preview #atlas-county-index:not([hidden]) { display: block; }
 #nj-name-atlas.young-layout-preview .tour-chooser label { font-size: 1rem; font-style: normal; }

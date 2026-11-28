@@ -6,8 +6,13 @@ import assert from 'node:assert/strict';
 import {performance} from 'node:perf_hooks';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
 
 const root = process.argv[2] || fileURLToPath(new URL('..', import.meta.url));
+const buildManifest = path.join(root, 'project', 'production-build.json');
+const originalRef = !process.argv[2] && fs.existsSync(buildManifest)
+  ? JSON.parse(fs.readFileSync(buildManifest, 'utf8')).editorial_source_commit : null;
+if (originalRef) assert.match(originalRef, /^[0-9a-f]{40}$/);
 const helper = fs.readFileSync(new URL('../prototypes/performance/map-renderer.js', import.meta.url), 'utf8');
 const patchSource = fs.readFileSync(new URL('../scripts/build_performance_prototype.py', import.meta.url), 'utf8');
 const oldMenu = patchSource.match(/OLD_MENU = """([\s\S]*?)"""/)[1];
@@ -30,7 +35,9 @@ class SvgNode {
 }
 
 for (const edition of ['primary', 'young-explorers']) {
-  const html = fs.readFileSync(path.join(root, 'docs', edition, 'index.html'), 'utf8');
+  const html = originalRef
+    ? execFileSync('git', ['-C', root, 'show', `${originalRef}:docs/${edition}/index.html`], {encoding: 'utf8', maxBuffer: 10 * 1024 * 1024})
+    : fs.readFileSync(path.join(root, 'docs', edition, 'index.html'), 'utf8');
   assert.ok(html.includes(oldMenu), 'actual original menu matches bounded patch');
   function menuHarness(cached) {
     let allocations = 0;

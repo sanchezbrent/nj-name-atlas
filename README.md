@@ -1,4 +1,4 @@
-# New Jersey — An Atlas of Names
+# New Jersey Name Atlas
 
 [![Atlas quality](https://github.com/sanchezbrent/nj-name-atlas/actions/workflows/quality.yml/badge.svg)](https://github.com/sanchezbrent/nj-name-atlas/actions/workflows/quality.yml)
 
@@ -14,6 +14,7 @@ Sources, qualified dates and unresolved explanations remain visible.
 ## Continue the project
 
 - [Current state and remaining work](project/CURRENT_STATE.md)
+- [Shared design and Young Explorers learning features](project/YOUNG_EXPLORERS_PARITY.md)
 - [Start design integration from the reviewed candidate](project/DESIGN_INTEGRATION.md)
 - [Public editorial and research boundary](project/PUBLICATION_STANDARD.md) · [Open reader-copy cleanup](project/PUBLIC_COPY_REMEDIATION.md)
 - [Development and contribution guide](CONTRIBUTING.md)
@@ -32,6 +33,7 @@ Use Python 3.10+ and Node.js 22+. No npm or pip dependencies are needed.
 
 ```sh
 python3 scripts/check_project.py
+python3 scripts/check_design_build.py
 python3 -m unittest discover -s tests -v
 node tests/notebook.mjs
 node tests/corpus.mjs

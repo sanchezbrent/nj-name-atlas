@@ -4,6 +4,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from prototype_source import source_html, source_ref
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -14,7 +15,7 @@ class SiteNavigationTests(unittest.TestCase):
     def test_both_editions_recover_their_entire_input_after_overlay_removal(self):
         for edition in ('primary', 'young-explorers'):
             with self.subTest(edition=edition):
-                source = (ROOT / 'docs' / edition / 'index.html').read_text()
+                source = source_html(edition)
                 candidate, report = site.transform_edition(source, edition)
                 self.assertTrue(report['original_input_bytes_recovered'])
                 self.assertEqual(report['original_script_containers'], 4)
@@ -25,7 +26,7 @@ class SiteNavigationTests(unittest.TestCase):
                     site.verify_edition(source, candidate.replace('function drawMap(){', 'function changedMap(){', 1), edition)
 
     def test_upstream_bridge_drift_and_reapplication_are_rejected(self):
-        source = (ROOT / 'docs/primary/index.html').read_text()
+        source = source_html('primary')
         for original, changed in [('const profiles=', 'const changedProfiles='), ('\n})();\n', '\n}) ();\n')]:
             with self.subTest(original=original), self.assertRaises(site.layout.ContractError):
                 site.transform_edition(source.replace(original, changed), 'primary')
@@ -34,7 +35,7 @@ class SiteNavigationTests(unittest.TestCase):
             site.transform_edition(candidate, 'primary')
 
     def test_landing_retains_edition_destinations_guidance_and_security_metadata(self):
-        source = (ROOT / 'docs/index.html').read_text()
+        source = source_html()
         result = site.transform_landing(source)
         before, after = site.layout.Document(source), site.layout.Document(result)
         for tag in ('aside', 'meta', 'link', 'footer'):
@@ -46,7 +47,7 @@ class SiteNavigationTests(unittest.TestCase):
                 site.transform_landing(changed)
 
     def test_composition_records_four_changed_assets_and_preserves_content_pin(self):
-        ref = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD']).decode().strip()
+        ref = source_ref()
         pin = (site.layout.PROTOTYPE / 'checkpoint.json').read_bytes()
         for retained in (False, True):
             with self.subTest(retained=retained), tempfile.TemporaryDirectory() as folder:

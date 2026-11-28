@@ -3,6 +3,7 @@ import importlib.util
 from pathlib import Path
 import tempfile
 import unittest
+from prototype_source import source_html, source_ref
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("layout_prototype", ROOT / "scripts/build_layout_prototype.py")
@@ -13,7 +14,7 @@ spec.loader.exec_module(layout)
 class LayoutBoundaryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.source = (ROOT / "docs/primary/index.html").read_text()
+        cls.source = source_html('primary')
         cls.css = (ROOT / "prototypes/primary-layout/layout.css").read_text()
         cls.candidate, cls.report = layout.transform(cls.source, cls.css)
 
@@ -101,7 +102,7 @@ class LayoutBoundaryTests(unittest.TestCase):
 
     def test_young_edition_is_not_a_primary_input(self):
         with self.assertRaises(layout.ContractError):
-            layout.transform((ROOT / "docs/young-explorers/index.html").read_text(), self.css)
+            layout.transform(source_html('young-explorers'), self.css)
 
     def test_overlay_cannot_introduce_a_script(self):
         with self.assertRaises(layout.ContractError):

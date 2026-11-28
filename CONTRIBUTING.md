@@ -37,3 +37,5 @@ Do not file new issues or send messages automatically on someone else's behalf.
 
 Checkpoint handoffs must include the general progress tracker and active-work ETA,
 with research coverage separated from website and release work. Stop at checkpoints.
+
+The production pages now compose the current reviewed editorial snapshot with the shared design adapters. Before editing generated assets, read project/production-build.json and project/combined-release-evidence.json. Run `python3 scripts/check_design_build.py` to verify all seven output identities. Prototype negative tests load the pinned pre-design Git blobs; production checks still inspect the actual shipped pages. Quality CI fetches only that immutable source for reproduction. Keep the copy/content baselines and correction maps exact; a reviewed presentation change may update only its asset identities and evidence.

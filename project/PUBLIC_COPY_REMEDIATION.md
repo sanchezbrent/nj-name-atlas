@@ -1,10 +1,16 @@
 # Public-copy separation — open remediation register
 
-**Status: OPEN — not publication-cleared.** Identified November 19, 2026 from screenshots of the deployed Atlas. This is a process and presentation issue, **not** a request to change historical source authority. See [PUBLICATION_STANDARD.md](PUBLICATION_STANDARD.md).
+**Status: OPEN — statewide human editorial certification remains open.** Identified November 19, 2026 from screenshots of the deployed Atlas. This is a process and presentation issue, **not** a request to change historical source authority. See [PUBLICATION_STANDARD.md](PUBLICATION_STANDARD.md).
 
 Implementation tracking: [Issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
 
-## Current checkpoint 97 — November 28, 2026
+## Owner-authorized combined publication — November 28, 2026
+
+The owner requested publishing the latest combined build to the live GitHub Pages address and explicitly stated deployment is unblocked again. [Release evidence](combined-release-evidence.json) records that authorization and the exact inputs/assets. It supersedes the earlier deployment stop for this build; it does not assert statewide human editorial acceptance, resolve historical uncertainty or release any source/discovery hold. Human editorial sign-offs remain zero, all 14,681 proposals remain preserved, and this register remains open. New combined-build and Young-parity QA supplement the historical coverage below. The prior hidden Young tour UI is deliberately exposed under More ways to explore, using only the same guarded eligible records.
+
+The checkpoint paragraphs below are historical snapshots and retain their original release state and limitations.
+
+## Historical checkpoint 97 — November 28, 2026
 
 [Checkpoint 97](PUBLIC_COPY_CHECKPOINT_97.md) adds four towns to bounded agent
 rendered QA in both editions, for **564/564 per edition** at desktop/mobile sizes.

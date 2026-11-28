@@ -5,6 +5,7 @@ import sys
 import subprocess
 import tempfile
 import unittest
+from prototype_source import source_html, source_ref
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -18,7 +19,7 @@ class PerformanceBoundaryTests(unittest.TestCase):
     def test_both_editions_preserve_every_byte_outside_approved_runtime_patches(self):
         for edition in ['primary', 'young-explorers']:
             with self.subTest(edition=edition):
-                source = (ROOT / 'docs' / edition / 'index.html').read_text()
+                source = source_html(edition)
                 candidate = performance.transform(source)
                 performance.verify_preservation(source, candidate)
                 before, after = layout.Document(source), layout.Document(candidate)
@@ -31,19 +32,19 @@ class PerformanceBoundaryTests(unittest.TestCase):
         # full-history performance workflow composes both actual editorial refs.
         for edition in ['primary', 'young-explorers']:
             with self.subTest(edition=edition):
-                source = (ROOT / 'docs' / edition / 'index.html').read_text()
+                source = source_html(edition)
                 future = source.replace('function createAtlasPilotCore(', '/* later source revision */ function createAtlasPilotCore(', 1)
                 candidate = performance.transform(future)
                 performance.verify_preservation(future, candidate)
                 self.assertIn('/* later source revision */', candidate)
 
     def test_primary_layout_composes_before_performance_without_changing_layout_contract(self):
-        source = (ROOT / 'docs/primary/index.html').read_text()
+        source = source_html('primary')
         composed, _ = layout.transform(source, (layout.PROTOTYPE / 'layout.css').read_text())
         performance.verify_preservation(composed, performance.transform(composed))
 
     def test_missing_duplicate_or_changed_runtime_anchor_fails_closed(self):
-        source = (ROOT / 'docs/primary/index.html').read_text()
+        source = source_html('primary')
         for before, _ in performance.patches():
             for changed in [source.replace(before, '', 1), source.replace(before, before + before, 1),
                             source.replace(before, before.replace('atlas-', 'future-atlas-'), 1)]:
@@ -53,7 +54,7 @@ class PerformanceBoundaryTests(unittest.TestCase):
                     performance.transform(changed)
 
     def test_modified_data_guards_markup_or_helpers_are_rejected(self):
-        source = (ROOT / 'docs/primary/index.html').read_text()
+        source = source_html('primary')
         candidate = performance.transform(source)
         for before, after in [
             ('const validView=', 'const changedView='),
@@ -66,7 +67,7 @@ class PerformanceBoundaryTests(unittest.TestCase):
                 performance.verify_preservation(source, candidate.replace(before, after, 1))
 
     def test_reapplying_is_rejected(self):
-        source = (ROOT / 'docs/primary/index.html').read_text()
+        source = source_html('primary')
         with self.assertRaises(layout.ContractError):
             performance.transform(performance.transform(source))
 
@@ -93,7 +94,7 @@ class PerformanceBoundaryTests(unittest.TestCase):
 
     def test_build_records_inputs_and_only_changes_two_edition_outputs(self):
         with tempfile.TemporaryDirectory() as folder:
-            ref = subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD']).decode().strip()
+            ref = source_ref()
             report = performance.build(ref, Path(folder), reader_layout=True)
             self.assertFalse(report['publication_cleared'])
             self.assertTrue(report['layout_composition']['original_script_bytes_preserved'])

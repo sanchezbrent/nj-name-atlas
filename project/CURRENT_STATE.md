@@ -2,19 +2,17 @@
 
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
-For the new design prototype, start with the [design integration guide](DESIGN_INTEGRATION.md).
-It identifies the complete reviewed content candidate and the integration gates.
+## Current combined build — November 28, 2026
 
-**Current remediation candidate:** [Copy proposals checkpoint 97](PUBLIC_COPY_CHECKPOINT_97.md).
-Agent text review remains 564/564 per edition across all 21 counties. All 14,681
-copy proposals are unchanged. Strict candidates remain zero in both editions.
-Targeted agent rendered QA now covers 564/564 towns per edition at desktop/mobile
-sizes; 0 per edition remain unsampled. Human/publication sign-offs remain
-zero; release remains BLOCKED. All source holds continue. Website files, payloads,
-scripts, tests and baselines remain byte exact from checkpoint 50.
-Stop after the final four-town checkpoint. No unsampled towns or next town batch remain. Human/publication acceptance and separately scoped follow-up remain open. Nothing merged or deployed; live Pages is unchanged.
-The implementation/browser statements below describe the earlier publication,
-not fresh acceptance of this remediation candidate.
+The owner requested publication of the current reviewed copy with the accepted Primary design and a closely aligned Young Explorers layout, and explicitly unblocked deployment. See [Young parity](YOUNG_EXPLORERS_PARITY.md), [production build inputs](production-build.json) and [seven-asset release evidence](combined-release-evidence.json). Publication and actual-host readback are tracked in [issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
+
+The build uses the current reviewed public projection at `a8e1cc3bf2d449ec79c238a1d7357141fac10a46`, preserving all 14,681 proposals and the separately adapted Young corpus. Primary remains byte exact from the owner-reviewed combined preview. Young shares the finder, legend, map/story layout, hover, reading navigation, focus return and eligible tours while retaining its vocabulary, investigation/evidence work, museum-label notebook, starters and teacher guidance. No historical/source decision or notebook storage migration is added.
+
+Agent text review and the earlier cumulative targeted rendered ledger remain 564/564 per edition, with their original scopes preserved. Statewide human editorial sign-offs remain zero and all source questions/holds continue. The owner's deployment authorization is separate from statewide human editorial certification. The frozen checkpoint-97 copy-baseline metadata is retained exactly for provenance; the current deployment authorization is recorded in combined-release-evidence.json. The remediation register stays open.
+
+Production assets are generated from the immutable editorial input and design adapters. The seven-asset allowlist, exact hashes, source/date/lesson/category/content guards, strict scanner and notebook semantics remain enforced. Prototype preservation tests use that pinned unpatched input; `scripts/check_design_build.py` additionally proves exact reproduction of all seven production assets. This change in the test/build contract is recorded in the release evidence and CI. Source workbooks, private research, earlier seals and deferred archive transfers remain untouched.
+
+## Retained earlier implementation history
 
 The November 19 candidate brings the completed C57 narratives and Review27
 categories into the existing standalone atlas. C21 remains factual authority.

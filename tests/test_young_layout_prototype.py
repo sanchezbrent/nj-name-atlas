@@ -2,6 +2,7 @@
 from pathlib import Path
 import sys
 import unittest
+from prototype_source import source_html, source_ref
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -11,7 +12,7 @@ import build_layout_prototype as layout
 class YoungLayoutTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.source = (ROOT / 'docs/young-explorers/index.html').read_text()
+        cls.source = source_html('young-explorers')
         cls.candidate, cls.report = layout.transform_young(cls.source)
 
     def test_original_data_runtime_csp_and_all_learning_surfaces_survive(self):
@@ -51,7 +52,7 @@ class YoungLayoutTests(unittest.TestCase):
                 layout.transform_young(self.source.replace(original, changed, 1))
 
     def test_wrong_edition_reapplication_and_changed_extension_fail_closed(self):
-        for source in (self.candidate, (ROOT / 'docs/primary/index.html').read_text()):
+        for source in (self.candidate, source_html('primary')):
             with self.assertRaises(layout.ContractError):
                 layout.transform_young(source)
         extension = layout.navigation_extension()

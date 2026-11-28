@@ -14,13 +14,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 1663,
-      "sha256": "6d89eae2378a6c196ccab18367df67bb1ea9ba031c96e504b76e41954635a19e"
+      "bytes": 1683,
+      "sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109"
     },
     {
       "path": "primary/index.html",
-      "bytes": 7424793,
-      "sha256": "e3c149aee53508e97a110c9a5c59b2bae1cc85dc7699daee5020255ce5e55728"
+      "bytes": 7474149,
+      "sha256": "39660a0fe15798ab60931b1e07a295a453908e04f1b3a42d638e92f847c954e1"
     },
     {
       "path": "robots.txt",
@@ -29,13 +29,13 @@
     },
     {
       "path": "styles.css",
-      "bytes": 1745,
-      "sha256": "4a48be8713047fb8a78a0855cf2e7fe3226375fe54c384a98bfb61e8ebbeeb97"
+      "bytes": 5122,
+      "sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a"
     },
     {
       "path": "young-explorers/index.html",
-      "bytes": 7503137,
-      "sha256": "5c96f4e135420f90b0cdd477d6fb9572c1d29b173526c184b8da619315ff07cc"
+      "bytes": 7555993,
+      "sha256": "2924d04816919c16bed59a83f1df5e1a5f14545191ccbd77a230105d7c061d01"
     }
   ]
 }
