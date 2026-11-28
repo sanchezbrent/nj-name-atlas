@@ -1,0 +1,34 @@
+name: Editorial and design integration rehearsal
+on:
+  pull_request:
+    paths:
+      - 'prototypes/**'
+      - 'scripts/build_*prototype.py'
+      - 'scripts/rehearse_editorial_integration.py'
+      - 'tests/test_editorial_integration.py'
+      - 'project/EDITORIAL_DESIGN_INTEGRATION.md'
+      - '.github/workflows/editorial-integration.yml'
+permissions:
+  contents: read
+concurrency:
+  group: editorial-integration-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  combined-candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read design and saved editorial history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Rehearse the recorded editorial snapshot with all accepted design layers
+        run: python3 scripts/rehearse_editorial_integration.py --output-dir "$RUNNER_TEMP/atlas-editorial-integration"
+      - name: Verify native navigation and retained-map behavior
+        run: |
+          node tests/layout_navigation.mjs
+          node tests/site_navigation.mjs
+          node tests/performance.mjs
+      - name: Prove publishing sources, baselines and original pin stayed exact
+        run: git diff --exit-code HEAD -- docs project/asset-baseline.json project/content-baseline.json prototypes/primary-layout/checkpoint.json

@@ -1,0 +1,10 @@
+{
+  "stage": "INTEGRATION-1",
+  "source_commit": "f8d58de77ec3caa022a415ece178e354412f7496",
+  "source_checkpoint": "project/PUBLIC_COPY_CHECKPOINT_88.md",
+  "source_pr": "https://github.com/sanchezbrent/nj-name-atlas/pull/5",
+  "design_commit": "77a35bb5f0384f46c43e207cafb7e82caf6f4b25",
+  "design_pr": "https://github.com/sanchezbrent/nj-name-atlas/pull/9",
+  "status": "Integration rehearsal only; editorial and publication acceptance remain separate",
+  "publication_cleared": false
+}
