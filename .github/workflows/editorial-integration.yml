@@ -2,6 +2,9 @@ name: Editorial and design integration rehearsal
 on:
   pull_request:
     paths:
+      - 'scripts/build_production.py'
+      - 'scripts/check_design_build.py'
+      - 'project/production-*.json'
       - 'prototypes/**'
       - 'scripts/build_*prototype.py'
       - 'scripts/rehearse_editorial_integration.py'
@@ -25,6 +28,8 @@ jobs:
           persist-credentials: false
       - name: Rehearse the recorded editorial snapshot with all accepted design layers
         run: python3 scripts/rehearse_editorial_integration.py --output-dir "$RUNNER_TEMP/atlas-editorial-integration"
+      - name: Reproduce the corrected production build separately from the frozen rehearsal
+        run: python3 scripts/check_design_build.py
       - name: Verify native navigation and retained-map behavior
         run: |
           node tests/layout_navigation.mjs

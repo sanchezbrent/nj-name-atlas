@@ -2,6 +2,9 @@ name: Isolated performance prototype
 on:
   pull_request:
     paths:
+      - 'scripts/build_production.py'
+      - 'scripts/check_design_build.py'
+      - 'project/production-*.json'
       - 'prototypes/performance/**'
       - 'scripts/build_performance_prototype.py'
       - 'scripts/build_layout_prototype.py'

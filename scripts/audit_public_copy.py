@@ -18,6 +18,9 @@ from check_project import Page, expand_payload
 from project_public_copy import literal, unpack
 
 PATTERNS = {
+    "source_access_workflow": re.compile(
+        r"\b(?:unavailable|inaccessible)\s+(?:webpage|source)\s+(?:lead|candidate)\b", re.I
+    ),
     "original_research_control": re.compile(r"original\s+research\s+wording", re.I),
     "internal_audit_id": re.compile(r"\bAS-\d{2,}\b", re.I),
     "source_not_inspected": re.compile(

@@ -2,6 +2,9 @@ name: Isolated layout prototype
 on:
   pull_request:
     paths:
+      - 'scripts/build_production.py'
+      - 'scripts/check_design_build.py'
+      - 'project/production-*.json'
       - 'prototypes/primary-layout/**'
       - 'scripts/build_layout_prototype.py'
       - 'tests/test_layout_prototype.py'

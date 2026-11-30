@@ -1,5 +1,6 @@
 """A rebased asset hash must not hide drift from the pinned design build."""
 import json
+import shutil
 from pathlib import Path
 import sys
 import tempfile
@@ -18,7 +19,13 @@ class ProductionBuildTests(unittest.TestCase):
             fixture = Path(folder)
             (fixture / 'project').mkdir()
             (fixture / 'project/production-build.json').write_text(json.dumps(manifest))
-            build.site.build(manifest['editorial_source_commit'], fixture / 'docs', retained_map=True, young_layout=True)
+            for name in ('production-copy-corrections.json','production-copy-baseline.json'):
+                shutil.copyfile(ROOT / 'project' / name, fixture / 'project' / name)
+            assets, _ = build.production.compose(fixture)
+            for path,data in assets.items():
+                target=fixture/'docs'/path
+                target.parent.mkdir(parents=True,exist_ok=True)
+                target.write_bytes(data)
             with patch.object(build, 'ROOT', fixture):
                 self.assertEqual(build.check()['reproduced_assets'], 7)
                 asset = fixture / 'docs/young-explorers/index.html'

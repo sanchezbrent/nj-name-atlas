@@ -39,3 +39,13 @@ Checkpoint handoffs must include the general progress tracker and active-work ET
 with research coverage separated from website and release work. Stop at checkpoints.
 
 The production pages now compose the current reviewed editorial snapshot with the shared design adapters. Before editing generated assets, read project/production-build.json and project/combined-release-evidence.json. Run `python3 scripts/check_design_build.py` to verify all seven output identities. Prototype negative tests load the pinned pre-design Git blobs; production checks still inspect the actual shipped pages. Quality CI fetches only that immutable source for reproduction. Keep the copy/content baselines and correction maps exact; a reviewed presentation change may update only its asset identities and evidence.
+
+The Hanover source-title draft adds a separate, hash-bound correction layer after
+design composition. Read [its evidence](project/SOURCE_TITLE_CORRECTION.md) before
+changing it. `python3 scripts/build_production.py --output-dir /new/outside/git/path`
+reproduces all seven current draft assets. The original copy baseline and 14,681
+proposals remain exact. `production-copy-baseline.json` supplies only four current
+identity hashes per edition; it cannot override reader, authority or category
+semantics. The accepted Primary design hash is checked before correction, and
+the complete corrected output is checked separately. Never patch generated pages
+without reproducing them and recording the semantic and asset evidence first.

@@ -2,6 +2,17 @@
 
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
+## Source-title correction draft — November 30, 2026
+
+[The scoped correction](SOURCE_TITLE_CORRECTION.md) uses “The Making of Morris”
+as Hanover's S1495 bibliography title in both editions. Two public copy fields
+and eight derived guard bindings change. No historical, source-role, citation,
+date, design, discovery or notebook decision changes. The original editorial
+input, 14,681 proposals and frozen copy/content baselines remain exact.
+This draft is separate from the live November 28 release. All source holds
+continue and statewide human editorial sign-offs remain zero. Stop at the checked
+draft checkpoint; no merge or deployment is part of this correction checkpoint.
+
 ## Current combined build — November 28, 2026
 
 The owner requested publication of the current reviewed copy with the accepted Primary design and a closely aligned Young Explorers layout, and explicitly unblocked deployment. See [Young parity](YOUNG_EXPLORERS_PARITY.md), [production build inputs](production-build.json) and [seven-asset release evidence](combined-release-evidence.json). Publication and actual-host readback are tracked in [issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
