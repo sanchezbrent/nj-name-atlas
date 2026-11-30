@@ -42,6 +42,23 @@ def tracked_paths(root):
     p=subprocess.run(['git','-C',str(root),'ls-files','--cached','--others','--exclude-standard','-z'],capture_output=True)
     if p.returncode==0:return [Path(x) for x in p.stdout.decode().split('\0') if x]
     return [p.relative_to(root) for p in root.rglob('*') if p.is_file() and '.git' not in p.parts and '__pycache__' not in p.parts]
+
+def production_copy_baseline(root, publication):
+    """Overlay current identities without rewriting the frozen copy checkpoint."""
+    path=root/'project/production-copy-baseline.json'
+    if not path.exists():return None
+    current=json.loads(path.read_text())
+    require(hashlib.sha256((root/'project/public-copy-baseline.json').read_bytes()).hexdigest()==current['base_copy_baseline_sha256'],
+            'Frozen copy baseline changed')
+    corrections=json.loads((root/'project/production-copy-corrections.json').read_text())
+    manifest=json.loads((root/'project/production-build.json').read_text())
+    require(hashlib.sha256(stable_bytes(corrections)).hexdigest()==current['copy_corrections_sha256']==manifest['copy_corrections_sha256'],
+            'Production copy correction manifest identity changed')
+    require(set(current['editions'])==set(publication['editions']), 'Production edition scope changed')
+    fields={'payload_sha256','expanded_canonical_sha256','editorial_sha256','overlay_sha256'}
+    require(all(set(row)==fields for row in current['editions'].values()), 'Protected copy baseline override')
+    return current
+
 def check(root,syntax=True):
     root=Path(root).resolve();site=root/'docs'
     baseline=json.loads((root/'project/asset-baseline.json').read_text())['assets']
@@ -65,6 +82,7 @@ def check(root,syntax=True):
     if syntax:require(node is not None,'Node.js 22 or newer is required for syntax checks.')
     corpus=json.loads((root/'project/content-baseline.json').read_text())
     publication=json.loads((root/'project/public-copy-baseline.json').read_text()) if (root/'project/public-copy-baseline.json').exists() else None
+    production=production_copy_baseline(root,publication) if publication else None
     if publication and publication.get('corrections_sha256'):
         corrections=json.loads((root/'project/public-copy-corrections.json').read_text())
         require(hashlib.sha256(stable_bytes(corrections)).hexdigest()==publication['corrections_sha256'],'Copy proposal manifest identity changed')
@@ -79,6 +97,7 @@ def check(root,syntax=True):
         require(len(data)==1,edition+': missing versioned pilot payload')
         packed=json.loads(data[0]['text'])
         approved_corpus=publication['editions'][edition] if publication else corpus['editions'][edition]
+        if production:approved_corpus=dict(approved_corpus,**production['editions'][edition])
         require(packed.get('encoding')=='gzip-base64',edition+': unexpected payload encoding')
         raw=gzip.decompress(base64.b64decode(packed['payload'],validate=True))
         digest=hashlib.sha256(raw).hexdigest()
@@ -100,6 +119,12 @@ def check(root,syntax=True):
                     value=payload
                     for part in row['path']:value=value[part]
                     require(value==row['replacement'],edition+': explicit copy proposal missing')
+            if production:
+                for row in json.loads((root/'project/production-copy-corrections.json').read_text())['changes']:
+                    if row['edition']!=edition:continue
+                    value=payload
+                    for part in row['path']:value=value[part]
+                    require(value==row['replacement'],edition+': production title correction missing')
             for code,view in payload['views'].items():
                 require(set(view['profile'])<=PROFILE_FIELDS|{'referent','earlier'},edition+': private profile field reintroduced')
                 require(payload['view_guards'][code]==stable_bytes(view).decode(),edition+': public view guard mismatch')

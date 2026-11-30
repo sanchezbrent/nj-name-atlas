@@ -10,6 +10,12 @@ import json
 
 
 class PublicCopyAuditTests(unittest.TestCase):
+    def test_source_access_workflow_is_flagged_without_flagging_history(self):
+        status=' '.join(['unavailable', 'webpage', 'lead'])
+        self.assertIn('source_access_workflow', find_candidates('Example bibliography — '+status))
+        self.assertEqual([], find_candidates('The bridge became unavailable during the 1882 flood.'))
+        self.assertEqual([], find_candidates('The Making of Morris'))
+
     def test_internal_original_wording_panel_is_flagged(self):
         self.assertIn("original_research_control",
                       find_candidates("Original research wording"))

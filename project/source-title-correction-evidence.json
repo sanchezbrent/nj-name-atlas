@@ -1,0 +1,246 @@
+{
+  "stage": "CHECKED_SOURCE_TITLE_CORRECTION_DRAFT",
+  "public_input_commit": "baff55671f32fd18795c74ec4d6655b83b0a8156",
+  "semantic_copy_fields": 2,
+  "derived_guard_bindings": 8,
+  "rows": [
+    {
+      "edition": "primary",
+      "owner": "embedded",
+      "path": [
+        "views",
+        "1412",
+        "sources",
+        "S1495",
+        "title"
+      ],
+      "before_sha256": "d024c1d72d8fb53451b6ba9ff07a96f20043f3feb56cf19224e7172fbb185edf",
+      "after_sha256": "613a9b6d9cccfaa912fec826ac2589121f53fbc9b9b8236ef6e82b9581ee0366",
+      "role": "COPY_FIELD"
+    },
+    {
+      "edition": "primary",
+      "owner": "embedded",
+      "path": [
+        "view_guards",
+        "1412"
+      ],
+      "before_sha256": "b6d3f807304b76a7d84512bef2bc6ba74ac81c3448654521916304db8b5abfe4",
+      "after_sha256": "783e11b09af8b419ca2ea2220f0b2ef4acb4e4ea31211f1f90265dce66055f70",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "primary",
+      "owner": "embedded",
+      "path": [
+        "editorial",
+        "1412",
+        "expected_data"
+      ],
+      "before_sha256": "b6d3f807304b76a7d84512bef2bc6ba74ac81c3448654521916304db8b5abfe4",
+      "after_sha256": "783e11b09af8b419ca2ea2220f0b2ef4acb4e4ea31211f1f90265dce66055f70",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "primary",
+      "owner": "embedded",
+      "path": [
+        "editorial",
+        "1412",
+        "sidebar",
+        "expected_data"
+      ],
+      "before_sha256": "b6d3f807304b76a7d84512bef2bc6ba74ac81c3448654521916304db8b5abfe4",
+      "after_sha256": "783e11b09af8b419ca2ea2220f0b2ef4acb4e4ea31211f1f90265dce66055f70",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "primary",
+      "owner": "category_overlay",
+      "path": [
+        "rows",
+        65,
+        "expected_data"
+      ],
+      "before_sha256": "b6d3f807304b76a7d84512bef2bc6ba74ac81c3448654521916304db8b5abfe4",
+      "after_sha256": "783e11b09af8b419ca2ea2220f0b2ef4acb4e4ea31211f1f90265dce66055f70",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "young-explorers",
+      "owner": "embedded",
+      "path": [
+        "views",
+        "1412",
+        "sources",
+        "S1495",
+        "title"
+      ],
+      "before_sha256": "d024c1d72d8fb53451b6ba9ff07a96f20043f3feb56cf19224e7172fbb185edf",
+      "after_sha256": "613a9b6d9cccfaa912fec826ac2589121f53fbc9b9b8236ef6e82b9581ee0366",
+      "role": "COPY_FIELD"
+    },
+    {
+      "edition": "young-explorers",
+      "owner": "embedded",
+      "path": [
+        "view_guards",
+        "1412"
+      ],
+      "before_sha256": "39e86df41e0df9d3127c17e90c78eeaeecbdd94916cb513ca722a2e225e05c63",
+      "after_sha256": "d1a8935abe0015bce4fde814d06974e7aa851aa573da0f933c1f1d9ea116c61e",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "young-explorers",
+      "owner": "embedded",
+      "path": [
+        "editorial",
+        "1412",
+        "expected_data"
+      ],
+      "before_sha256": "39e86df41e0df9d3127c17e90c78eeaeecbdd94916cb513ca722a2e225e05c63",
+      "after_sha256": "d1a8935abe0015bce4fde814d06974e7aa851aa573da0f933c1f1d9ea116c61e",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "young-explorers",
+      "owner": "embedded",
+      "path": [
+        "editorial",
+        "1412",
+        "sidebar",
+        "expected_data"
+      ],
+      "before_sha256": "39e86df41e0df9d3127c17e90c78eeaeecbdd94916cb513ca722a2e225e05c63",
+      "after_sha256": "d1a8935abe0015bce4fde814d06974e7aa851aa573da0f933c1f1d9ea116c61e",
+      "role": "DERIVED_GUARD"
+    },
+    {
+      "edition": "young-explorers",
+      "owner": "category_overlay",
+      "path": [
+        "rows",
+        65,
+        "expected_data"
+      ],
+      "before_sha256": "39e86df41e0df9d3127c17e90c78eeaeecbdd94916cb513ca722a2e225e05c63",
+      "after_sha256": "d1a8935abe0015bce4fde814d06974e7aa851aa573da0f933c1f1d9ea116c61e",
+      "role": "DERIVED_GUARD"
+    }
+  ],
+  "assets": [
+    {
+      "path": ".nojekyll",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "before_bytes": 0,
+      "after_bytes": 0,
+      "changed": false
+    },
+    {
+      "path": "404.html",
+      "before_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "after_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "before_bytes": 352,
+      "after_bytes": 352,
+      "changed": false
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "after_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "before_bytes": 1683,
+      "after_bytes": 1683,
+      "changed": false
+    },
+    {
+      "path": "primary/index.html",
+      "before_sha256": "39660a0fe15798ab60931b1e07a295a453908e04f1b3a42d638e92f847c954e1",
+      "after_sha256": "ca221c9273899fca9451a79d091c2ddd769084b8cb6590086ce9c08f2d7c0d12",
+      "before_bytes": 7474149,
+      "after_bytes": 7474029,
+      "changed": true
+    },
+    {
+      "path": "robots.txt",
+      "before_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "after_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "before_bytes": 26,
+      "after_bytes": 26,
+      "changed": false
+    },
+    {
+      "path": "styles.css",
+      "before_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "after_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "before_bytes": 5122,
+      "after_bytes": 5122,
+      "changed": false
+    },
+    {
+      "path": "young-explorers/index.html",
+      "before_sha256": "2924d04816919c16bed59a83f1df5e1a5f14545191ccbd77a230105d7c061d01",
+      "after_sha256": "2e1ba544b2db822329605f32a4903b80a9ca1eb408c30beba0aa89fa3b73c68d",
+      "before_bytes": 7555993,
+      "after_bytes": 7555881,
+      "changed": true
+    }
+  ],
+  "invariants": {
+    "all_14681_previous_proposals": "EXACT",
+    "C21_C57_Review27": "UNCHANGED",
+    "other_563_views_per_edition": "EXACT",
+    "all_564_reader_records_per_edition": "EXACT",
+    "event_date_citation_source_URLs": "EXACT",
+    "source_holds": "ALL_CONTINUE",
+    "notebook_runtime": "EXACT",
+    "human_editorial_signoffs": 0
+  },
+  "baseline_review": "Evidence recorded and scoped semantic differences asserted before writing candidate asset identities",
+  "new_dependencies": 0,
+  "merge_or_deployment_performed": false,
+  "automated_checks": {
+    "python_tests": 81,
+    "syntax_checks": 6,
+    "runtime_assertions": 5952,
+    "notebook_assertions": 16,
+    "renderer_assertions": 92,
+    "navigation_assertions": 40,
+    "edition_link_assertions": 21,
+    "reproduced_assets": 7,
+    "strict_candidates_per_edition": 0
+  },
+  "fresh_rendered_QA": {
+    "status": "PASS_BOUNDED_AGENT_QA",
+    "main_interactions": 205,
+    "Young_features": 115,
+    "editions": [
+      "primary",
+      "young-explorers"
+    ],
+    "layouts": [
+      "1440x1000",
+      "390x844"
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "keyboard_focus_search_sources_journey_deep_panel_event_routes": true,
+    "eligible_tours": true,
+    "Young_vocabulary_investigation_evidence": true,
+    "notebook": "Invented notes in fresh nonpersistent contexts only",
+    "page_errors": 0,
+    "affected_event_citation_route_checks": 49,
+    "total_interactions": 369
+  },
+  "limits": [
+    "Bounded agent QA, not human editorial acceptance",
+    "No physical-device or assistive-technology testing",
+    "No formal contrast, native-print or native-download acceptance",
+    "No external-source inspection or source-role adjudication",
+    "No new statewide rendered coverage claim"
+  ],
+  "portable_gzip_header": "Fixed OS marker 255; macOS/Linux exact bytes enforced. Decoded identities unchanged."
+}

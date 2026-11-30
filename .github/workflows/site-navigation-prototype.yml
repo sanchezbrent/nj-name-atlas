@@ -2,6 +2,9 @@ name: Isolated site navigation prototype
 on:
   pull_request:
     paths:
+      - 'scripts/build_production.py'
+      - 'scripts/check_design_build.py'
+      - 'project/production-*.json'
       - 'prototypes/site-navigation/**'
       - 'scripts/build_site_navigation_prototype.py'
       - 'scripts/build_layout_prototype.py'

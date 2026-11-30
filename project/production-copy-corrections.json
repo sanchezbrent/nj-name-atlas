@@ -1,0 +1,35 @@
+{
+  "scope": "Hanover source-title correction in both editions; source roles and historical decisions unchanged",
+  "changes": [
+    {
+      "edition": "primary",
+      "code": "1412",
+      "path": [
+        "views",
+        "1412",
+        "sources",
+        "S1495",
+        "title"
+      ],
+      "expected_sha256": "d024c1d72d8fb53451b6ba9ff07a96f20043f3feb56cf19224e7172fbb185edf",
+      "replacement": "The Making of Morris",
+      "before_view_sha256": "ba00a12d675b902daa4dffa362dfaf09f8913ddebdf159d65a7fc10c1fe9bcaf",
+      "after_view_sha256": "1921f83bd8a2e8ce724382682ea185e5537cda68672ea10a79d749e83965b525"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1412",
+      "path": [
+        "views",
+        "1412",
+        "sources",
+        "S1495",
+        "title"
+      ],
+      "expected_sha256": "d024c1d72d8fb53451b6ba9ff07a96f20043f3feb56cf19224e7172fbb185edf",
+      "replacement": "The Making of Morris",
+      "before_view_sha256": "754b3f76049adb0341a9bbc612851d361ba7f6e6c31982160419501f21a9b127",
+      "after_view_sha256": "62b260cdc6037ee9a2171d9df5081161696f813f1d205912a61c5b89ac5c0b34"
+    }
+  ]
+}

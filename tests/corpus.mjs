@@ -6,6 +6,12 @@ import {createHash} from 'node:crypto';
 
 const baseline=JSON.parse(fs.readFileSync(new URL('../project/content-baseline.json',import.meta.url)));
 const publication=JSON.parse(fs.readFileSync(new URL('../project/public-copy-baseline.json',import.meta.url)));
+const productionPath=new URL('../project/production-copy-baseline.json',import.meta.url);
+if(fs.existsSync(productionPath)){
+  const production=JSON.parse(fs.readFileSync(productionPath));
+  assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../project/public-copy-baseline.json',import.meta.url))).digest('hex'),production.base_copy_baseline_sha256);
+  for(const [edition,identities] of Object.entries(production.editions))Object.assign(publication.editions[edition],identities);
+}
 let assertions=0;
 const check=(value,label)=>{assert.ok(value,label);assertions++;};
 const canonical=value=>Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])])):value;
@@ -47,6 +53,15 @@ for(const edition of ['primary','young-explorers']){
   const source=Object.fromEntries(Object.keys(payload.views).map(code=>[code,core.profileFor(code)]));
   const original=JSON.stringify(source);
   const profiles=apply(source,core,payload,overlay,labels);
+  if(fs.existsSync(productionPath)){
+    const title=payload.views['1412'].sources.S1495.title;
+    check(title==='The Making of Morris','corrected public source title '+edition);
+    payload.views['1412'].sources.S1495.title='Synthetic stale bibliography title';
+    check(core.editorialFor('1412')===null,'changed bibliography rejects story '+edition);
+    check(apply(source,core,payload,overlay,labels)['1412'].current_origin!=='people','changed bibliography rejects category '+edition);
+    payload.views['1412'].sources.S1495.title=title;
+    check(!!core.editorialFor('1412')&&apply(source,core,payload,overlay,labels)['1412'].current_origin==='people','corrected bibliography bindings restore story and category '+edition);
+  }
   check(Object.keys(profiles).length===564,'564 runtime profiles '+edition);
   check(overlay.rows.length===baseline.mappings,'all reviewed category mappings '+edition);
   const counts={};
