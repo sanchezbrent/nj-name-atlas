@@ -1,10 +1,12 @@
 """Corrections must reject stale input rather than silently rebinding it."""
 import copy
+import base64
 import json
 from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
@@ -25,6 +27,18 @@ class ProductionCopyTests(unittest.TestCase):
         block=next(s['text'] for s in page.scripts if s['attrs'].get('id')=='atlas-pilot-data')
         payload=unpack(json.loads(block));change(payload)
         return self.source.replace(block,compact(pack(payload)),1)
+
+    def test_gzip_platform_variants_produce_identical_checked_bytes(self):
+        value={'title':'Synthetic bibliography'}
+        outputs=[]
+        for os_byte in (3,19,255):
+            wrapper=pack(value);compressed=bytearray(base64.b64decode(wrapper['payload']))
+            compressed[9]=os_byte;wrapper['payload']=base64.b64encode(compressed).decode()
+            with patch.object(production,'source_pack',return_value=wrapper):
+                outputs.append(production.pack(value))
+        self.assertEqual(outputs[0],outputs[1]);self.assertEqual(outputs[1],outputs[2])
+        self.assertEqual(unpack(outputs[0]),value)
+        self.assertEqual(base64.b64decode(outputs[0]['payload'])[9],255)
 
     def test_stale_story_binding_is_rejected(self):
         html=self.change_payload(lambda p:p['view_guards'].__setitem__('1412','synthetic stale guard'))

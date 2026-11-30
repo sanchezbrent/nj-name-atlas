@@ -157,7 +157,7 @@
     {
       "path": "primary/index.html",
       "before_sha256": "39660a0fe15798ab60931b1e07a295a453908e04f1b3a42d638e92f847c954e1",
-      "after_sha256": "7c75cb615ccfc6cb13e49b56916ea2f7d667d208c2c947e55630dd63a488fef5",
+      "after_sha256": "ca221c9273899fca9451a79d091c2ddd769084b8cb6590086ce9c08f2d7c0d12",
       "before_bytes": 7474149,
       "after_bytes": 7474029,
       "changed": true
@@ -181,7 +181,7 @@
     {
       "path": "young-explorers/index.html",
       "before_sha256": "2924d04816919c16bed59a83f1df5e1a5f14545191ccbd77a230105d7c061d01",
-      "after_sha256": "7f1665859bd1219a9ffe498acb50acb7e4b94345a5d9b7d4736995eab62e7acb",
+      "after_sha256": "2e1ba544b2db822329605f32a4903b80a9ca1eb408c30beba0aa89fa3b73c68d",
       "before_bytes": 7555993,
       "after_bytes": 7555881,
       "changed": true
@@ -201,7 +201,7 @@
   "new_dependencies": 0,
   "merge_or_deployment_performed": false,
   "automated_checks": {
-    "python_tests": 80,
+    "python_tests": 81,
     "syntax_checks": 6,
     "runtime_assertions": 5952,
     "notebook_assertions": 16,
@@ -241,5 +241,6 @@
     "No formal contrast, native-print or native-download acceptance",
     "No external-source inspection or source-role adjudication",
     "No new statewide rendered coverage claim"
-  ]
+  ],
+  "portable_gzip_header": "Fixed OS marker 255; macOS/Linux exact bytes enforced. Decoded identities unchanged."
 }

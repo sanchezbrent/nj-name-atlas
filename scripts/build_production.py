@@ -6,6 +6,7 @@ separate layer changes source titles and their derived context bindings only.
 No source verification, historical decision or publication clearance is implied.
 """
 import argparse
+import base64
 import copy
 import json
 from pathlib import Path
@@ -13,9 +14,19 @@ import tempfile
 
 import build_site_navigation_prototype as site
 from check_project import Page, stable_bytes
-from project_public_copy import compact, digest, literal, pack, unpack
+from project_public_copy import compact, digest, literal, pack as source_pack, unpack
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def pack(value):
+    """Normalize gzip's platform byte while retaining the payload identity check."""
+    wrapper = source_pack(value)
+    compressed = bytearray(base64.b64decode(wrapper['payload'], validate=True))
+    site.layout.require(compressed[:4] == b'\x1f\x8b\x08\x00', 'Unexpected gzip header.')
+    compressed[9] = 255  # Fixed platform marker for portable byte reproduction.
+    wrapper['payload'] = base64.b64encode(compressed).decode()
+    return wrapper
 
 
 def correction_spec(root, manifest):

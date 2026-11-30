@@ -29,6 +29,8 @@ It then applies the separate correction, refusing stale field hashes or story
 and category context. It recovers every original byte outside the two compressed
 data owners. `scripts/check_design_build.py` reproduces all seven corrected
 assets and checks the new four-hash baseline for each edition.
+The correction layer uses a fixed gzip OS header byte so macOS and Linux
+produce identical packed bytes. Decoded payload identities stay separately checked.
 
 `public-copy-baseline.json`, `public-copy-corrections.json`, the C21/C57 content
 baseline and the November 28 release evidence remain unchanged.
@@ -47,7 +49,7 @@ clearance. Fresh rendered QA must use this corrected build in both editions,
 desktop/phone layouts and light/dark themes, with keyboard/focus, search, sources,
 journey, deep-panel, event-route and eligible tour coverage.
 
-Local checks pass: 80 Python tests, six syntax checks, 5,952 runtime assertions,
+Local checks pass: 81 Python tests, six syntax checks, 5,952 runtime assertions,
 16 notebook assertions, 92 renderer assertions, 40 navigation assertions and
 21 edition-link assertions. All seven assets reproduce and strict scanning
 finds zero candidates in both editions. Fresh browser QA passes 205 paired
