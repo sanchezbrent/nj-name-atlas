@@ -2,16 +2,26 @@
 
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
-## Source-title correction draft — November 30, 2026
+## Current publication input — November 30, 2026
+
+The owner selected the merge/publication and actual-host verification checkpoint
+for [the checked source-title correction](SOURCE_TITLE_CORRECTION.md).
+[Publication evidence](source-title-release-evidence.json) pins its unchanged
+assets and records this authorization. Merge, Pages deployment and live readback
+are tracked in [issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
+This publishing instruction is separate from statewide human editorial acceptance;
+sign-offs remain zero and every source question/hold continues.
+
+## Retained correction draft — November 30, 2026
 
 [The scoped correction](SOURCE_TITLE_CORRECTION.md) uses “The Making of Morris”
 as Hanover's S1495 bibliography title in both editions. Two public copy fields
 and eight derived guard bindings change. No historical, source-role, citation,
 date, design, discovery or notebook decision changes. The original editorial
 input, 14,681 proposals and frozen copy/content baselines remain exact.
-This draft is separate from the live November 28 release. All source holds
-continue and statewide human editorial sign-offs remain zero. Stop at the checked
-draft checkpoint; no merge or deployment is part of this correction checkpoint.
+The earlier draft/review checkpoint was separate from the November 28 live
+release and performed no merge or deployment. The owner subsequently selected
+publication as recorded above. All source holds and zero human sign-offs remain.
 
 ## Current combined build — November 28, 2026
 

@@ -1,4 +1,10 @@
-# Hanover source-title correction draft
+# Hanover source-title correction
+
+The owner selected publication of this checked correction on November 30, 2026,
+after its bounded implementation review. [Publication evidence](source-title-release-evidence.json)
+records authorization and unchanged asset identities; merge, deployment and
+actual-host readback are tracked in [issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
+No publishing instruction supplies statewide human editorial acceptance.
 
 The bibliography title for source S1495 is now “The Making of Morris” in Hanover
 (town 1412, NJM-0444), in both editions. A source-access workflow annotation is
@@ -59,10 +65,12 @@ served candidate hashes and corrected link focus in both themes. This is bounded
 assistive-technology, formal-contrast, native-print/download or external-source
 acceptance. It adds no statewide human sign-off.
 
-This checkpoint produces a checked draft only. The existing live build stays at
-`baff55671f32fd18795c74ec4d6655b83b0a8156`; no merge or deployment is performed.
+The earlier draft and review checkpoints performed no merge or deployment.
+The prior live build `baff55671f32fd18795c74ec4d6655b83b0a8156` remains the rollback
+input. The owner subsequently selected the publication/live-verification milestone.
 Research is unchanged; export and implementation contain the scoped correction;
-editorial acceptance remains pending; testing is recorded with the draft.
-The next checkpoint is review of this concrete correction and its checks,
-provisionally 10–20 active minutes excluding review/access/CI waits. Statewide
-human acceptance and source adjudication have no reliable ETA.
+editorial acceptance remains pending. Publication work is provisionally 10–20
+active minutes excluding CI/access waits, with actual outcomes recorded in issue #4
+and private continuation evidence. Stop after publication/readback; no additional
+historical research is included. Statewide human acceptance and source adjudication
+have no reliable ETA.

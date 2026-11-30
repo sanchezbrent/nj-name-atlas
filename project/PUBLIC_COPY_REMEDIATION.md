@@ -4,6 +4,17 @@
 
 Implementation tracking: [Issue #4](https://github.com/sanchezbrent/nj-name-atlas/issues/4).
 
+## Owner-selected source-title publication — November 30, 2026
+
+After the checked draft and bounded implementation review, the owner selected
+merge/publication and live verification of the two Hanover source-title fields.
+[Publication evidence](source-title-release-evidence.json) pins the unchanged
+candidate assets and authorization. This is a scoped publishing instruction,
+not human editorial certification or source verification. All 14,681 earlier
+proposals, C21/C57/Review27 and source/discovery holds remain preserved; human
+decisions remain zero and this register stays open. Actual publication/readback
+status is recorded in issue #4.
+
 ## Owner-authorized combined publication — November 28, 2026
 
 The owner requested publishing the latest combined build to the live GitHub Pages address and explicitly stated deployment is unblocked again. [Release evidence](combined-release-evidence.json) records that authorization and the exact inputs/assets. It supersedes the earlier deployment stop for this build; it does not assert statewide human editorial acceptance, resolve historical uncertainty or release any source/discovery hold. Human editorial sign-offs remain zero, all 14,681 proposals remain preserved, and this register remains open. New combined-build and Young-parity QA supplement the historical coverage below. The prior hidden Young tour UI is deliberately exposed under More ways to explore, using only the same guarded eligible records.
