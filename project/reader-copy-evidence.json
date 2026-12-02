@@ -1,0 +1,405 @@
+{
+  "scope": "14 individually approved reader fields across 13 municipalities; style-only release.",
+  "base_commit": "3f081481ddaa730f66077742c409abab4fea9558",
+  "reader_corrections_sha256": "ee709a1b97e945509c6b285e987e7688937ef1322ce66c5f5b8b09a9e208dae8",
+  "editions": {
+    "primary": {
+      "approved_reader_fields": 10,
+      "summary_mirrors": 8,
+      "payload_leaf_differences": [
+        [
+          "views",
+          "0242",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0244",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0224",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0208",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1312",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0504",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1422",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0104",
+          "profile",
+          "referent"
+        ],
+        [
+          "view_guards",
+          "0242"
+        ],
+        [
+          "view_guards",
+          "0244"
+        ],
+        [
+          "view_guards",
+          "0224"
+        ],
+        [
+          "view_guards",
+          "0208"
+        ],
+        [
+          "view_guards",
+          "1312"
+        ],
+        [
+          "view_guards",
+          "0504"
+        ],
+        [
+          "view_guards",
+          "1422"
+        ],
+        [
+          "view_guards",
+          "0104"
+        ],
+        [
+          "editorial",
+          "0212",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "1530",
+          "journey",
+          4,
+          "label"
+        ],
+        [
+          "editorial",
+          "0104",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0104",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0104",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0208",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0208",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0208",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0224",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0224",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0224",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0242",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0242",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0242",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0244",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0244",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0244",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0504",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0504",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0504",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1312",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1312",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1312",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1422",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1422",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1422",
+          "sidebar",
+          "expected_data"
+        ]
+      ],
+      "category_binding_changes": 3,
+      "unchanged_outside_payload_and_category_owners": true,
+      "events_and_sources_unchanged": true,
+      "category_decisions_unchanged": true
+    },
+    "young-explorers": {
+      "approved_reader_fields": 4,
+      "summary_mirrors": 3,
+      "payload_leaf_differences": [
+        [
+          "views",
+          "0219",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0213",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1513",
+          "profile",
+          "referent"
+        ],
+        [
+          "view_guards",
+          "0219"
+        ],
+        [
+          "view_guards",
+          "0213"
+        ],
+        [
+          "view_guards",
+          "1513"
+        ],
+        [
+          "editorial",
+          "1530",
+          "journey",
+          4,
+          "label"
+        ],
+        [
+          "editorial",
+          "0213",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0213",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0213",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0219",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0219",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0219",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1513",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1513",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1513",
+          "sidebar",
+          "expected_data"
+        ]
+      ],
+      "category_binding_changes": 0,
+      "unchanged_outside_payload_and_category_owners": true,
+      "events_and_sources_unchanged": true,
+      "category_decisions_unchanged": true
+    }
+  },
+  "assets": [
+    {
+      "path": ".nojekyll",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "before_bytes": 0,
+      "after_bytes": 0
+    },
+    {
+      "path": "404.html",
+      "before_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "after_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "before_bytes": 352,
+      "after_bytes": 352
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "after_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "before_bytes": 1683,
+      "after_bytes": 1683
+    },
+    {
+      "path": "primary/index.html",
+      "before_sha256": "ca221c9273899fca9451a79d091c2ddd769084b8cb6590086ce9c08f2d7c0d12",
+      "after_sha256": "356a0152ae7f05a43d94d22cc8c240bdb417d93db76445e5f31677f70c79c6d2",
+      "before_bytes": 7474029,
+      "after_bytes": 7473837
+    },
+    {
+      "path": "robots.txt",
+      "before_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "after_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "before_bytes": 26,
+      "after_bytes": 26
+    },
+    {
+      "path": "styles.css",
+      "before_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "after_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "before_bytes": 5122,
+      "after_bytes": 5122
+    },
+    {
+      "path": "young-explorers/index.html",
+      "before_sha256": "2e1ba544b2db822329605f32a4903b80a9ca1eb408c30beba0aa89fa3b73c68d",
+      "after_sha256": "3e4aa392ebba820b92a039349e8dd23d849b3cdb6f1176590960457338982b57",
+      "before_bytes": 7555881,
+      "after_bytes": 7555973
+    }
+  ],
+  "frozen_files": {
+    "project/content-baseline.json": "895a4b58c477c5061c1d2216aa86b42887cb2a5bbb1bdcb3daffc5e6ea7d6ebc",
+    "project/public-copy-baseline.json": "7416a2503229a7337b72ea5460aaeb62882c17d192c133ec101da5fee62c4988",
+    "project/public-copy-corrections.json": "5b02ad604c89555c1e11bec12de74fd0d4217b93811b633dfb2d9f0b99f5e5cf",
+    "project/production-copy-corrections.json": "3e5f8b5b3c8f1192d2f2fef9c4e177efac927b31d2831d01d04e1b17ee19e678",
+    "project/combined-release-evidence.json": "d3efd3d13a894759fdb8f90794a562bfd21a8503006f9bcd8415f284b2d7da22",
+    "project/source-title-correction-evidence.json": "5646971f3062f44e49ce5ce0e38eaa2617b9ea8627826f931d61017016061a12"
+  },
+  "statewide_editorial_clearance": false,
+  "research_changes": 0,
+  "remaining_work": "Checked PR publication, Pages deployment and actual-host verification. Broader narrative-flow review follows this release.",
+  "validation": {
+    "python_tests": 89,
+    "runtime_assertions": 5980,
+    "notebook_assertions": 16,
+    "reproduced_assets": 7,
+    "inline_syntax_checks": 6,
+    "strict_scanner_candidates": 0,
+    "rendered_approved_fields": 14,
+    "browser_scope": "Both editions: all eleven selected summaries, the changed paragraph and both final journey steps; desktop light and 360px dark copy wrapping. Existing browser notes were not accessed."
+  }
+}

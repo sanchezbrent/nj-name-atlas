@@ -2,6 +2,17 @@
 
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
+## Approved reader-copy batch — December 2, 2026
+
+The owner individually approved 14 wording fields across 13 towns, then selected
+one combined publication. The [reader-copy correction contract](READER_COPY_CORRECTIONS.md)
+and [exact manifest](production-reader-corrections.json) record the bounded scope.
+Implementation, before/after evidence and bounded local/rendered checks are
+complete. Checked PR publication and live readback are the remaining milestones.
+Allow 10–20 active minutes excluding external check/deployment waits.
+The later narrative-flow review remains deferred until this release finishes.
+All earlier source holds and statewide editorial-clearance limits remain.
+
 ## Current publication input — November 30, 2026
 
 The owner selected the merge/publication and actual-host verification checkpoint

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Reproduce the accepted design, then apply hash-bound public copy corrections.
 
-The pre-design input and its accepted Primary output remain immutable. This
-separate layer changes source titles and their derived context bindings only.
+The pre-design input and its accepted Primary output remain immutable. Separate
+layers apply the reviewed source title and individually approved reader edits.
 No source verification, historical decision or publication clearance is implied.
 """
 import argparse
@@ -15,6 +15,7 @@ import tempfile
 import build_site_navigation_prototype as site
 from check_project import Page, stable_bytes
 from project_public_copy import compact, digest, literal, pack as source_pack, unpack
+import production_reader_copy as reader_copy
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -102,12 +103,49 @@ def transform(html, edition, spec):
                        'overlay_sha256': digest(overlay)}
 
 
+def transform_reader(html, edition, spec):
+    """Change only approved reader fields, mirrors and the required guards."""
+    page = Page()
+    page.feed(html)
+    blocks = [s['text'] for s in page.scripts if s['attrs'].get('id') == 'atlas-pilot-data']
+    site.layout.require(len(blocks) == 1, 'Unexpected reader payload owner.')
+    old_wrapper = blocks[0]
+    original = unpack(json.loads(old_wrapper))
+    payload = reader_copy.apply(original, edition, spec)
+    old_overlay, start, end = literal(html, 'packedCategoryOverlay')
+    overlay = unpack(old_overlay)
+    for row in overlay['rows']:
+        site.layout.require(row['expected_data'] == original['view_guards'][row['code']],
+                            'Stale reader category binding.')
+        row['expected_data'] = payload['view_guards'][row['code']]
+    if 'const youngContent = ' in html:
+        young, _, _ = literal(html, 'youngContent')
+        site.layout.require(all(original['view_guards'][code] == payload['view_guards'][code]
+                                for code in young['stories']),
+                            'Additional Young lesson binding needs review.')
+    candidate = html[:start] + compact(pack(overlay)) + html[end:]
+    new_wrapper = compact(pack(payload))
+    site.layout.require(candidate.count(old_wrapper) == 1, 'Ambiguous reader payload owner.')
+    candidate = candidate.replace(old_wrapper, new_wrapper, 1)
+    _, new_start, new_end = literal(candidate, 'packedCategoryOverlay')
+    restored = candidate[:new_start] + html[start:end] + candidate[new_end:]
+    restored = restored.replace(new_wrapper, old_wrapper, 1)
+    site.layout.require(restored == html, 'Change outside reader data owners.')
+    site.layout.require(reader_copy.apply(payload, edition, spec, reverse=True) == original,
+                        'Reader changes cannot recover the original payload.')
+    return candidate, {'payload_sha256': pack(payload)['sha256'],
+                       'expanded_canonical_sha256': digest(payload),
+                       'editorial_sha256': digest(payload['editorial']),
+                       'overlay_sha256': digest(overlay)}
+
+
 def compose(root=ROOT):
     root = Path(root)
     manifest = json.loads((root / 'project/production-build.json').read_text())
     source = manifest['editorial_source_commit']
     site.layout.git_bytes(source, 'project/asset-baseline.json')
     spec = correction_spec(root, manifest)
+    reader_spec = reader_copy.load(root, manifest)
     with tempfile.TemporaryDirectory(prefix='atlas-production-design-') as folder:
         report = site.build(source, Path(folder), retained_map=True, young_layout=manifest['young_reader_layout'])
         assets = {p: (Path(folder) / p).read_bytes() for p in site.layout.ASSETS}
@@ -118,9 +156,11 @@ def compose(root=ROOT):
     for edition in ('primary', 'young-explorers'):
         path = edition + '/index.html'
         candidate, editions[edition] = transform(assets[path].decode(), edition, spec)
+        candidate, editions[edition] = transform_reader(candidate, edition, reader_spec)
         assets[path] = candidate.encode()
     return assets, {'editorial_source_commit': source, 'approved_primary_design_input_unchanged': True,
-                    'copy_corrections_sha256': digest(spec), 'editions': editions,
+                    'copy_corrections_sha256': digest(spec),
+                    'reader_corrections_sha256': digest(reader_spec), 'editions': editions,
                     'design_asset_sha256': before,
                     'output_asset_sha256': {p: site.layout.digest(data) for p, data in assets.items()}}
 

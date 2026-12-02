@@ -49,3 +49,9 @@ identity hashes per edition; it cannot override reader, authority or category
 semantics. The accepted Primary design hash is checked before correction, and
 the complete corrected output is checked separately. Never patch generated pages
 without reproducing them and recording the semantic and asset evidence first.
+
+Individually approved reader edits use a separate manifest and the same
+stale-field correction mechanism. Read
+[the reader-copy correction contract](project/READER_COPY_CORRECTIONS.md) before
+changing it. Rebuild the complete output and derive its identities automatically;
+do not rewrite frozen historical/copy baselines to accept a new reader string.
