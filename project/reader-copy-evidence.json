@@ -400,6 +400,13 @@
     "inline_syntax_checks": 6,
     "strict_scanner_candidates": 0,
     "rendered_approved_fields": 14,
-    "browser_scope": "Both editions: all eleven selected summaries, the changed paragraph and both final journey steps; desktop light and 360px dark copy wrapping. Existing browser notes were not accessed."
+    "browser_scope": "Both editions: all eleven selected summaries, the changed paragraph and both final journey steps; desktop light and 360px dark copy wrapping. Existing browser notes were not accessed.",
+    "visible_summary_confirmations": 11,
+    "phone_layout": {
+      "viewport_width": 360,
+      "primary_page_width": 360,
+      "young_explorers_page_width": 360,
+      "horizontal_overflow": false
+    }
   }
 }
