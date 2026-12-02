@@ -19,7 +19,8 @@ class ProductionBuildTests(unittest.TestCase):
             fixture = Path(folder)
             (fixture / 'project').mkdir()
             (fixture / 'project/production-build.json').write_text(json.dumps(manifest))
-            for name in ('production-copy-corrections.json','production-copy-baseline.json'):
+            for name in ('production-copy-corrections.json','production-copy-baseline.json',
+                         'production-reader-corrections.json'):
                 shutil.copyfile(ROOT / 'project' / name, fixture / 'project' / name)
             assets, _ = build.production.compose(fixture)
             for path,data in assets.items():

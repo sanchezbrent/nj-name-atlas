@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "scope": "Individually approved heading, summary and paragraph wording; historical and category decisions retained.",
+  "towns": [
+    "0104",
+    "0208",
+    "0212",
+    "0213",
+    "0219",
+    "0224",
+    "0242",
+    "0244",
+    "0504",
+    "1312",
+    "1422",
+    "1513",
+    "1530"
+  ],
+  "changes": [
+    {
+      "edition": "primary",
+      "code": "1530",
+      "path": [
+        "editorial",
+        "1530",
+        "journey",
+        4,
+        "label"
+      ],
+      "original": "The first government gathering, reported",
+      "expected_sha256": "4baa0e2f06a0a7602926662774826ff6acf45006af8082b97ce9d4c16a703bc0",
+      "replacement": "Borough history reports the first government gathering"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1530",
+      "path": [
+        "editorial",
+        "1530",
+        "journey",
+        4,
+        "label"
+      ],
+      "original": "The first government gathering, reported",
+      "expected_sha256": "4baa0e2f06a0a7602926662774826ff6acf45006af8082b97ce9d4c16a703bc0",
+      "replacement": "Borough history reports the first government gathering"
+    },
+    {
+      "edition": "primary",
+      "code": "0212",
+      "path": [
+        "editorial",
+        "0212",
+        "paragraphs",
+        0
+      ],
+      "original": "East Rutherford’s name connects it with neighboring Rutherford. Before the borough was formed, the local government was Boiling Springs Township, named for a spring that had long been a local landmark.",
+      "expected_sha256": "5d2ad1ff44a36667b154cd79b9a9294b911dbe27b6f7a00257007c486b05a5a1",
+      "replacement": "East Rutherford’s name connects it with neighboring Rutherford. Before the borough was formed, the local government was Boiling Springs Township. Its name came from a spring that had long been a local landmark."
+    },
+    {
+      "edition": "primary",
+      "code": "0104",
+      "path": [
+        "editorial",
+        "0104",
+        "preview"
+      ],
+      "original": "Buena grew from an older Buena Vista hotel and community name, shortened before the borough was formed.",
+      "expected_sha256": "58e5e5262cb1d2bd160a9a4751fb10267aa465929b8952d071a095ef7599f4ef",
+      "replacement": "Buena grew from an older Buena Vista hotel and community name. The name was shortened before the borough was formed."
+    },
+    {
+      "edition": "primary",
+      "code": "0208",
+      "path": [
+        "editorial",
+        "0208",
+        "preview"
+      ],
+      "original": "Cresskill is explained through watercress and a Dutch word for stream, linked to the plants beside Tenakill Brook.",
+      "expected_sha256": "c03d09d25b68e30b7b1e0332274e168681debc7314d4e5de58aaad00906b4874",
+      "replacement": "Cresskill’s name is explained through the watercress beside Tenakill Brook and a Dutch word for stream."
+    },
+    {
+      "edition": "primary",
+      "code": "0244",
+      "path": [
+        "editorial",
+        "0244",
+        "preview"
+      ],
+      "original": "Oradell was an older postal name, restored to replace Delford in 1920. Its original meaning remains disputed.",
+      "expected_sha256": "3311fd081945a874c7e8de25c8dd26ce2720d5a8d186914974ea80c5e495b32a",
+      "replacement": "The older postal name Oradell was restored in 1920 to replace Delford. Its original meaning remains disputed."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "preview"
+      ],
+      "original": "Dennis Township inherited the Dennis Creek name, linked with John Dennis. His landholding, the post office and the township’s delayed legal start belong to different stages.",
+      "expected_sha256": "6ddec2ce06ef5ccdc179d48745f8bfd001c716a8a40c288eb17832db48fd9ac0",
+      "replacement": "Dennis Township inherited its name from Dennis Creek, which is linked with John Dennis."
+    },
+    {
+      "edition": "primary",
+      "code": "1312",
+      "path": [
+        "editorial",
+        "1312",
+        "preview"
+      ],
+      "original": "Eatontown grew from the settlement identity Eaton’s Town, associated with early mill owner Thomas Eaton, before township and borough government.",
+      "expected_sha256": "d99fd3039b1f0c0e38dd4278ff5c6e9bdfbea4e3d45b8559417de8e80fdc1f71",
+      "replacement": "The settlement name Eaton’s Town predates township and borough government. It is associated with early mill owner Thomas Eaton."
+    },
+    {
+      "edition": "primary",
+      "code": "0224",
+      "path": [
+        "editorial",
+        "0224",
+        "preview"
+      ],
+      "original": "Harrington Park inherited Harrington, traditionally linked to the Haring family. Why Park was added remains unknown.",
+      "expected_sha256": "216e8cf1787d8e86dd5cb3fc428a0a06c07254460bec48a7716c75615265bf82",
+      "replacement": "Harrington Park inherited the name Harrington, which is traditionally linked to the Haring family. Why Park was added remains unknown."
+    },
+    {
+      "edition": "primary",
+      "code": "0242",
+      "path": [
+        "editorial",
+        "0242",
+        "preview"
+      ],
+      "original": "Oakland’s oak-tree name is linked to a residents’ meeting at Henry Bush’s store, described in a later county history.",
+      "expected_sha256": "c6daf0cf3de951cec2c09bf593b584d2cd7765ea3e14e2b648a37d9c1680039d",
+      "replacement": "A later county history links Oakland’s oak-tree name to a residents’ meeting at Henry Bush’s store."
+    },
+    {
+      "edition": "primary",
+      "code": "1422",
+      "path": [
+        "editorial",
+        "1422",
+        "preview"
+      ],
+      "original": "Morris Township inherited Morris County’s name, associated with Lewis Morris. Its 1740 organization was a county-court action.",
+      "expected_sha256": "6c03756bb84e94a6980bd8586e3d4c735311ed28145102a66cbd25f9e7fd1ab6",
+      "replacement": "Morris Township inherited Morris County’s name, which is associated with Lewis Morris. In 1740, the county court established the township."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0213",
+      "path": [
+        "editorial",
+        "0213",
+        "preview"
+      ],
+      "original": "Edgewater’s Hudson River name was already local when the borough, first called Undercliff, adopted it in 1899.",
+      "expected_sha256": "8b46f9a1826babe012dae60e15d5556dfe44afc20245aebf7368c930474c2c93",
+      "replacement": "Edgewater’s Hudson River name was already in local use when the borough changed its name from Undercliff in 1899."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0219",
+      "path": [
+        "editorial",
+        "0219",
+        "preview"
+      ],
+      "original": "Fort Lee’s name honors General Charles Lee through an older Revolutionary fort, first called Fort Constitution.",
+      "expected_sha256": "23bbc7a4ac08358cbba60e3f752741b6ff2d6a26effd8ecc23861f9819fc43d7",
+      "replacement": "Fort Lee takes its name from a Revolutionary fort that was first called Fort Constitution and later renamed to honor General Charles Lee."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1513",
+      "path": [
+        "editorial",
+        "1513",
+        "preview"
+      ],
+      "original": "Lacey Township’s reported namesake is John Lacey, linked with a forge and road. The township honored him after his death, but its first name proposer remains unknown.",
+      "expected_sha256": "87b4006f8ab054001ad5d92413da4c3fc1e91e53fc8c70968dd4779e95a705f3",
+      "replacement": "Lacey Township’s reported namesake is John Lacey, who is linked with a forge and road. The township honored him after his death, but we do not know who first proposed its name."
+    }
+  ],
+  "editions": {
+    "primary": {
+      "before_payload_sha256": "d63052c1c653e507e085c556dc0d479dc891ace3d7d29e04b77d0c8beb8a1fb5",
+      "after_payload_sha256": "b67ecc5f9adb72d5818c8d0363d2990b640bd48f66bf832817a3c9819ab76e3c"
+    },
+    "young-explorers": {
+      "before_payload_sha256": "175e6d8713bf11c1e137e8554d43d793f113cb44d3951651ec498b31182a19d1",
+      "after_payload_sha256": "db5ed52237643039c22ddaf1e8a0c55aa6b0a20490201541e6308facecd40bf8"
+    }
+  }
+}

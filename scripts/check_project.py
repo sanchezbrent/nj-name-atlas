@@ -57,6 +57,10 @@ def production_copy_baseline(root, publication):
     require(set(current['editions'])==set(publication['editions']), 'Production edition scope changed')
     fields={'payload_sha256','expanded_canonical_sha256','editorial_sha256','overlay_sha256'}
     require(all(set(row)==fields for row in current['editions'].values()), 'Protected copy baseline override')
+    from production_reader_copy import load
+    reader_spec=load(root,manifest)
+    require(hashlib.sha256(stable_bytes(reader_spec)).hexdigest()==current['reader_corrections_sha256'],
+            'Production reader correction identity changed')
     return current
 
 def check(root,syntax=True):
@@ -111,12 +115,16 @@ def check(root,syntax=True):
         require(hashlib.sha256(stable_bytes(payload['editorial'])).hexdigest()==approved_corpus['editorial_sha256'],edition+': rewritten narratives changed')
         if publication:
             from project_public_copy import reader_copy,PROFILE_FIELDS,EVENT_FIELDS,SOURCE_FIELDS
+            reviewed_payload=payload
+            if production:
+                from production_reader_copy import apply,load
+                reviewed_payload=apply(payload,edition,load(root,json.loads((root/'project/production-build.json').read_text())),reverse=True)
             require(approved_corpus['before_editorial_sha256']==corpus['editions'][edition]['editorial_sha256'],edition+': frozen C57 binding changed')
-            require(hashlib.sha256(stable_bytes(reader_copy(payload['editorial']))).hexdigest()==approved_corpus['reader_copy_sha256'],edition+': reviewed reader copy changed')
+            require(hashlib.sha256(stable_bytes(reader_copy(reviewed_payload['editorial']))).hexdigest()==approved_corpus['reader_copy_sha256'],edition+': reviewed reader copy changed')
             if publication.get('corrections_sha256'):
                 for row in corrections['changes']:
                     if row['edition']!=edition:continue
-                    value=payload
+                    value=reviewed_payload
                     for part in row['path']:value=value[part]
                     require(value==row['replacement'],edition+': explicit copy proposal missing')
             if production:

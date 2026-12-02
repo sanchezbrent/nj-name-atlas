@@ -19,6 +19,9 @@ const hash=value=>createHash('sha256').update(JSON.stringify(canonical(value))).
 // Preserve lexical key order even for municipality codes that JS treats as integer keys.
 const canonicalJSON=value=>Array.isArray(value)?'['+value.map(canonicalJSON).join(',')+']':value&&typeof value==='object'?'{'+Object.keys(value).sort().map(key=>JSON.stringify(key)+':'+canonicalJSON(value[key])).join(',')+'}':JSON.stringify(value);
 const projectionHash=value=>createHash('sha256').update(canonicalJSON(value)).digest('hex');
+const readerCorrections=JSON.parse(fs.readFileSync(new URL('../project/production-reader-corrections.json',import.meta.url)));
+const buildManifest=JSON.parse(fs.readFileSync(new URL('../project/production-build.json',import.meta.url)));
+check(projectionHash(readerCorrections)===buildManifest.reader_corrections_sha256,'approved reader correction manifest identity');
 let primaryEditorial;
 for(const edition of ['primary','young-explorers']){
   const html=fs.readFileSync(new URL(`../docs/${edition}/index.html`,import.meta.url),'utf8');
@@ -44,6 +47,15 @@ for(const edition of ['primary','young-explorers']){
   check(hash(semantics)===approved.overlay_semantics_sha256,'all Review27 decisions unchanged '+edition);
   const readerCopy=structuredClone(payload.editorial);
   for(const record of Object.values(readerCopy)){delete record.expected_data;delete record.sidebar.expected_data;}
+  check(projectionHash(payload)===readerCorrections.editions[edition].after_payload_sha256,'only approved reader output '+edition);
+  for(const row of readerCorrections.changes.filter(row=>row.edition===edition)){
+    let actual=payload,prior=readerCopy;
+    for(const part of row.path)actual=actual[part];
+    for(const part of row.path.slice(1,-1))prior=prior[part];
+    check(actual===row.replacement&&projectionHash(row.original)===row.expected_sha256,'exact approved reader field '+edition+row.code);
+    prior[row.path.at(-1)]=row.original;
+    if(row.path[2]==='preview')check(payload.views[row.code].profile.referent===actual,'summary fallback matches approved copy '+edition+row.code);
+  }
   check(projectionHash(readerCopy)===approved.reader_copy_sha256,'reader fields match C57 plus explicit copy proposals '+edition);
   check(approved.before_editorial_sha256===baseline.editions[edition].editorial_sha256,'frozen C57 source identity '+edition);
   const helper=html.slice(html.indexOf('function applyReviewedCategoryOverlay('),html.indexOf('\n\n  const packedCategoryOverlay='));

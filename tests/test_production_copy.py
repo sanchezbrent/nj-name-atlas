@@ -75,7 +75,7 @@ class ProductionCopyTests(unittest.TestCase):
     def baseline_fixture(self,folder):
         project=Path(folder)/'project';project.mkdir()
         for name in ('production-copy-baseline.json','public-copy-baseline.json',
-                     'production-copy-corrections.json','production-build.json'):
+                     'production-copy-corrections.json','production-build.json','production-reader-corrections.json'):
             (project/name).write_bytes((ROOT/'project'/name).read_bytes())
         return project
 

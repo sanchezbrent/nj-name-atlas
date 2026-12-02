@@ -5,5 +5,7 @@
   "approved_primary_sha256": "39660a0fe15798ab60931b1e07a295a453908e04f1b3a42d638e92f847c954e1",
   "evidence": "project/combined-release-evidence.json",
   "copy_corrections_sha256": "4aa6511a1a149b53bb5d180a623a691bba21d05976c76a7a3f4e8329ff2d649e",
-  "copy_correction_evidence": "project/source-title-correction-evidence.json"
+  "copy_correction_evidence": "project/source-title-correction-evidence.json",
+  "reader_corrections_sha256": "ee709a1b97e945509c6b285e987e7688937ef1322ce66c5f5b8b09a9e208dae8",
+  "reader_correction_evidence": "project/reader-copy-evidence.json"
 }
