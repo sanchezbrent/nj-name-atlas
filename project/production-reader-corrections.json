@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "14 prior approved reader fields plus 31 owner-approved Dennis Township flow fields; historical, source, date and category decisions retained.",
+  "scope": "47 cumulative reader fields, including the requested identification of Panktoe in four Dennis Township fields; historical source, event, date and category decisions retained.",
   "towns": [
     "0104",
     "0208",
@@ -267,7 +267,7 @@
       ],
       "original": "Dennis Township’s name came through a creek and its community. The deeper connection is John Dennis, whose purchase of land from Panktoe in 1687 is reported in a later historical building study. That year dates a landholding, without showing when neighbors first attached his surname to the creek. Cedar Creek and Sluice Creek were other local forms, rather than earlier township names.",
       "expected_sha256": "907342437b2fcb53c1deafc1149f13efdd7c8797b8f063df01ba728e97e93899",
-      "replacement": "Dennis Township inherited the name of Dennis Creek and its community. The creek’s name is linked to John Dennis, who bought land from Panktoe in 1687 according to a later historical building study. The study does not establish when the creek took his name. Cedar Creek and Sluice Creek were other local names; neither was an earlier name for the township."
+      "replacement": "Dennis Township inherited the name of Dennis Creek and its community. The creek’s name is linked to John Dennis, who bought land from an Indigenous person named Panktoe in 1687 according to a later historical building study. The study does not establish when the creek took his name. Cedar Creek and Sluice Creek were other local names; neither was an earlier name for the township."
     },
     {
       "edition": "young-explorers",
@@ -280,7 +280,7 @@
       ],
       "original": "A creek carried the Dennis name before the township did. A later historical report describes John Dennis buying land from Panktoe in 1687. It gives only the year, without telling us when people first named the creek for him. Cedar Creek and Sluice Creek were other local names.",
       "expected_sha256": "1ff63b59efcadddfb11681c9e816faf1040f764984cc5358b0a0132e99cd5d38",
-      "replacement": "Dennis Creek carried its name before the township did. A later historical report says John Dennis bought land from Panktoe in 1687, but it does not tell us when the creek took his name. Cedar Creek and Sluice Creek were other local names."
+      "replacement": "Dennis Creek carried its name before the township did. A later historical report says John Dennis bought land from an Indigenous person named Panktoe in 1687, but it does not tell us when the creek took his name. Cedar Creek and Sluice Creek were other local names."
     },
     {
       "edition": "young-explorers",
@@ -631,16 +631,46 @@
       "original": "Its directions place first and joint meetings at the William Russel and Amos Corson inns. The law’s schedule does not prove actual gatherings. Later Sea Isle City and Woodbine separations did not change the Dennis name.",
       "expected_sha256": "48b9bd602e16373f8693f1dc36bded2ff64682e50b6d44cb20815afdf2d47b72",
       "replacement": "The law called for the first and joint meetings to be held at the William Russel and Amos Corson inns. Sea Isle City and Woodbine later separated from the township, which kept the name Dennis."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The 1992 historical building report says John Dennis bought land from Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname.",
+      "expected_sha256": "df2cedfb285122dba7a68c6ab3c8894c97afdbe5d767d74485b9f152436fe2a1",
+      "replacement": "The 1992 historical building report says John Dennis bought land from an Indigenous person named Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The 1992 historical building report says John Dennis bought land from Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname.",
+      "expected_sha256": "df2cedfb285122dba7a68c6ab3c8894c97afdbe5d767d74485b9f152436fe2a1",
+      "replacement": "The 1992 historical building report says John Dennis bought land from an Indigenous person named Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname."
     }
   ],
   "editions": {
     "primary": {
       "before_payload_sha256": "d63052c1c653e507e085c556dc0d479dc891ace3d7d29e04b77d0c8beb8a1fb5",
-      "after_payload_sha256": "409826c096a83532e5a2c2c621daa19ee5e5c6a4e3d52edb1c5b38d390728964"
+      "after_payload_sha256": "329163ae59ebed744061a2fa736fe05e9e0ee1a71902e0c2abca818a1c08f7fa"
     },
     "young-explorers": {
       "before_payload_sha256": "175e6d8713bf11c1e137e8554d43d793f113cb44d3951651ec498b31182a19d1",
-      "after_payload_sha256": "ee12208c40e213c5607ea0b6b76b0855454524431164989c4a4405e1495b59c6"
+      "after_payload_sha256": "7ebe5a97972f7619875b919c51138345a15cf06db88399aac168c3b84fdf3d3f"
     }
   }
 }

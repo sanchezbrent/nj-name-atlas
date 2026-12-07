@@ -1,0 +1,199 @@
+{
+  "scope": "Identify Panktoe in both Dennis Township stories and supporting land-purchase notes.",
+  "base_commit": "a505c46a7e6c0f052ba7f37e1277b70844a589d2",
+  "authorization": "for Dennis, can you make sure you explain who Panktoe was or is? can be a brief title, but simply Panktoe is way too vague for this",
+  "current_batch_fields": 4,
+  "cumulative_reader_fields": 47,
+  "revised_existing_manifest_fields": 2,
+  "new_manifest_fields": 2,
+  "prior_reader_corrections_sha256": "0a797337648401461804256c48892369523d5d1e59aa71848e943a0539cc63de",
+  "reader_corrections_sha256": "87d0b07cc0c9e88937aeedd3a00fb2c0d001511a6473af430e4b9b059dbb8bbe",
+  "source": {
+    "id": "S1029",
+    "title": "Thomas Ludlam House, HABS NJ-1205 historical report",
+    "year": 1992,
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/nj/nj1500/nj1509/data/nj1509data.pdf",
+    "pdf_page": 2,
+    "wording": "an Indian named Panktoe",
+    "reader_description": "an Indigenous person named Panktoe"
+  },
+  "historical_authority_changed": false,
+  "statewide_editorial_clearance": false,
+  "changes": [
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        0
+      ],
+      "original": "Dennis Township inherited the name of Dennis Creek and its community. The creek’s name is linked to John Dennis, who bought land from Panktoe in 1687 according to a later historical building study. The study does not establish when the creek took his name. Cedar Creek and Sluice Creek were other local names; neither was an earlier name for the township.",
+      "expected_sha256": "6407d7a00a9c3bd376e5d8b5343f595ee5c2eb7c50ece8f9227999683fc2e98e",
+      "replacement": "Dennis Township inherited the name of Dennis Creek and its community. The creek’s name is linked to John Dennis, who bought land from an Indigenous person named Panktoe in 1687 according to a later historical building study. The study does not establish when the creek took his name. Cedar Creek and Sluice Creek were other local names; neither was an earlier name for the township.",
+      "before_record_sha256": "64b81f3604e5642e738ef33c847c62523c0b621101857ae39e361b963c834e86"
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The 1992 historical building report says John Dennis bought land from Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname.",
+      "expected_sha256": "df2cedfb285122dba7a68c6ab3c8894c97afdbe5d767d74485b9f152436fe2a1",
+      "replacement": "The 1992 historical building report says John Dennis bought land from an Indigenous person named Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname.",
+      "before_record_sha256": "64b81f3604e5642e738ef33c847c62523c0b621101857ae39e361b963c834e86"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        0
+      ],
+      "original": "Dennis Creek carried its name before the township did. A later historical report says John Dennis bought land from Panktoe in 1687, but it does not tell us when the creek took his name. Cedar Creek and Sluice Creek were other local names.",
+      "expected_sha256": "54a1ad1ff55c3359bdcbdd1b1e1baf5884dec8062c28f3f0c473dac9c9e31544",
+      "replacement": "Dennis Creek carried its name before the township did. A later historical report says John Dennis bought land from an Indigenous person named Panktoe in 1687, but it does not tell us when the creek took his name. Cedar Creek and Sluice Creek were other local names.",
+      "before_record_sha256": "9fe6e345df1e762c30c217cf4025a699f4f7633f44f9f6000e4d9311dc42cad4"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The 1992 historical building report says John Dennis bought land from Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname.",
+      "expected_sha256": "df2cedfb285122dba7a68c6ab3c8894c97afdbe5d767d74485b9f152436fe2a1",
+      "replacement": "The 1992 historical building report says John Dennis bought land from an Indigenous person named Panktoe in 1687. It gives no exact day and does not establish when the creek first took his surname.",
+      "before_record_sha256": "9fe6e345df1e762c30c217cf4025a699f4f7633f44f9f6000e4d9311dc42cad4"
+    }
+  ],
+  "editions": {
+    "primary": {
+      "before_payload_sha256": "409826c096a83532e5a2c2c621daa19ee5e5c6a4e3d52edb1c5b38d390728964",
+      "after_payload_sha256": "329163ae59ebed744061a2fa736fe05e9e0ee1a71902e0c2abca818a1c08f7fa",
+      "payload_leaf_differences": [
+        [
+          "editorial",
+          "0504",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "0504",
+          "sidebar",
+          "fields",
+          "earliest",
+          "text"
+        ]
+      ]
+    },
+    "young-explorers": {
+      "before_payload_sha256": "ee12208c40e213c5607ea0b6b76b0855454524431164989c4a4405e1495b59c6",
+      "after_payload_sha256": "7ebe5a97972f7619875b919c51138345a15cf06db88399aac168c3b84fdf3d3f",
+      "payload_leaf_differences": [
+        [
+          "editorial",
+          "0504",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "0504",
+          "sidebar",
+          "fields",
+          "earliest",
+          "text"
+        ]
+      ]
+    }
+  },
+  "assets": [
+    {
+      "path": ".nojekyll",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "before_bytes": 0,
+      "after_bytes": 0
+    },
+    {
+      "path": "404.html",
+      "before_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "after_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "before_bytes": 352,
+      "after_bytes": 352
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "after_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "before_bytes": 1683,
+      "after_bytes": 1683
+    },
+    {
+      "path": "primary/index.html",
+      "before_sha256": "2d5f44ce0be9055fb25889fbf50cfcb28a749d675d43e988eff10475ee108b96",
+      "after_sha256": "93600c76668f2542c4f93782b7ddc434ba190e418e26d12f74f127f37165a6e1",
+      "before_bytes": 7473385,
+      "after_bytes": 7473457
+    },
+    {
+      "path": "robots.txt",
+      "before_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "after_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "before_bytes": 26,
+      "after_bytes": 26
+    },
+    {
+      "path": "styles.css",
+      "before_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "after_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "before_bytes": 5122,
+      "after_bytes": 5122
+    },
+    {
+      "path": "young-explorers/index.html",
+      "before_sha256": "89edaa1a44192ee4216e99cf93cc2871a0eb42fade9c51d90410c62db93652ab",
+      "after_sha256": "6c9a3647d549a7948642f172c3b090c8110a41f27a617cd25b6852f8e500e89f",
+      "before_bytes": 7555389,
+      "after_bytes": 7555413
+    }
+  ],
+  "frozen_files": {
+    "project/content-baseline.json": "895a4b58c477c5061c1d2216aa86b42887cb2a5bbb1bdcb3daffc5e6ea7d6ebc",
+    "project/public-copy-baseline.json": "7416a2503229a7337b72ea5460aaeb62882c17d192c133ec101da5fee62c4988",
+    "project/public-copy-corrections.json": "5b02ad604c89555c1e11bec12de74fd0d4217b93811b633dfb2d9f0b99f5e5cf",
+    "project/production-copy-corrections.json": "3e5f8b5b3c8f1192d2f2fef9c4e177efac927b31d2831d01d04e1b17ee19e678",
+    "project/combined-release-evidence.json": "d3efd3d13a894759fdb8f90794a562bfd21a8503006f9bcd8415f284b2d7da22",
+    "project/source-title-correction-evidence.json": "5646971f3062f44e49ce5ce0e38eaa2617b9ea8627826f931d61017016061a12",
+    "project/reader-copy-evidence.json": "ece7b696c32325500a987ad20d5da052d544cf2da0683e15a7781ac28c600516",
+    "project/dennis-reader-copy-evidence.json": "85def2c7d9cee066d32697dc8c0ae8295926bce24f2d0ebdd9ffbfc5b503b2ed"
+  },
+  "validation": {
+    "status": "Local checks and rendered verification passed; PR and deployment pending",
+    "python_tests": 89,
+    "runtime_assertions": 6014,
+    "notebook_assertions": 16,
+    "classic_scripts_checked": 6,
+    "reproduced_assets": 7,
+    "strict_scanner_candidates": 0,
+    "rendered_fields": 4,
+    "rendered_scope": "Both stories and their land-purchase notes, fresh localhost origin; no existing browser notes accessed.",
+    "limitations": "Bounded copy verification; statewide certification remains open."
+  }
+}
