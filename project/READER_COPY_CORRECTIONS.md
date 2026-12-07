@@ -1,5 +1,10 @@
 # Approved reader-copy corrections — December 2, 2026
 
+The [first reader-flow checkpoint](FLOW_CHECKPOINT_01.md) adds 82 approved fields
+across eleven towns in both editions to the previous 47. The cumulative manifest
+contains 129 distinct fields; earlier evidence and the Dennis/Panktoe wording
+remain preserved. The sections below retain the prior release history.
+
 The [Panktoe identification follow-up](PANKTOE_CONTEXT.md) revises two Dennis
 paragraph replacements and adds two supporting-note fields at the owner's
 request. The cumulative manifest now covers 47 distinct fields. Its new evidence

@@ -19,8 +19,8 @@
     },
     {
       "path": "primary/index.html",
-      "bytes": 7473457,
-      "sha256": "93600c76668f2542c4f93782b7ddc434ba190e418e26d12f74f127f37165a6e1"
+      "bytes": 7472309,
+      "sha256": "12eba31de3bf3d3eb43a3fbec5427d70806603683f943f5b7d066192dfc2a08b"
     },
     {
       "path": "robots.txt",
@@ -34,8 +34,8 @@
     },
     {
       "path": "young-explorers/index.html",
-      "bytes": 7555413,
-      "sha256": "6c9a3647d549a7948642f172c3b090c8110a41f27a617cd25b6852f8e500e89f"
+      "bytes": 7554457,
+      "sha256": "cb8bfeefe42c292cf7974956daca4a847c6fd025725b09252e4cc2c4c5e67858"
     }
   ]
 }
