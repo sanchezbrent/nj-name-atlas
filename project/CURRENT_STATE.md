@@ -1,5 +1,18 @@
 # Current project state
 
+## Dennis Township identification follow-up — December 7, 2026
+
+At the owner's request, both editions introduce Panktoe as an Indigenous person
+in the story and supporting land-purchase note. The existing cited HABS report
+supports this description. The [follow-up contract](PANKTOE_CONTEXT.md) and
+[four-field evidence](panktoe-context-evidence.json) preserve the prior release,
+frozen inputs and original historical qualifications. The separate eleven-town
+flow draft still awaits owner review. Statewide certification remains open.
+
+Implementation, required local checks and rendered review of all four fields
+are complete. Remaining milestones are a checked PR, deployment and live readback.
+Allow 5–10 active minutes, excluding external check/deployment waits.
+
 ## Owner-approved Dennis Township copy batch — December 7, 2026
 
 The owner accepted the complete revised Dennis Township draft in both editions.

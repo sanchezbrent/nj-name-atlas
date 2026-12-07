@@ -1,5 +1,10 @@
 # Approved reader-copy corrections — December 2, 2026
 
+The [Panktoe identification follow-up](PANKTOE_CONTEXT.md) revises two Dennis
+paragraph replacements and adds two supporting-note fields at the owner's
+request. The cumulative manifest now covers 47 distinct fields. Its new evidence
+records the four changes against the previous Dennis release.
+
 The [December 7 Dennis Township batch](DENNIS_READER_COPY.md) extends this
 correction mechanism with 31 owner-approved fields. The original 14 corrections
 and their evidence remain preserved. The sections below describe that first batch.
