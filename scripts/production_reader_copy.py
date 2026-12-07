@@ -5,6 +5,10 @@ import json
 from check_project import require
 from project_public_copy import apply_copy_corrections, digest
 
+SIDEBAR_FIELDS = frozenset('earlier alternatives language meaning earliest_form mechanism '
+                          'earliest named_period community rail_postal parent legal process '
+                          'legal_procedure agents'.split())
+
 
 def validate(spec):
     require(spec.get('version') == 1, 'Unknown reader correction version')
@@ -17,7 +21,9 @@ def validate(spec):
             (len(path) == 3 and path[2] == 'preview') or
             (len(path) == 4 and path[2] == 'paragraphs' and type(path[3]) is int and path[3] >= 0) or
             (len(path) == 5 and path[2] == 'journey' and type(path[3]) is int and path[3] >= 0
-             and path[4] in {'label', 'detail'})))
+             and path[4] in {'label', 'detail'}) or
+            (len(path) == 6 and path[2:4] == ['sidebar', 'fields']
+             and path[4] in SIDEBAR_FIELDS and path[5] in {'label', 'text'})))
         require(allowed, 'Protected reader correction field')
         require(row['edition'] in spec['editions'], 'Unknown reader correction edition')
         key = (row['edition'], *path)

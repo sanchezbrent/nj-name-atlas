@@ -60,7 +60,10 @@ class ProductionReaderCopyTests(unittest.TestCase):
     def test_source_and_date_fields_remain_protected(self):
         for path in (['views', '1530', 'sources', 'S1', 'title'],
                      ['editorial', '1530', 'journey', 4, 'date'],
-                     ['editorial', '1530', 'expected_data']):
+                     ['editorial', '1530', 'expected_data'],
+                     ['editorial', '1530', 'sidebar', 'expected_data'],
+                     ['editorial', '1530', 'sidebar', 'fields', 'meaning', 'source_ids'],
+                     ['editorial', '1530', 'sidebar', 'fields', 'unreviewed_slot', 'text']):
             with self.subTest(path=path):
                 spec = copy.deepcopy(self.spec)
                 spec['changes'][0]['path'] = path

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Individually approved heading, summary and paragraph wording; historical and category decisions retained.",
+  "scope": "14 prior approved reader fields plus 31 owner-approved Dennis Township flow fields; historical, source, date and category decisions retained.",
   "towns": [
     "0104",
     "0208",
@@ -189,16 +189,458 @@
       "original": "Lacey Township’s reported namesake is John Lacey, linked with a forge and road. The township honored him after his death, but its first name proposer remains unknown.",
       "expected_sha256": "87b4006f8ab054001ad5d92413da4c3fc1e91e53fc8c70968dd4779e95a705f3",
       "replacement": "Lacey Township’s reported namesake is John Lacey, who is linked with a forge and road. The township honored him after his death, but we do not know who first proposed its name."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        1
+      ],
+      "original": "Law’s postal compilation gives October 9, 1802 for the Dennis Creek office, while the township museum gives September 7. Those establishment dates remain conflicting, without establishing two separate offices. The postal name became Dennisville in 1854, while the township retained Dennis.",
+      "expected_sha256": "0d6732042c5dd1ec7b319bc8bacf25ac454ded76216638c78f7e9e1379e0624e",
+      "replacement": "The Dennis Creek post office was established in 1802. Its name changed to Dennisville in 1854, while the township kept Dennis."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "preview"
+      ],
+      "original": "Dennis Township took an older creek and community name associated with John Dennis. The land purchase, postal service and township government each have their own dates.",
+      "expected_sha256": "034ba2d8af018b2a342422c40705d6be272f114e7a3cfd27f7f167029fba143a",
+      "replacement": "Dennis Township took its name from Dennis Creek, which is linked to John Dennis."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The sources disagree between September 7 and October 9, 1802 establishment. They do not establish two separate offices. The later postal change to Dennisville did not rename the township.",
+      "expected_sha256": "392f7aad22c6814b08a7acaa6c8695c2400b7a98540e601df3814cdf3aca5aca",
+      "replacement": "The Dennis Creek post office was established in 1802, though sources give different dates: September 7 and October 9. The office later took the name Dennisville, while the township kept Dennis."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The sources disagree between September 7 and October 9, 1802 establishment. They do not establish two separate offices. The later postal change to Dennisville did not rename the township.",
+      "expected_sha256": "392f7aad22c6814b08a7acaa6c8695c2400b7a98540e601df3814cdf3aca5aca",
+      "replacement": "The Dennis Creek post office was established in 1802, though sources give different dates: September 7 and October 9. The office later took the name Dennisville, while the township kept Dennis."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        2
+      ],
+      "original": "The government’s two main dates have a different explanation. The division law passed November 9, 1826 and expressly began Dennis Township on March 1, 1827, from Upper Township. Those are two stages written into one law. Its instructions for meetings at local inns do not by themselves prove those gatherings occurred.",
+      "expected_sha256": "e6d846630fb2cb48d4dabf08df1c714019d9b413dc3d3c483cc4f6a06b00efd7",
+      "replacement": "Dennis Township was formed from Upper Township under a law passed on November 9, 1826. The law set March 1, 1827 as the township’s start date and called for meetings at local inns."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        0
+      ],
+      "original": "Dennis Township’s name came through a creek and its community. The deeper connection is John Dennis, whose purchase of land from Panktoe in 1687 is reported in a later historical building study. That year dates a landholding, without showing when neighbors first attached his surname to the creek. Cedar Creek and Sluice Creek were other local forms, rather than earlier township names.",
+      "expected_sha256": "907342437b2fcb53c1deafc1149f13efdd7c8797b8f063df01ba728e97e93899",
+      "replacement": "Dennis Township inherited the name of Dennis Creek and its community. The creek’s name is linked to John Dennis, who bought land from Panktoe in 1687 according to a later historical building study. The study does not establish when the creek took his name. Cedar Creek and Sluice Creek were other local names; neither was an earlier name for the township."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        0
+      ],
+      "original": "A creek carried the Dennis name before the township did. A later historical report describes John Dennis buying land from Panktoe in 1687. It gives only the year, without telling us when people first named the creek for him. Cedar Creek and Sluice Creek were other local names.",
+      "expected_sha256": "1ff63b59efcadddfb11681c9e816faf1040f764984cc5358b0a0132e99cd5d38",
+      "replacement": "Dennis Creek carried its name before the township did. A later historical report says John Dennis bought land from Panktoe in 1687, but it does not tell us when the creek took his name. Cedar Creek and Sluice Creek were other local names."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        1
+      ],
+      "original": "A post office used Dennis Creek before the township began. Two later sources give different dates in 1802: September 7 or October 9. The disagreement remains unresolved. The office later became Dennisville while the township kept Dennis.",
+      "expected_sha256": "3a2e07fe75c0bff0fd9ba21c7396d7dc28528365863dd332f840132ccd24806c",
+      "replacement": "The Dennis Creek post office was established in 1802, before the township began. The office later took the name Dennisville, while the township kept Dennis."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "paragraphs",
+        2
+      ],
+      "original": "The township’s law has two clear stages. It passed in November 1826 and says the new government begins March 1, 1827, from Upper Township. Those dates are not competing guesses. The law also planned meetings, but a direction to meet does not prove the meeting actually happened.",
+      "expected_sha256": "d03593a23150863600bf67ccf7244a1df0e19b8e32e12685cbe1a8944a452fcd",
+      "replacement": "Dennis Township was formed from Upper Township under a law passed in November 1826. The law set March 1, 1827 as the new township’s start date and called for meetings at local inns."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The 1992 historical report dates John Dennis’s land purchase to 1687. That is a landholding year rather than the creek’s first naming day; the original chooser remains unknown.",
+      "expected_sha256": "a765b3d85b6188a953606dd02191b99427c0edd01f84e17f083df9f2495f6aba",
+      "replacement": "A 1992 historical report describes John Dennis buying land in 1687, but we do not know when the creek took his name or who named it."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The 1992 historical report dates John Dennis’s land purchase to 1687. That is a landholding year rather than the creek’s first naming day; the original chooser remains unknown.",
+      "expected_sha256": "a765b3d85b6188a953606dd02191b99427c0edd01f84e17f083df9f2495f6aba",
+      "replacement": "A 1992 historical report describes John Dennis buying land in 1687, but we do not know when the creek took his name or who named it."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        2,
+        "label"
+      ],
+      "original": "The law sets a later beginning",
+      "expected_sha256": "d7edee83e7c82161eaffdc6eb4896be76b1af76e509ea40fbc57ce7ede81f07f",
+      "replacement": "The law sets Dennis Township’s start date"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        2,
+        "label"
+      ],
+      "original": "The law sets a later beginning",
+      "expected_sha256": "d7edee83e7c82161eaffdc6eb4896be76b1af76e509ea40fbc57ce7ede81f07f",
+      "replacement": "The law sets Dennis Township’s start date"
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The division law passed November 9, 1826 and expressly began Dennis Township on March 1, 1827. Its meeting directions are schedules rather than established occurrences.",
+      "expected_sha256": "eeebad9071d89f8cef7647db362d203092dc0f0969e0dcb6d9f366cdb10384ff",
+      "replacement": "The law creating Dennis Township passed on November 9, 1826 and set March 1, 1827 as its start date. It also called for meetings at local inns."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The division law passed November 9, 1826 and expressly began Dennis Township on March 1, 1827. Its meeting directions are schedules rather than established occurrences.",
+      "expected_sha256": "eeebad9071d89f8cef7647db362d203092dc0f0969e0dcb6d9f366cdb10384ff",
+      "replacement": "The law creating Dennis Township passed on November 9, 1826 and set March 1, 1827 as its start date. It also called for meetings at local inns."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earlier",
+        "text"
+      ],
+      "original": "Cedar Creek, Sluice Creek and Dennis Creek were local forms, rather than successive township titles. Upper was the parent government; Dennisville is a later community and postal derivative.",
+      "expected_sha256": "5076b19d0c63fdb6121fc317e4115ada4a7e50c686f8fb1328f19bf97724c820",
+      "replacement": "Cedar Creek, Sluice Creek and Dennis Creek were local names, rather than successive township names. Upper Township was the parent government; Dennisville is a later community and postal name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earlier",
+        "text"
+      ],
+      "original": "Cedar Creek, Sluice Creek and Dennis Creek were local forms, rather than successive township titles. Upper was the parent government; Dennisville is a later community and postal derivative.",
+      "expected_sha256": "5076b19d0c63fdb6121fc317e4115ada4a7e50c686f8fb1328f19bf97724c820",
+      "replacement": "Cedar Creek, Sluice Creek and Dennis Creek were local names, rather than successive township names. Upper Township was the parent government; Dennisville is a later community and postal name."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "meaning",
+        "label"
+      ],
+      "original": "A person through a creek",
+      "expected_sha256": "a75e65e58c16973787d0cd6cba7ed3be4cf494b4ba1044ffb34104c0a4bc8e2b",
+      "replacement": "John Dennis and Dennis Creek"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "meaning",
+        "label"
+      ],
+      "original": "A person through a creek",
+      "expected_sha256": "a75e65e58c16973787d0cd6cba7ed3be4cf494b4ba1044ffb34104c0a4bc8e2b",
+      "replacement": "John Dennis and Dennis Creek"
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "The township inherited Dennis Creek and its community name, ultimately associated with John Dennis. The first person to put his surname on the creek remains unknown.",
+      "expected_sha256": "297aa6f8781f984fa9f6a267f899d09f2dd85382b46fe161d5ede201f9f8c7c3",
+      "replacement": "The township inherited the name of Dennis Creek and its community. The name is linked to John Dennis, though we do not know who first used his surname for the creek."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "The township inherited Dennis Creek and its community name, ultimately associated with John Dennis. The first person to put his surname on the creek remains unknown.",
+      "expected_sha256": "297aa6f8781f984fa9f6a267f899d09f2dd85382b46fe161d5ede201f9f8c7c3",
+      "replacement": "The township inherited the name of Dennis Creek and its community. The name is linked to John Dennis, though we do not know who first used his surname for the creek."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "The 1687 landholding report",
+      "expected_sha256": "2910bc1bb0708e609cbd210880129abfc5f38f13c925f54ead2bcda5af6475d1",
+      "replacement": "John Dennis’s 1687 land purchase"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "The 1687 landholding report",
+      "expected_sha256": "2910bc1bb0708e609cbd210880129abfc5f38f13c925f54ead2bcda5af6475d1",
+      "replacement": "John Dennis’s 1687 land purchase"
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "label"
+      ],
+      "original": "Two postal dates disagree",
+      "expected_sha256": "5dcb47703cd29e28716558e745065b232aaec5733b947683648d2b1f12821265",
+      "replacement": "Dennis Creek’s post office"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "label"
+      ],
+      "original": "Two postal dates disagree",
+      "expected_sha256": "5dcb47703cd29e28716558e745065b232aaec5733b947683648d2b1f12821265",
+      "replacement": "Dennis Creek’s post office"
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Law’s compilation gives October 9, 1802 establishment under Jeremiah Johnson; the museum gives September 7. The difference remains unresolved. The compilation dates the Dennisville change to January 12, 1854.",
+      "expected_sha256": "4e95c7715e278a9f317c7423da6c7c9f5c9e492a1beb633cfa876021daabe580",
+      "replacement": "Law’s compilation says the post office was established under Jeremiah Johnson on October 9, 1802, while the township museum gives September 7. Law dates the name change to Dennisville to January 12, 1854."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Law’s compilation gives October 9, 1802 establishment under Jeremiah Johnson; the museum gives September 7. The difference remains unresolved. The compilation dates the Dennisville change to January 12, 1854.",
+      "expected_sha256": "4e95c7715e278a9f317c7423da6c7c9f5c9e492a1beb633cfa876021daabe580",
+      "replacement": "Law’s compilation says the post office was established under Jeremiah Johnson on October 9, 1802, while the township museum gives September 7. Law dates the name change to Dennisville to January 12, 1854."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "parent",
+        "text"
+      ],
+      "original": "The division law passed November 9, 1826 and expressly begins Dennis Township from Upper on March 1, 1827. These are separate stages of one law rather than competing dates.",
+      "expected_sha256": "2c0f9c2023fefee70634f6fa9074908c24ea151e1865d989bddbc2ffac78259b",
+      "replacement": "The law creating Dennis Township from Upper Township passed on November 9, 1826 and set March 1, 1827 as the new township’s start date."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "parent",
+        "text"
+      ],
+      "original": "The division law passed November 9, 1826 and expressly begins Dennis Township from Upper on March 1, 1827. These are separate stages of one law rather than competing dates.",
+      "expected_sha256": "2c0f9c2023fefee70634f6fa9074908c24ea151e1865d989bddbc2ffac78259b",
+      "replacement": "The law creating Dennis Township from Upper Township passed on November 9, 1826 and set March 1, 1827 as the new township’s start date."
+    },
+    {
+      "edition": "primary",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Its directions place first and joint meetings at the William Russel and Amos Corson inns. The law’s schedule does not prove actual gatherings. Later Sea Isle City and Woodbine separations did not change the Dennis name.",
+      "expected_sha256": "48b9bd602e16373f8693f1dc36bded2ff64682e50b6d44cb20815afdf2d47b72",
+      "replacement": "The law called for the first and joint meetings to be held at the William Russel and Amos Corson inns. Sea Isle City and Woodbine later separated from the township, which kept the name Dennis."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0504",
+      "path": [
+        "editorial",
+        "0504",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Its directions place first and joint meetings at the William Russel and Amos Corson inns. The law’s schedule does not prove actual gatherings. Later Sea Isle City and Woodbine separations did not change the Dennis name.",
+      "expected_sha256": "48b9bd602e16373f8693f1dc36bded2ff64682e50b6d44cb20815afdf2d47b72",
+      "replacement": "The law called for the first and joint meetings to be held at the William Russel and Amos Corson inns. Sea Isle City and Woodbine later separated from the township, which kept the name Dennis."
     }
   ],
   "editions": {
     "primary": {
       "before_payload_sha256": "d63052c1c653e507e085c556dc0d479dc891ace3d7d29e04b77d0c8beb8a1fb5",
-      "after_payload_sha256": "b67ecc5f9adb72d5818c8d0363d2990b640bd48f66bf832817a3c9819ab76e3c"
+      "after_payload_sha256": "409826c096a83532e5a2c2c621daa19ee5e5c6a4e3d52edb1c5b38d390728964"
     },
     "young-explorers": {
       "before_payload_sha256": "175e6d8713bf11c1e137e8554d43d793f113cb44d3951651ec498b31182a19d1",
-      "after_payload_sha256": "db5ed52237643039c22ddaf1e8a0c55aa6b0a20490201541e6308facecd40bf8"
+      "after_payload_sha256": "ee12208c40e213c5607ea0b6b76b0855454524431164989c4a4405e1495b59c6"
     }
   }
 }
