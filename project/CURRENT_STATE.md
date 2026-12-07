@@ -1,5 +1,22 @@
 # Current project state
 
+## Owner-approved Dennis Township copy batch — December 7, 2026
+
+The owner accepted the complete revised Dennis Township draft in both editions.
+[The batch contract](DENNIS_READER_COPY.md) and
+[semantic/asset evidence](dennis-reader-copy-evidence.json) describe 31 exact
+reader-field changes. The prior 14 corrections remain intact. The stories retain
+the land purchase and attribution; minor postal-date differences remain in the
+detail panels instead of the main narrative. Historical source, event, date and
+category decisions are unchanged.
+
+This is the first complete town draft in the broader flow review. Later
+checkpoints cover up to twelve municipalities within the current 24-town run.
+Implementation, checks and release are separate stages: the corresponding PR,
+Pages run and live readback establish actual publication. The statewide
+remediation and source/discovery holds remain open.
+
+
 Public site: https://sanchezbrent.github.io/nj-name-atlas/
 
 ## Approved reader-copy batch — December 2, 2026

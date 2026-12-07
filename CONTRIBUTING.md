@@ -50,8 +50,13 @@ semantics. The accepted Primary design hash is checked before correction, and
 the complete corrected output is checked separately. Never patch generated pages
 without reproducing them and recording the semantic and asset evidence first.
 
-Individually approved reader edits use a separate manifest and the same
+Owner-approved reader edits, including complete town batches, use a separate manifest and the same
 stale-field correction mechanism. Read
 [the reader-copy correction contract](project/READER_COPY_CORRECTIONS.md) before
 changing it. Rebuild the complete output and derive its identities automatically;
 do not rewrite frozen historical/copy baselines to accept a new reader string.
+
+The [Dennis Township batch](project/DENNIS_READER_COPY.md) records the first
+complete-town flow edit and the protected sidebar field scope. Keep individual
+field mappings and complete payload identities even when the owner approves a
+coherent batch.
