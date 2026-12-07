@@ -1,0 +1,2032 @@
+{
+  "scope": "82 approved reader fields across eleven municipalities, both editions; completes the first twelve-town flow checkpoint with Dennis Township.",
+  "base_commit": "7c95bad3b6d07d16260b41c38e667788236196dc",
+  "reviewed_draft_base_commit": "a505c46a7e6c0f052ba7f37e1277b70844a589d2",
+  "approval": "Owner approved all eleven towns for implementation and publication after checks on December 7, 2026.",
+  "current_batch_fields": 82,
+  "cumulative_reader_fields": 129,
+  "municipalities_changed": 11,
+  "prior_reader_corrections_sha256": "87d0b07cc0c9e88937aeedd3a00fb2c0d001511a6473af430e4b9b059dbb8bbe",
+  "reader_corrections_sha256": "458dfb9ae45c91a7d665be51ab4e4cf4a725f0a0b2efc70ed2e7f8e725a85611",
+  "statewide_editorial_clearance": false,
+  "historical_authority_changed": false,
+  "towns": [
+    {
+      "code": "1301",
+      "municipality": "Aberdeen",
+      "county": "Monmouth"
+    },
+    {
+      "code": "0101",
+      "municipality": "Absecon",
+      "county": "Atlantic"
+    },
+    {
+      "code": "1001",
+      "municipality": "Alexandria",
+      "county": "Hunterdon"
+    },
+    {
+      "code": "2101",
+      "municipality": "Allamuchy Township",
+      "county": "Warren"
+    },
+    {
+      "code": "0201",
+      "municipality": "Allendale",
+      "county": "Bergen"
+    },
+    {
+      "code": "1302",
+      "municipality": "Allenhurst",
+      "county": "Monmouth"
+    },
+    {
+      "code": "1303",
+      "municipality": "Allentown",
+      "county": "Monmouth"
+    },
+    {
+      "code": "1701",
+      "municipality": "Alloway",
+      "county": "Salem"
+    },
+    {
+      "code": "2102",
+      "municipality": "Alpha Borough",
+      "county": "Warren"
+    },
+    {
+      "code": "0202",
+      "municipality": "Alpine",
+      "county": "Bergen"
+    },
+    {
+      "code": "1901",
+      "municipality": "Andover Borough",
+      "county": "Sussex"
+    }
+  ],
+  "changes": [
+    {
+      "edition": "primary",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "preview"
+      ],
+      "original": "Aberdeen replaced Matawan Township in a 1977 voter-approved change, seeking a distinct civic identity with a Scottish connection.",
+      "expected_sha256": "0d6756940db4e591cb010bdca1398124ae3ee5ad7b7f6de7b001c25074627c7e",
+      "replacement": "Voters chose Aberdeen in 1977 to distinguish the township from Matawan Borough. The name has Scottish associations."
+    },
+    {
+      "edition": "primary",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "paragraphs",
+        2
+      ],
+      "original": "The legal index separates the November 8 vote, November 22 minute certifying it, and November 30 state filing. Those were stages in one change. Neither the exact individual proposer nor the original ballot's full explanation has been established here.",
+      "expected_sha256": "7f0b328bd9adfdbc81484adfc4883c8fab8a37a5e339a799efb5243229bb5c1e",
+      "replacement": "The legal index records the vote on November 8, 1977, certification in a November 22 minute, and the state filing on November 30."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "paragraphs",
+        2
+      ],
+      "original": "The vote was followed by a certifying minute and a state filing later that month. They recorded different steps of the same change, rather than three separate renamings.",
+      "expected_sha256": "b50a0445050bff4035dd62f46f71d0c6e677a0bfdf8311fcb7fb9ed7fa109cbe",
+      "replacement": "A certification record and a state filing followed the vote later that month."
+    },
+    {
+      "edition": "primary",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The indexed November 22 minute was not a second election.",
+      "expected_sha256": "b331962bcb4c8e11c819dee25b3110f5cbe12a731fa4cb0d32d5cd3a73ab09c3",
+      "replacement": "A minute dated November 22, 1977 certified the November 8 result."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The indexed November 22 minute was not a second election.",
+      "expected_sha256": "b331962bcb4c8e11c819dee25b3110f5cbe12a731fa4cb0d32d5cd3a73ab09c3",
+      "replacement": "A minute dated November 22, 1977 certified the November 8 result."
+    },
+    {
+      "edition": "primary",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "The index reports November 30 state filing after the vote and certification. Those were separate stages of one name change.",
+      "expected_sha256": "e2a6381c651d9a27b3434d80c81301d509ee68fc8d2e49c12e1a6e5e8bd07f8e",
+      "replacement": "The index reports the state filing on November 30, after the vote and certification."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "The index reports November 30 state filing after the vote and certification. Those were separate stages of one name change.",
+      "expected_sha256": "e2a6381c651d9a27b3434d80c81301d509ee68fc8d2e49c12e1a6e5e8bd07f8e",
+      "replacement": "The index reports the state filing on November 30, after the vote and certification."
+    },
+    {
+      "edition": "primary",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "Three November 1977 stages",
+      "expected_sha256": "ac8d488c1ca819df2fb9e6f0001250ece393102baf5e80254bbcf0067e46762c",
+      "replacement": "The 1977 vote and filing"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "Three November 1977 stages",
+      "expected_sha256": "ac8d488c1ca819df2fb9e6f0001250ece393102baf5e80254bbcf0067e46762c",
+      "replacement": "The 1977 vote and filing"
+    },
+    {
+      "edition": "primary",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "sidebar",
+        "fields",
+        "agents",
+        "text"
+      ],
+      "original": "The individual proposer is unknown. Officials, voters and recordkeepers had different roles in the change.",
+      "expected_sha256": "d6f92880c4ae57846e5c90cf72a15383197d18203e7bec23fd060c4605e1f86b",
+      "replacement": "The individual who proposed the new name is unknown."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1301",
+      "path": [
+        "editorial",
+        "1301",
+        "sidebar",
+        "fields",
+        "agents",
+        "text"
+      ],
+      "original": "The individual proposer is unknown. Officials, voters and recordkeepers had different roles in the change.",
+      "expected_sha256": "d6f92880c4ae57846e5c90cf72a15383197d18203e7bec23fd060c4605e1f86b",
+      "replacement": "The individual who proposed the new name is unknown."
+    },
+    {
+      "edition": "primary",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "preview"
+      ],
+      "original": "Absecon inherited an older Indigenous-derived creek name. Its meaning remains disputed; the 1872 laws use Absecom and Absecon without an express rename clause.",
+      "expected_sha256": "c8e948051b688a1e801344e8881a41e9f116f19a8b11efe6adc3c707dab31b1c",
+      "replacement": "Absecon inherited an older Indigenous-derived creek name. Its meaning remains disputed; the 1872 laws use Absecom and Absecon without an explicit order to change the name."
+    },
+    {
+      "edition": "primary",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "paragraphs",
+        0
+      ],
+      "original": "Absecon’s name travelled from a creek and regional identity into community and government. A later deed calendar reports Apsecom Creek, also called Reading River, in a document dated December 3, 1695. Later histories report village use and an Absecombe post office in 1807, but no precise day when one spelling became dominant has been established.",
+      "expected_sha256": "cb3974fe11bdb5f1d9edd219ece0edcc10f181017c423a163c13a5f788816987",
+      "replacement": "Absecon’s name travelled from a creek and regional identity into community and government. A later deed calendar reports Apsecom Creek, also called Reading River, in a document dated December 3, 1695. Later histories report village use and an Absecombe post office in 1807."
+    },
+    {
+      "edition": "primary",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "paragraphs",
+        2
+      ],
+      "original": "The February 29, 1872 act created the Town of Absecom from Galloway and Egg Harbor territory with immediate effect. An April 4 boundary supplement uses Absecon, without expressly ordering a rename or explaining the spelling. The 1902 act created Absecon City from the former town on March 24. Town creation, boundary wording and city status are different steps in a longer name story.",
+      "expected_sha256": "c9b842bc7ebf0078a55f3b6e6a83d9a8925a6b64e54f0fca312b6a4eefb2f90c",
+      "replacement": "The February 29, 1872 act created the Town of Absecom from Galloway and Egg Harbor territory with immediate effect. An April 4 boundary supplement uses Absecon, without expressly ordering a rename or explaining the spelling. The 1902 act created Absecon City from the former town on March 24."
+    },
+    {
+      "edition": "primary",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The later deed calendar reports Apsecom Creek alias Reading River. This attributed dated use does not establish first naming or a conversion of the reported calendar date.",
+      "expected_sha256": "3ef54f1109992dc8cae828e9ac13c8820df4dd5fcc477ad6105cf6071f120276",
+      "replacement": "A later deed calendar reports Apsecom Creek, also called Reading River, in a document dated December 3, 1695. It does not establish when the creek was first named."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The later deed calendar reports Apsecom Creek alias Reading River. This attributed dated use does not establish first naming or a conversion of the reported calendar date.",
+      "expected_sha256": "3ef54f1109992dc8cae828e9ac13c8820df4dd5fcc477ad6105cf6071f120276",
+      "replacement": "A later deed calendar reports Apsecom Creek, also called Reading River, in a document dated December 3, 1695. It does not establish when the creek was first named."
+    },
+    {
+      "edition": "primary",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The town used Galloway and Egg Harbor territory. Prescribed elections, oaths and term starts do not prove actual proceedings.",
+      "expected_sha256": "02a483134b1a639d24392dfe59ef54be76c7825722900a530aca3c99e4215afa",
+      "replacement": "The act created the town from Galloway and Egg Harbor territory and took immediate effect. It prescribed elections, oaths and term starts."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0101",
+      "path": [
+        "editorial",
+        "0101",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The town used Galloway and Egg Harbor territory. Prescribed elections, oaths and term starts do not prove actual proceedings.",
+      "expected_sha256": "02a483134b1a639d24392dfe59ef54be76c7825722900a530aca3c99e4215afa",
+      "replacement": "The act created the town from Galloway and Egg Harbor territory and took immediate effect. It prescribed elections, oaths and term starts."
+    },
+    {
+      "edition": "primary",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "preview"
+      ],
+      "original": "Alexandria carries an Alexander-family name, with James and his son William competing as honorees. A reported river-town plan preceded the larger township.",
+      "expected_sha256": "8b391a687318415c91b6ce61d8be2e733e40f1e3580ef0e6e01f5a16acfc4e61",
+      "replacement": "Alexandria carries an Alexander-family name, but accounts differ on whether it honors James Alexander or his son William. A reported river-town plan preceded the larger township."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "preview"
+      ],
+      "original": "Alexandria may honor James Alexander or his son William, Lord Stirling. A missing town plan and a separate survey copy cannot settle the choice.",
+      "expected_sha256": "7d19739ae01d8c1d43565b7f8ae6cd4707f2126d7889437492691445434e3d35",
+      "replacement": "Alexandria may honor James Alexander or his son William, Lord Stirling. The intended honoree remains uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "paragraphs",
+        1
+      ],
+      "original": "The nomination describes a 1757 plan near Calvin’s Ferry at present Frenchtown and says that plan is no longer available. It also reports a separate, roughly contemporary Sunbeam plan that apparently was not commonly used. A historical-society feature’s Map 300 is different again: a copy of Benjamin Morgan’s February 6, 1765 survey of an Alexander tract. That survey cannot stand in for the missing 1757 town plan.",
+      "expected_sha256": "acf6f3097bab46e07988e4e01fb59283fe99ce8e6a0cbe0baf65ef050c27ccd5",
+      "replacement": "The nomination describes a 1757 plan near Calvin’s Ferry at present Frenchtown and says that plan is no longer available. It also reports a separate, roughly contemporary Sunbeam plan that apparently was not commonly used. A historical-society feature’s Map 300 is different again: a copy of Benjamin Morgan’s February 6, 1765 survey of an Alexander tract."
+    },
+    {
+      "edition": "primary",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "paragraphs",
+        2
+      ],
+      "original": "The compiled chronology dates Alexandria Township’s royal charter, from Bethlehem territory, to March 5, 1765. State law continued the township in 1798. Those government dates do not choose between father and son or establish how the earlier settlement name passed to the wider township.",
+      "expected_sha256": "c11e4aada185d1d32a5702c3902fb8ad5ba34283831a66c6b49a54e76ee2e5f3",
+      "replacement": "According to the compiled chronology, Alexandria Township received a royal charter on March 5, 1765 and was formed from Bethlehem territory. State law continued the township in 1798."
+    },
+    {
+      "edition": "primary",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "journey",
+        0,
+        "label"
+      ],
+      "original": "The Alexander accounts remain distinct",
+      "expected_sha256": "6067e5e809d323602f7e0d9ad5fc6e3d4f8026ed7ea722b3ebdad1df1d867953",
+      "replacement": "The planned river town and the Alexander family"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "journey",
+        0,
+        "label"
+      ],
+      "original": "The Alexander accounts remain distinct",
+      "expected_sha256": "6067e5e809d323602f7e0d9ad5fc6e3d4f8026ed7ea722b3ebdad1df1d867953",
+      "replacement": "The planned river town and the Alexander family"
+    },
+    {
+      "edition": "primary",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The nomination’s town plan is missing. Map 300 copies a different February 1765 tract survey. Neither silently settles James versus William Alexander as the township honoree.",
+      "expected_sha256": "ed06bf7604743d753e770364988d37cf12370a1ff26a56703d443e3387353a27",
+      "replacement": "The nomination describes a 1757 town plan that is no longer available. Map 300 copies a different tract survey from February 1765. The township’s intended honoree remains uncertain between James and William Alexander."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The nomination’s town plan is missing. Map 300 copies a different February 1765 tract survey. Neither silently settles James versus William Alexander as the township honoree.",
+      "expected_sha256": "ed06bf7604743d753e770364988d37cf12370a1ff26a56703d443e3387353a27",
+      "replacement": "The nomination describes a 1757 town plan that is no longer available. Map 300 copies a different tract survey from February 1765. The township’s intended honoree remains uncertain between James and William Alexander."
+    },
+    {
+      "edition": "primary",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "paragraphs",
+        0
+      ],
+      "original": "Allamuchy carries an Indigenous locality name into a much later township. A 1911 history reports Allamuchahokin in a survey from 1715 describing a path to Pakackqualong. March 10 in that account dates the survey warrant, rather than an established day for the survey itself.",
+      "expected_sha256": "de945f2fc467526c935c8d07bcdf187abbea16a7b4034d72d1b72056e60209de",
+      "replacement": "Allamuchy carries an Indigenous locality name into a much later township. A 1911 history reports Allamuchahokin in a survey from 1715 describing a path to Pakackqualong."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "paragraphs",
+        0
+      ],
+      "original": "Allamuchy’s name is much older than its township. A later history reports Allamuchahokin in a 1715 survey describing a path. March 10 was the date of the warrant allowing survey work, not a proved survey day.",
+      "expected_sha256": "b1b0ee763a0667e41c07c2ef51aa16f11f23c50470195205a72d5fb128d90655",
+      "replacement": "Allamuchy’s name is much older than its township. A later history reports Allamuchahokin in a 1715 survey describing a path."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "paragraphs",
+        1
+      ],
+      "original": "Different explanations survive. Local tradition tells of a chief and a place within the hills. A Lenape dictionary connects alemuchink with a place where there are cocoons. We should not choose one as certain or assume every old spelling covered exactly the same place.",
+      "expected_sha256": "89e2b5cab92e227f9246694a519b4b4e10658855dfd8c83c049d4eeec487db37",
+      "replacement": "Different explanations survive. Local tradition tells of a chief and a place within the hills. A Lenape dictionary connects alemuchink with a place where there are cocoons. The meaning remains uncertain, and the old spellings may not all have referred to the same place."
+    },
+    {
+      "edition": "primary",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "journey",
+        0,
+        "label"
+      ],
+      "original": "The reported March day belongs to the warrant",
+      "expected_sha256": "da9e68d54cadd6150ec37bbe1d5e686644f60cf49fe35956e6b49500fca25617",
+      "replacement": "The survey warrant"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "journey",
+        0,
+        "label"
+      ],
+      "original": "The reported March day belongs to the warrant",
+      "expected_sha256": "da9e68d54cadd6150ec37bbe1d5e686644f60cf49fe35956e6b49500fca25617",
+      "replacement": "The survey warrant"
+    },
+    {
+      "edition": "primary",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "sidebar",
+        "fields",
+        "earlier",
+        "label"
+      ],
+      "original": "Older spellings, older places",
+      "expected_sha256": "37c02b233ae65f9453dfdb2d971d8cbd4e67432313aa3afc53853df5a472e423",
+      "replacement": "Earlier spellings and places"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2101",
+      "path": [
+        "editorial",
+        "2101",
+        "sidebar",
+        "fields",
+        "earlier",
+        "label"
+      ],
+      "original": "Older spellings, older places",
+      "expected_sha256": "37c02b233ae65f9453dfdb2d971d8cbd4e67432313aa3afc53853df5a472e423",
+      "replacement": "Earlier spellings and places"
+    },
+    {
+      "edition": "primary",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "paragraphs",
+        1
+      ],
+      "original": "The older locality was called The Turnpike. Railway planning, surveying and construction during 1841–1848 brought a different identity into use. A place-name compilation cites Allendale in a timetable dated November 24, 1848. The project’s seven-year span should not be read as a proved seven-year personal surveying assignment for Allen.",
+      "expected_sha256": "4b245c54c15ce686e61b22d6abc18bf2a682184abe411d2bc2820222b3b443ab",
+      "replacement": "The older locality was called The Turnpike. Railway planning, surveying and construction during 1841–1848 brought a different identity into use. A place-name compilation cites Allendale in a timetable dated November 24, 1848."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "paragraphs",
+        1
+      ],
+      "original": "People had earlier called the locality The Turnpike. A railroad project brought planning, surveying and construction between 1841 and 1848. A later book points to an Allendale timetable dated November 24, 1848. The project dates do not prove that Allen himself surveyed for all seven years.",
+      "expected_sha256": "50f9865cf1b737ab693ad2e733ec43c9e813a15589a7ba906947092c2e549bbe",
+      "replacement": "People had earlier called the locality The Turnpike. A railroad project brought planning, surveying and construction between 1841 and 1848. A later book points to an Allendale timetable dated November 24, 1848."
+    },
+    {
+      "edition": "primary",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Later history credits Allen with the survey within the 1841–1848 railway project. It does not prove seven years of continuous personal surveying.",
+      "expected_sha256": "859cadd409bba76eaf6290914c350a86df5789667926524d2ba77ef56d1c9849",
+      "replacement": "Later history credits Allen with surveying for the railway project, which ran from 1841 to 1848."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Later history credits Allen with the survey within the 1841–1848 railway project. It does not prove seven years of continuous personal surveying.",
+      "expected_sha256": "859cadd409bba76eaf6290914c350a86df5789667926524d2ba77ef56d1c9849",
+      "replacement": "Later history credits Allen with surveying for the railway project, which ran from 1841 to 1848."
+    },
+    {
+      "edition": "primary",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "journey",
+        3,
+        "label"
+      ],
+      "original": "The incorporation vote is indexed",
+      "expected_sha256": "ed9348275fa45eb44a6415d39342436227dc7de8ad480d39a6a85c4702acd2e0",
+      "replacement": "Residents vote on borough government"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "journey",
+        3,
+        "label"
+      ],
+      "original": "The incorporation vote is indexed",
+      "expected_sha256": "ed9348275fa45eb44a6415d39342436227dc7de8ad480d39a6a85c4702acd2e0",
+      "replacement": "Residents vote on borough government"
+    },
+    {
+      "edition": "primary",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The event index dates the vote November 8. Municipal history reports a result of 100–11, separately from the later filing and legal effect.",
+      "expected_sha256": "2a708e98161119d06627a679e535198e6501ade9dc0d001525f2fd3d14c2890e",
+      "replacement": "The event index dates the vote to November 8, 1894. Municipal history reports a result of 100–11."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0201",
+      "path": [
+        "editorial",
+        "0201",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The event index dates the vote November 8. Municipal history reports a result of 100–11, separately from the later filing and legal effect.",
+      "expected_sha256": "2a708e98161119d06627a679e535198e6501ade9dc0d001525f2fd3d14c2890e",
+      "replacement": "The event index dates the vote to November 8, 1894. Municipal history reports a result of 100–11."
+    },
+    {
+      "edition": "primary",
+      "code": "1302",
+      "path": [
+        "editorial",
+        "1302",
+        "paragraphs",
+        2
+      ],
+      "original": "Railroad-era resort growth helped spread Allenhurst, but there is no evidence here that a railroad coined it. On April 26, 1897, the borough was created from Ocean Township, carrying the development name into municipal government.",
+      "expected_sha256": "66c52608d5aca01edfcad6d2f6245495e8c6e6721a9e5bea5d9f290ecf48dd29",
+      "replacement": "Railroad-era resort growth helped spread Allenhurst. On April 26, 1897, the borough was created from Ocean Township, carrying the development name into municipal government."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1302",
+      "path": [
+        "editorial",
+        "1302",
+        "paragraphs",
+        2
+      ],
+      "original": "The community grew during the Shore's railroad and resort era. Its borough government began on April 26, 1897, using the development name. The railway helped people reach the resort; that does not make it the proven creator of the name.",
+      "expected_sha256": "0ce69cd692587d204f8a92c62e6fa3495293142c72918f053a12b465b9b0352b",
+      "replacement": "The community grew during the Shore’s railroad and resort era, and railway travel helped people reach it. Its borough government began on April 26, 1897, using the development name."
+    },
+    {
+      "edition": "primary",
+      "code": "1302",
+      "path": [
+        "editorial",
+        "1302",
+        "sidebar",
+        "fields",
+        "agents",
+        "label"
+      ],
+      "original": "Namesake and developer differ",
+      "expected_sha256": "0d89cf08a375549c2e1fbbcfe59cdccbad7f6801457a88412c677ad34b4eb6c5",
+      "replacement": "Abner Allen and the resort developer"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1302",
+      "path": [
+        "editorial",
+        "1302",
+        "sidebar",
+        "fields",
+        "agents",
+        "label"
+      ],
+      "original": "Namesake and developer differ",
+      "expected_sha256": "0d89cf08a375549c2e1fbbcfe59cdccbad7f6801457a88412c677ad34b4eb6c5",
+      "replacement": "Abner Allen and the resort developer"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1303",
+      "path": [
+        "editorial",
+        "1303",
+        "paragraphs",
+        0
+      ],
+      "original": "A mill could help a settlement grow into a town. Allentown's local history tells that story about Nathan Allen, whose mills and village lots are associated with the area around 1714. His surname is the leading explanation for the town's name.",
+      "expected_sha256": "8fe4bb8087cf5d11503dc2a3eac2c35619f46622182e956d8853b31bf69904e4",
+      "replacement": "Local history associates Nathan Allen with mills and village lots in the area around 1714. His surname is the leading explanation for Allentown’s name."
+    },
+    {
+      "edition": "primary",
+      "code": "1303",
+      "path": [
+        "editorial",
+        "1303",
+        "paragraphs",
+        2
+      ],
+      "original": "The village name preceded borough government. The legal index records a January 29, 1889 election under general borough laws, followed by later separation and corporate-title proceedings. In 1897, a July 2 title resolution and July 3 filing were distinct steps, rather than proof of a deliberate change in the spelling Allentown.",
+      "expected_sha256": "579eeaaca20066deb1b1f15c23435808b45e45e2f4db57130eb453d13eb91562",
+      "replacement": "The village name preceded borough government. The legal index records a January 29, 1889 election under general borough laws, followed by later separation and corporate-title proceedings. The index separately records a title resolution on July 2, 1897 and its filing on July 3."
+    },
+    {
+      "edition": "primary",
+      "code": "1303",
+      "path": [
+        "editorial",
+        "1303",
+        "journey",
+        2,
+        "label"
+      ],
+      "original": "An inset label, not a road order",
+      "expected_sha256": "a75bd28d579bda77f16a50f0e82e270746fae295eb0a342cf0f6ba84e673badb",
+      "replacement": "A village name on a map inset"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1303",
+      "path": [
+        "editorial",
+        "1303",
+        "journey",
+        2,
+        "label"
+      ],
+      "original": "An inset label, not a road order",
+      "expected_sha256": "a75bd28d579bda77f16a50f0e82e270746fae295eb0a342cf0f6ba84e673badb",
+      "replacement": "A village name on a map inset"
+    },
+    {
+      "edition": "primary",
+      "code": "1303",
+      "path": [
+        "editorial",
+        "1303",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The 1785 map-inset wording is reported in local history. It does not prove an official spelling change.",
+      "expected_sha256": "cd847129fdc550009bbb322164ff77bf0afb04c323f3ae397c88045f8f7722ab",
+      "replacement": "Local history reports Allens Town Street on a 1785 map inset."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1303",
+      "path": [
+        "editorial",
+        "1303",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The 1785 map-inset wording is reported in local history. It does not prove an official spelling change.",
+      "expected_sha256": "cd847129fdc550009bbb322164ff77bf0afb04c323f3ae397c88045f8f7722ab",
+      "replacement": "Local history reports Allens Town Street on a 1785 map inset."
+    },
+    {
+      "edition": "primary",
+      "code": "1701",
+      "path": [
+        "editorial",
+        "1701",
+        "paragraphs",
+        0
+      ],
+      "original": "Alloway brings an older creek and village identity into a continuing township name. Later histories connect it with Allowayes, an Indigenous grantor named in a November 1675 deed calendar. The calendar prints November 7, while a later compilation reports November 17 from a photostat. The accounts differ on the day, and the personal-name occurrence does not establish that the creek was named for that person.",
+      "expected_sha256": "f32b68f0bc89e59d54e512f0381a1be0b4c46db058fb9a7be2b69b80b22fc2aa",
+      "replacement": "Alloway inherited an older creek and village name. Later histories link it with Allowayes, an Indigenous grantor named in a published deed calendar for November 1675, though the record does not establish that the creek was named for that person."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1701",
+      "path": [
+        "editorial",
+        "1701",
+        "paragraphs",
+        0
+      ],
+      "original": "Alloway's name comes through the creek and village landscape. An old published deed calendar names a person called Allowayes, but that does not prove the creek was named after that person. Accounts also disagree on the deed's exact November 1675 day.",
+      "expected_sha256": "e5c58597137a6a2505947354fe25edda6e8d891e214eac8fdf0c807c8f11203e",
+      "replacement": "Alloway’s name comes through the creek and village landscape. A published deed calendar names a person called Allowayes in November 1675, but that does not prove the creek was named after that person."
+    },
+    {
+      "edition": "primary",
+      "code": "1701",
+      "path": [
+        "editorial",
+        "1701",
+        "paragraphs",
+        1
+      ],
+      "original": "Two September 1676 survey calendars already use Allowaies and Allowayes creek forms. They establish recorded geographic use, not the naming cause. Older Monmouth River wording and the village's Thompson's Bridge and Allowaystown history belong to related but different layers.",
+      "expected_sha256": "654425ca4dee46dfb7c0918ab1d1e6373045bc799816cebcc1509e416a0ce146",
+      "replacement": "Survey calendars from September 1676 use the creek spellings Allowaies and Allowayes. Monmouth River was another name used for the waterway, while Thompson’s Bridge and Allowaystown were village names."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1701",
+      "path": [
+        "editorial",
+        "1701",
+        "paragraphs",
+        2
+      ],
+      "original": "Histories say the village shortened its name to Alloway in 1882. Upper Alloways Creek Township adopted Alloway in 1884, keeping its continuing government. That was a municipal rename, not the beginning of every earlier creek and village name.",
+      "expected_sha256": "657192acf19cc961559c475add6534434425fb93ab755359a6f28d8d48b98b9b",
+      "replacement": "Histories say the village shortened its name to Alloway in 1882. Upper Alloways Creek Township adopted Alloway in 1884, keeping its continuing government."
+    },
+    {
+      "edition": "primary",
+      "code": "1701",
+      "path": [
+        "editorial",
+        "1701",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The November 1675 deed day is disputed, 7 versus reported 17. The September 1676 calendars give separate creek-name witnesses.",
+      "expected_sha256": "cb7ebb7f00df79e50da1888286f6bfe8313bf5b3b34b24d34bf68abb8a9b57cb",
+      "replacement": "The published deed calendar gives November 7, 1675; a later compilation reports November 17 from a photostat. Separate survey calendars from September 1676 use the creek name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1701",
+      "path": [
+        "editorial",
+        "1701",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The November 1675 deed day is disputed, 7 versus reported 17. The September 1676 calendars give separate creek-name witnesses.",
+      "expected_sha256": "cb7ebb7f00df79e50da1888286f6bfe8313bf5b3b34b24d34bf68abb8a9b57cb",
+      "replacement": "The published deed calendar gives November 7, 1675; a later compilation reports November 17 from a photostat. Separate survey calendars from September 1676 use the creek name."
+    },
+    {
+      "edition": "primary",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "preview"
+      ],
+      "original": "Alpha inherited a cement-company identity before becoming a borough. Overlapping industrial names and unresolved 1911 formation dates should not be forced into a simple rename sequence.",
+      "expected_sha256": "a2c6b45f58bbcd7e67e41a1d216c5c925ee71471ce6c757468dd816d00edecc0",
+      "replacement": "Alpha’s name came through the cement industry before the borough was formed in 1911. Older industrial and community names overlapped."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "preview"
+      ],
+      "original": "Alpha’s community name came through the cement industry. Company and locality names overlapped, and two reported 1911 formation dates remain unresolved.",
+      "expected_sha256": "ab938c8631c8da4569f07fd1cd3c61973fb30f79a6f80580380f052153a30a3e",
+      "replacement": "Alpha’s community name came through the cement industry before the borough was formed in 1911."
+    },
+    {
+      "edition": "primary",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "paragraphs",
+        2
+      ],
+      "original": "The borough separated from Pohatcong under a 1911 legal sequence. A statute catalogue identifies an April 27 enabling act. The detailed event index gives May 31 for the election and effect, explicitly relying on an unofficial source. Modern summaries also give June 26. The difference remains unresolved; those accounts do not establish a different meeting or filing role for June 26. The industrial connection is clearer than the original name chooser, deeper brand story or completed formation chronology.",
+      "expected_sha256": "a0cbcbead3fea180527ac8af439e43c4379e8e4ee685e6878a71fbaea15242e4",
+      "replacement": "Alpha Borough separated from Pohatcong Township in 1911 and kept the community’s industrial name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "paragraphs",
+        2
+      ],
+      "original": "A catalogue identifies an April 27, 1911 borough act. An index gives May 31 for the vote and effect using an unofficial source, while other summaries give June 26. These accounts leave a conflict, rather than establishing a second procedure. The clearest connection is from the cement-company identity to the community and borough.",
+      "expected_sha256": "14102f2726e329b06a8beecafa64ea58e80241411c30fedc2d90781c7aab5bce",
+      "replacement": "Alpha became a borough in 1911, separating from Pohatcong Township and keeping the community name."
+    },
+    {
+      "edition": "primary",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "sidebar",
+        "fields",
+        "parent",
+        "text"
+      ],
+      "original": "The borough separated from Pohatcong Township under the 1911 sequence. This does not create a new origin for Pohatcong’s own name.",
+      "expected_sha256": "0b0d27bb009aeb16479c73a0817892de76402330d17c60d96e644b6c251f8728",
+      "replacement": "Alpha Borough separated from Pohatcong Township in 1911."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "sidebar",
+        "fields",
+        "parent",
+        "text"
+      ],
+      "original": "Alpha Borough separated from Pohatcong. That is a government relationship, not an explanation of Pohatcong’s name.",
+      "expected_sha256": "f3231b41b4dbdadecf1170fbaf9dcf583322eccaebc48981f6ea47b50e31ce3f",
+      "replacement": "Alpha Borough separated from Pohatcong Township."
+    },
+    {
+      "edition": "primary",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "preview"
+      ],
+      "original": "Alpine’s name is said to compare the Palisades with the Swiss Alps, following a suggestion by Charles Nordhoff’s wife.",
+      "expected_sha256": "85db19fc2eeb66cc0663fafb204292f7bf461deda7a04063bba376db99777a9e",
+      "replacement": "Alpine’s name is said to compare the Palisades with the Swiss Alps. County history credits Charles Nordhoff’s wife with suggesting it."
+    },
+    {
+      "edition": "primary",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "paragraphs",
+        1
+      ],
+      "original": "The community had older names, including Upper Closter and Closter Mountain. Later accounts place adoption of Alpine and a new post office around 1870. They describe the office moving to Joseph DuBois’s store in 1871; a postal list separately dates his appointment to April 6. Those accounts do not establish one exact day when the name began.",
+      "expected_sha256": "b87ad50466c2e503589769f8fbbc43c9cd5ba3129f3ee71e6f8fbd180d3f7758",
+      "replacement": "The community had older names, including Upper Closter and Closter Mountain. Later accounts place adoption of Alpine and a new post office around 1870. They describe the office moving to Joseph DuBois’s store in 1871; a postal list separately dates his appointment to April 6."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "paragraphs",
+        1
+      ],
+      "original": "The older community was known as Upper Closter or Closter Mountain. Accounts place the Alpine name and post office around 1870. In 1871, the office reportedly moved to Joseph DuBois’s store. A separate postal list gives his appointment date; that does not tell us the exact naming day.",
+      "expected_sha256": "a8d87aa1b481270a32df8876ca50a11b1851bb921779ad0fb5b6477085bf4213",
+      "replacement": "The older community was known as Upper Closter or Closter Mountain. Accounts place the Alpine name and post office around 1870. In 1871, the office reportedly moved to Joseph DuBois’s store. A separate postal list records his appointment date."
+    },
+    {
+      "edition": "primary",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "paragraphs",
+        2
+      ],
+      "original": "An 1889 proposed-borough map points to an earlier incorporation effort, rather than an already completed borough. Alpine’s borough law took effect on April 8, 1903. It kept the established community name. Territory from Cresskill was added the following year.",
+      "expected_sha256": "ccbfb8313806f4c321fa4139f701c652a2ee5ee12734486e0de3371fd09452ec",
+      "replacement": "An 1889 map shows a proposal for borough government. Alpine’s borough law took effect on April 8, 1903. It kept the established community name. Territory from Cresskill was added the following year."
+    },
+    {
+      "edition": "primary",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The account credits Charles Nordhoff’s wife. Her first name and exact proposal date remain uncertain; this range is later context, not a naming record.",
+      "expected_sha256": "3d1d8e1e1c63ad0760364a4b83a3f061d105aa3a438bf8f99084acc67283fb9d",
+      "replacement": "The account credits Charles Nordhoff’s wife with suggesting Alpine, but her first name and the exact date of her suggestion remain uncertain."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The account credits Charles Nordhoff’s wife. Her first name and exact proposal date remain uncertain; this range is later context, not a naming record.",
+      "expected_sha256": "3d1d8e1e1c63ad0760364a4b83a3f061d105aa3a438bf8f99084acc67283fb9d",
+      "replacement": "The account credits Charles Nordhoff’s wife with suggesting Alpine, but her first name and the exact date of her suggestion remain uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Later accounts describe adoption, an office move and DuBois’s appointment. These are separate events, rather than one certain opening or naming day.",
+      "expected_sha256": "9eadd4deccfaad1acdd7d167cea678721633405dc42175991bb2df01b145f0b2",
+      "replacement": "Later accounts place the name and post office around 1870 and the office’s move to Joseph DuBois’s store in 1871. A postal list dates DuBois’s appointment to April 6, 1871."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0202",
+      "path": [
+        "editorial",
+        "0202",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Later accounts describe adoption, an office move and DuBois’s appointment. These are separate events, rather than one certain opening or naming day.",
+      "expected_sha256": "9eadd4deccfaad1acdd7d167cea678721633405dc42175991bb2df01b145f0b2",
+      "replacement": "Later accounts place the name and post office around 1870 and the office’s move to Joseph DuBois’s store in 1871. A postal list dates DuBois’s appointment to April 6, 1871."
+    },
+    {
+      "edition": "primary",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "preview"
+      ],
+      "original": "Andover Borough inherited an older ironworks and village name associated with Andover, England. Its 1904 creation was a later government stage.",
+      "expected_sha256": "8dd34cb0192aea5fff55aba32ee1887a3d1b0921daf92cc9af80bd56f359ac28",
+      "replacement": "Andover Borough inherited an older ironworks and village name associated with Andover, England. The borough was formed in 1904."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "preview"
+      ],
+      "original": "Andover Borough took an established village and ironworks name. The older English connection and the borough’s 1904 government have different beginnings.",
+      "expected_sha256": "9c15a7069c3c4061380695334f601e5face530fb796085c9784a764d376b4a05",
+      "replacement": "Andover Borough took its name from an older village and ironworks. The name is linked to Andover in England."
+    },
+    {
+      "edition": "primary",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "paragraphs",
+        0
+      ],
+      "original": "Andover’s borough name reaches back into an industrial landscape. Later histories connect the iron enterprise with Andover in Hampshire, England, and place its development around 1760. The Allen-Turner enterprise helped transmit the identity, but the individual who first chose it remains unknown. Furnace, forge, village and modern borough geography should keep their different boundaries.",
+      "expected_sha256": "882207c26b79aec96e191e18182a6670d63fc6ff82caa152f03f284f28fbc358",
+      "replacement": "Andover’s borough name reaches back into an industrial landscape. Later histories connect the iron enterprise with Andover in Hampshire, England, and place its development around 1760. The Allen-Turner enterprise helped transmit the identity, but the individual who first chose it remains unknown."
+    },
+    {
+      "edition": "primary",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "paragraphs",
+        1
+      ],
+      "original": "The Waterloo nomination quotes an October 4, 1770 newspaper advertisement naming Andover Furnace. This is a later quotation of the newspaper. A claimed 1761 reference lacks an identifiable citation. Postal histories also give conflicting January-versus-July 1805 establishment dates; those are competing accounts of one stage, rather than evidence of two openings.",
+      "expected_sha256": "757fcbc25a399c05dda5bcfdf7fb2a42c55653a8f983883002ca2e6ed5215df3",
+      "replacement": "The Waterloo nomination quotes an October 4, 1770 newspaper advertisement naming Andover Furnace. Postal histories place the post office’s establishment in 1805."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "paragraphs",
+        1
+      ],
+      "original": "A later historic nomination quotes a 1770 advertisement using Andover Furnace. The quotation gives an early example of the name, while a claimed earlier newspaper reference lacks an identifiable citation. Postal accounts also disagree about the office’s establishment date.",
+      "expected_sha256": "79eb677b6d20fe3f1f62aed8f56386f8b29624421df37d1e6958d7fe80292f8a",
+      "replacement": "A later historic nomination quotes a 1770 advertisement using Andover Furnace. Postal histories place the post office’s establishment in 1805."
+    },
+    {
+      "edition": "primary",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "paragraphs",
+        2
+      ],
+      "original": "Andover Township adopted the established name in 1864. The borough followed from township territory in 1904, with March 25 act approval and March 26 county recording separately indexed. The borough’s creation inherited an old community identity rather than documenting another original English naming decision.",
+      "expected_sha256": "2191fe0887464ca4743ad647dacd84c43a0e0501879080e98e3f51b6dc515f15",
+      "replacement": "Andover Township adopted the established name in 1864. The borough followed from township territory in 1904, with March 25 act approval and March 26 county recording separately indexed."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "paragraphs",
+        2
+      ],
+      "original": "The borough formed from Andover Township in 1904. That was a new government using an old community name. The township’s earlier formation and the borough’s later county recording belong to separate stages.",
+      "expected_sha256": "cdc6872d6047dafb3cf4471aef47b33ab9691e73cc79ce27d849e0c0b8959ea9",
+      "replacement": "Andover Township adopted the older name in 1864. The borough formed from township territory in 1904 and kept the community name."
+    },
+    {
+      "edition": "primary",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Peck gives January 7 in one place and July 1 in another. Both are establishment claims, not two proved openings.",
+      "expected_sha256": "4805e1394e8d5af8ea8d93505164dda49a263f81d1b6ad99381ce073a311a77c",
+      "replacement": "Peck gives January 7, 1805 in one place and July 1 in another as the post office’s establishment date."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1901",
+      "path": [
+        "editorial",
+        "1901",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Peck gives January 7 in one place and July 1 in another. Both are establishment claims, not two proved openings.",
+      "expected_sha256": "4805e1394e8d5af8ea8d93505164dda49a263f81d1b6ad99381ce073a311a77c",
+      "replacement": "Peck gives January 7, 1805 in one place and July 1 in another as the post office’s establishment date."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1001",
+      "path": [
+        "editorial",
+        "1001",
+        "paragraphs",
+        2
+      ],
+      "original": "The township’s charter is reported for March 5, 1765, with state continuation in 1798. A small planned settlement and a wider township could share a name without having the same naming day or one settled honoree.",
+      "expected_sha256": "9957c67e3cd399a1fd2ddd620274205e49ca7636b20b421034cc92f3ca33fe18",
+      "replacement": "According to the compiled chronology, the township received a royal charter on March 5, 1765. State law continued it in 1798."
+    },
+    {
+      "edition": "primary",
+      "code": "2102",
+      "path": [
+        "editorial",
+        "2102",
+        "paragraphs",
+        1
+      ],
+      "original": "Bonneville, Whitaker, Vulcanite and Alpha belong to the industrial landscape, without forming a neat succession of official municipal names. They could overlap as company, development, station or community identities. The exact path from an Alpha cement brand to the company and locality remains uncertain. Although alpha is a Greek-derived word, its first-or-beginning symbolism is not established as the intended reason here.",
+      "expected_sha256": "c47292cf45082c199e9382016a5223d40e34b2cc072189d7fb777f289766b8a9",
+      "replacement": "Bonneville, Whitaker, Vulcanite and Alpha belong to the industrial landscape, without forming a neat succession of official municipal names. They could overlap as company, development, station or community identities. The exact path from an Alpha cement brand to the company and locality remains uncertain. Alpha is a Greek-derived word, but we do not know whether its associations with being first or making a beginning influenced the choice."
+    }
+  ],
+  "editions": {
+    "primary": {
+      "approved_fields": 45,
+      "before_payload_sha256": "329163ae59ebed744061a2fa736fe05e9e0ee1a71902e0c2abca818a1c08f7fa",
+      "after_payload_sha256": "be736bb92d2f6fa63419aa5dc9c6c946db92e231e78c9567867ba1bafc8ae82b",
+      "payload_leaf_differences": [
+        [
+          "views",
+          "0202",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1301",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1901",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "2102",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1001",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "0101",
+          "profile",
+          "referent"
+        ],
+        [
+          "view_guards",
+          "0202"
+        ],
+        [
+          "view_guards",
+          "1301"
+        ],
+        [
+          "view_guards",
+          "1901"
+        ],
+        [
+          "view_guards",
+          "2102"
+        ],
+        [
+          "view_guards",
+          "1001"
+        ],
+        [
+          "view_guards",
+          "0101"
+        ],
+        [
+          "editorial",
+          "0202",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0202",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "0202",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "0202",
+          "journey",
+          0,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0202",
+          "journey",
+          1,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0202",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0202",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1001",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1001",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "1001",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1001",
+          "journey",
+          0,
+          "label"
+        ],
+        [
+          "editorial",
+          "1001",
+          "journey",
+          0,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1001",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1001",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1301",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1301",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1301",
+          "journey",
+          3,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1301",
+          "journey",
+          4,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1301",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1301",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1301",
+          "sidebar",
+          "fields",
+          "legal",
+          "label"
+        ],
+        [
+          "editorial",
+          "1301",
+          "sidebar",
+          "fields",
+          "agents",
+          "text"
+        ],
+        [
+          "editorial",
+          "1302",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1302",
+          "sidebar",
+          "fields",
+          "agents",
+          "label"
+        ],
+        [
+          "editorial",
+          "1303",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1303",
+          "journey",
+          2,
+          "label"
+        ],
+        [
+          "editorial",
+          "1303",
+          "journey",
+          2,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1701",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "1701",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "1701",
+          "sidebar",
+          "fields",
+          "earliest",
+          "text"
+        ],
+        [
+          "editorial",
+          "1901",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1901",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "1901",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "1901",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1901",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1901",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1901",
+          "sidebar",
+          "fields",
+          "rail_postal",
+          "text"
+        ],
+        [
+          "editorial",
+          "2101",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "2101",
+          "journey",
+          0,
+          "label"
+        ],
+        [
+          "editorial",
+          "2101",
+          "sidebar",
+          "fields",
+          "earlier",
+          "label"
+        ],
+        [
+          "editorial",
+          "0101",
+          "preview"
+        ],
+        [
+          "editorial",
+          "0101",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "0101",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "0101",
+          "journey",
+          0,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0101",
+          "journey",
+          3,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0101",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0101",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "0201",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "0201",
+          "journey",
+          1,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0201",
+          "journey",
+          3,
+          "label"
+        ],
+        [
+          "editorial",
+          "0201",
+          "journey",
+          3,
+          "detail"
+        ],
+        [
+          "editorial",
+          "2102",
+          "preview"
+        ],
+        [
+          "editorial",
+          "2102",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "2102",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "2102",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "2102",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "2102",
+          "sidebar",
+          "fields",
+          "parent",
+          "text"
+        ]
+      ],
+      "category_binding_differences": [
+        [
+          "rows",
+          0,
+          "expected_data"
+        ]
+      ]
+    },
+    "young-explorers": {
+      "approved_fields": 37,
+      "before_payload_sha256": "7ebe5a97972f7619875b919c51138345a15cf06db88399aac168c3b84fdf3d3f",
+      "after_payload_sha256": "b418379fbd9778148f02f42febc94836331766a89931a244d159141ea4e2a88a",
+      "payload_leaf_differences": [
+        [
+          "views",
+          "1901",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "2102",
+          "profile",
+          "referent"
+        ],
+        [
+          "views",
+          "1001",
+          "profile",
+          "referent"
+        ],
+        [
+          "view_guards",
+          "1901"
+        ],
+        [
+          "view_guards",
+          "2102"
+        ],
+        [
+          "view_guards",
+          "1001"
+        ],
+        [
+          "editorial",
+          "0202",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "0202",
+          "journey",
+          0,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0202",
+          "journey",
+          1,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1001",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1001",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1001",
+          "journey",
+          0,
+          "label"
+        ],
+        [
+          "editorial",
+          "1001",
+          "journey",
+          0,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1001",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1001",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1301",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1301",
+          "journey",
+          3,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1301",
+          "journey",
+          4,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1301",
+          "sidebar",
+          "fields",
+          "legal",
+          "label"
+        ],
+        [
+          "editorial",
+          "1301",
+          "sidebar",
+          "fields",
+          "agents",
+          "text"
+        ],
+        [
+          "editorial",
+          "1302",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1302",
+          "sidebar",
+          "fields",
+          "agents",
+          "label"
+        ],
+        [
+          "editorial",
+          "1303",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "1303",
+          "journey",
+          2,
+          "label"
+        ],
+        [
+          "editorial",
+          "1303",
+          "journey",
+          2,
+          "detail"
+        ],
+        [
+          "editorial",
+          "1701",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "1701",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1701",
+          "sidebar",
+          "fields",
+          "earliest",
+          "text"
+        ],
+        [
+          "editorial",
+          "1901",
+          "preview"
+        ],
+        [
+          "editorial",
+          "1901",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "1901",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "1901",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1901",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "1901",
+          "sidebar",
+          "fields",
+          "rail_postal",
+          "text"
+        ],
+        [
+          "editorial",
+          "2101",
+          "paragraphs",
+          0
+        ],
+        [
+          "editorial",
+          "2101",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "2101",
+          "journey",
+          0,
+          "label"
+        ],
+        [
+          "editorial",
+          "2101",
+          "sidebar",
+          "fields",
+          "earlier",
+          "label"
+        ],
+        [
+          "editorial",
+          "0101",
+          "journey",
+          0,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0101",
+          "journey",
+          3,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0201",
+          "paragraphs",
+          1
+        ],
+        [
+          "editorial",
+          "0201",
+          "journey",
+          1,
+          "detail"
+        ],
+        [
+          "editorial",
+          "0201",
+          "journey",
+          3,
+          "label"
+        ],
+        [
+          "editorial",
+          "0201",
+          "journey",
+          3,
+          "detail"
+        ],
+        [
+          "editorial",
+          "2102",
+          "preview"
+        ],
+        [
+          "editorial",
+          "2102",
+          "paragraphs",
+          2
+        ],
+        [
+          "editorial",
+          "2102",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "2102",
+          "sidebar",
+          "expected_data"
+        ],
+        [
+          "editorial",
+          "2102",
+          "sidebar",
+          "fields",
+          "parent",
+          "text"
+        ]
+      ],
+      "category_binding_differences": []
+    }
+  },
+  "assets": [
+    {
+      "path": ".nojekyll",
+      "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "before_bytes": 0,
+      "after_bytes": 0
+    },
+    {
+      "path": "404.html",
+      "before_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "after_sha256": "81d074479dee3691e05e56863c7a7b6303a621e5ff3eef1551789ed695bdb85a",
+      "before_bytes": 352,
+      "after_bytes": 352
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "after_sha256": "7573956754818ec6779f420fbdf6a4c8d199b0ebc0db11dc587014291b773109",
+      "before_bytes": 1683,
+      "after_bytes": 1683
+    },
+    {
+      "path": "primary/index.html",
+      "before_sha256": "93600c76668f2542c4f93782b7ddc434ba190e418e26d12f74f127f37165a6e1",
+      "after_sha256": "12eba31de3bf3d3eb43a3fbec5427d70806603683f943f5b7d066192dfc2a08b",
+      "before_bytes": 7473457,
+      "after_bytes": 7472309
+    },
+    {
+      "path": "robots.txt",
+      "before_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "after_sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "before_bytes": 26,
+      "after_bytes": 26
+    },
+    {
+      "path": "styles.css",
+      "before_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "after_sha256": "2d3b04a05e4bcfa9c8ddc5c1277c254e3a9d20625261cde815d48fa1cd13e24a",
+      "before_bytes": 5122,
+      "after_bytes": 5122
+    },
+    {
+      "path": "young-explorers/index.html",
+      "before_sha256": "6c9a3647d549a7948642f172c3b090c8110a41f27a617cd25b6852f8e500e89f",
+      "after_sha256": "cb8bfeefe42c292cf7974956daca4a847c6fd025725b09252e4cc2c4c5e67858",
+      "before_bytes": 7555413,
+      "after_bytes": 7554457
+    }
+  ],
+  "frozen_files": {
+    "project/content-baseline.json": "895a4b58c477c5061c1d2216aa86b42887cb2a5bbb1bdcb3daffc5e6ea7d6ebc",
+    "project/public-copy-baseline.json": "7416a2503229a7337b72ea5460aaeb62882c17d192c133ec101da5fee62c4988",
+    "project/public-copy-corrections.json": "5b02ad604c89555c1e11bec12de74fd0d4217b93811b633dfb2d9f0b99f5e5cf",
+    "project/production-copy-corrections.json": "3e5f8b5b3c8f1192d2f2fef9c4e177efac927b31d2831d01d04e1b17ee19e678",
+    "project/combined-release-evidence.json": "d3efd3d13a894759fdb8f90794a562bfd21a8503006f9bcd8415f284b2d7da22",
+    "project/source-title-correction-evidence.json": "5646971f3062f44e49ce5ce0e38eaa2617b9ea8627826f931d61017016061a12",
+    "project/reader-copy-evidence.json": "ece7b696c32325500a987ad20d5da052d544cf2da0683e15a7781ac28c600516",
+    "project/dennis-reader-copy-evidence.json": "85def2c7d9cee066d32697dc8c0ae8295926bce24f2d0ebdd9ffbfc5b503b2ed",
+    "project/panktoe-context-evidence.json": "f2dc91a53ae1807a3f1d10ac7ed77761648ab3bd3d8ca9cf300e105ed2ac952b"
+  },
+  "validation": {
+    "status": "Required local checks and all 82 rendered fields passed; PR and deployment pending",
+    "python_tests": 89,
+    "runtime_assertions": 6105,
+    "notebook_assertions": 16,
+    "classic_scripts_checked": 6,
+    "reproduced_assets": 7,
+    "strict_scanner_candidates": 0,
+    "rendered_fields": 82,
+    "complete_stories_verified": 22,
+    "rendered_scope": "Every approved summary, story paragraph, journey label/detail and sidebar field in both editions, on a fresh localhost origin.",
+    "responsive_samples": [
+      {
+        "edition": "primary",
+        "code": "0101",
+        "document_width": 1280,
+        "no_horizontal_overflow": true,
+        "story_width": 702,
+        "viewport": 1280
+      },
+      {
+        "edition": "young-explorers",
+        "code": "1001",
+        "document_width": 390,
+        "no_horizontal_overflow": true,
+        "story_width": 306,
+        "viewport": 390
+      }
+    ],
+    "responsive_limit": "Young Explorers Alexandria verified at 390px. Primary Absecon remained at 1280px despite the viewport request; no Primary phone-width result is claimed.",
+    "browser_notes": "No existing browser notes accessed; automated notebook checks used isolated fake storage.",
+    "statewide_editorial_clearance": false
+  }
+}

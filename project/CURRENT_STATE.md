@@ -1,5 +1,20 @@
 # Current project state
 
+## Approved first flow checkpoint — December 7, 2026
+
+The owner approved all eleven towns in the complete draft for implementation and
+publication after checks. [The checkpoint contract](FLOW_CHECKPOINT_01.md) and
+[82-field evidence](flow-checkpoint-01-evidence.json) record both editions and
+preserve the prior Dennis/Panktoe release. The cumulative reader manifest now
+contains 129 distinct fields. Historical authority, source/date/category decisions
+and statewide editorial-certification status remain unchanged.
+
+Implementation, required local checks and rendered verification of all 82 fields
+and 22 complete stories are complete. A checked PR, deployment and live readback
+remain. Allow 5–10 active minutes, excluding external check/deployment waits.
+Publication finishes the first twelve-town flow checkpoint. A subsequent
+checkpoint may cover twelve more towns within the existing 24-town run limit; no later town draft is included here.
+
 ## Dennis Township identification follow-up — December 7, 2026
 
 At the owner's request, both editions introduce Panktoe as an Indigenous person

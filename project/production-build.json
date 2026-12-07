@@ -6,6 +6,6 @@
   "evidence": "project/combined-release-evidence.json",
   "copy_corrections_sha256": "4aa6511a1a149b53bb5d180a623a691bba21d05976c76a7a3f4e8329ff2d649e",
   "copy_correction_evidence": "project/source-title-correction-evidence.json",
-  "reader_corrections_sha256": "87d0b07cc0c9e88937aeedd3a00fb2c0d001511a6473af430e4b9b059dbb8bbe",
-  "reader_correction_evidence": "project/panktoe-context-evidence.json"
+  "reader_corrections_sha256": "458dfb9ae45c91a7d665be51ab4e4cf4a725f0a0b2efc70ed2e7f8e725a85611",
+  "reader_correction_evidence": "project/flow-checkpoint-01-evidence.json"
 }
