@@ -1,5 +1,21 @@
 # Current project state
 
+## Approved second flow checkpoint — December 9, 2026
+
+The owner approved 276 exact reader-field changes across twelve municipalities
+in both editions. [The checkpoint contract](FLOW_CHECKPOINT_02.md) and
+[exact evidence](flow-checkpoint-02-evidence.json) preserve all 129 earlier
+corrections and the frozen authority, source, date, category and lesson guards.
+The cumulative reader manifest contains 405 distinct fields. Only the two
+edition HTML assets change.
+
+Implementation, required local checks and rendered verification of all 276
+fields and 24 complete stories are complete. A checked PR, Pages deployment
+and live readback remain. Allow 5–10 active minutes, excluding external check
+and deployment waits. This checkpoint finishes the authorized 24-town
+run; stop after release. Statewide editorial certification and source holds
+remain open. Earlier entries below retain their checkpoint-time status.
+
 ## Approved first flow checkpoint — December 7, 2026
 
 The owner approved all eleven towns in the complete draft for implementation and
