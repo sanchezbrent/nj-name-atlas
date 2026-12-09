@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "scope": "129 cumulative approved reader fields, including 82 fields across eleven towns in the first flow checkpoint; previous Dennis/Panktoe edits and historical/source/date/category decisions retained.",
+  "scope": "405 cumulative approved reader fields, including 276 fields across twelve towns in the second flow checkpoint; previous Dennis/Panktoe edits and historical/source/date/category decisions retained.",
   "towns": [
     "0101",
+    "0102",
     "0104",
     "0201",
     "0202",
@@ -13,17 +14,28 @@
     "0224",
     "0242",
     "0244",
+    "0301",
+    "0401",
+    "0402",
+    "0403",
+    "0501",
     "0504",
     "1001",
     "1301",
     "1302",
     "1303",
+    "1304",
+    "1305",
+    "1306",
     "1312",
     "1422",
+    "1501",
+    "1502",
     "1513",
     "1530",
     "1701",
     "1901",
+    "1902",
     "2101",
     "2102"
   ],
@@ -1785,16 +1797,3892 @@
       "original": "Bonneville, Whitaker, Vulcanite and Alpha belong to the industrial landscape, without forming a neat succession of official municipal names. They could overlap as company, development, station or community identities. The exact path from an Alpha cement brand to the company and locality remains uncertain. Although alpha is a Greek-derived word, its first-or-beginning symbolism is not established as the intended reason here.",
       "expected_sha256": "c47292cf45082c199e9382016a5223d40e34b2cc072189d7fb777f289766b8a9",
       "replacement": "Bonneville, Whitaker, Vulcanite and Alpha belong to the industrial landscape, without forming a neat succession of official municipal names. They could overlap as company, development, station or community identities. The exact path from an Alpha cement brand to the company and locality remains uncertain. Alpha is a Greek-derived word, but we do not know whether its associations with being first or making a beginning influenced the choice."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "preview"
+      ],
+      "original": "Andover Township inherited its district’s older industrial name when old Newton Township was divided in 1864. The prescribed April organization was separate from the March law.",
+      "expected_sha256": "dc3cfbea9c2418da867da7d6afb2a05edcc2e30842768e783209cde6f4933f45",
+      "replacement": "Andover Township inherited an older ironworks and village name when Newton Township was divided in 1864."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "preview"
+      ],
+      "original": "Andover Township adopted an older local name in the 1864 division of Newton Township. Its name history began before that government change.",
+      "expected_sha256": "d76b05170ec83652ebed3666d1d2b900260bd70310edccdd810065d86be271cf",
+      "replacement": "Andover Township took its name from the older ironworks and village when Newton Township was divided in 1864."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "paragraphs",
+        0
+      ],
+      "original": "Andover Township carries an older community name into a nineteenth-century government. The name’s local roots lie in the ironworks and village, associated in later histories with Andover in England. A 1770 advertisement is quoted in the Waterloo nomination. A claimed earlier 1761 newspaper reference lacks an identifiable citation.",
+      "expected_sha256": "cb867f45e72d2d517af3587291df10ad32d540e1bad4c03d9bad3e9bb0ab454d",
+      "replacement": "Andover Township took its name from the area’s older ironworks and village, which later histories link with Andover in England. The historic nomination for Waterloo Village quotes a 1770 newspaper advertisement using Andover Furnace."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "paragraphs",
+        1
+      ],
+      "original": "In 1864, old Newton Township was divided into Andover Township, Hampton Township and the Town of Newton. The March 10 law had immediate effect with an officer-transition provision. It separately prescribed April 11 first meetings. Those instructions do not prove the actual meetings or make April a second naming occasion.",
+      "expected_sha256": "4bae71b58594288809d23d39cce5490108c777ab1a9447ba7c122eca67e79f71",
+      "replacement": "A law passed on March 10, 1864 divided Newton Township into Andover Township, Hampton Township and the Town of Newton. It took effect immediately, temporarily kept Newton’s existing officers in office and called for first meetings on April 11."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "paragraphs",
+        2
+      ],
+      "original": "Springdale, Whitehall, Brighton and Pinkneyville kept their identities as internal communities. Later territory went to Newton, and Andover Borough and Fredon followed their own 1904 divisions. These are changing government boundaries around an established name. The individual who proposed Andover for the 1864 township remains unknown; the English root was inherited rather than demonstrably chosen anew.",
+      "expected_sha256": "5c0eee5b31fbc360a6e1b4f18175eb102ce49a189356c91ae06cf504f7408d0e",
+      "replacement": "Springdale, Whitehall, Brighton and Pinkneyville kept their names as communities within the township. Later boundary changes transferred territory to Newton, and divisions in 1904 created Andover Borough and Fredon. The person who proposed Andover for the township remains unknown."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "paragraphs",
+        1
+      ],
+      "original": "The 1864 law divided old Newton Township. It began in March with a rule keeping the older officers temporarily, and it planned first meetings in April. Planning those meetings is different from proving they happened.",
+      "expected_sha256": "80c8246c70dfc3dc88c1e13b81b4bec3a9424bfd3447fa3ff1b78cb937f82f4b",
+      "replacement": "In March 1864, a law divided Newton Township and created Andover Township. It temporarily kept Newton’s existing officers in office and called for first meetings in April."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "paragraphs",
+        2
+      ],
+      "original": "Smaller communities kept their own names within Andover Township. Later borough and township divisions changed its territory. Those changes did not begin the Andover name again or turn every village name into a former name for the whole township.",
+      "expected_sha256": "e1083d2c5cbede9b35ade36f06bcd3946640556bdcf254594ecaab9998bc7053",
+      "replacement": "Smaller communities kept their own names within Andover Township. Later boundary changes transferred land to Newton, Andover Borough and Fredon."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The 1770 advertisement is quoted in a later nomination; the quotation supplies the account of the newspaper’s wording.",
+      "expected_sha256": "ee2e3644f2ea0cd195e691e4d54aa8fc809c8b14e740d43d7f01a4f34cbabb79",
+      "replacement": "The historic nomination for Waterloo Village quotes an October 4, 1770 newspaper advertisement using Andover Furnace."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The 1770 advertisement is quoted in a later nomination; the quotation supplies the account of the newspaper’s wording.",
+      "expected_sha256": "ee2e3644f2ea0cd195e691e4d54aa8fc809c8b14e740d43d7f01a4f34cbabb79",
+      "replacement": "The historic nomination for Waterloo Village quotes an October 4, 1770 newspaper advertisement using Andover Furnace."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        1,
+        "label"
+      ],
+      "original": "The law had immediate effect with a proviso",
+      "expected_sha256": "215e15358729d21d5a7cda7dee752d9e16fad68c33b5a75edf9e8f2c1f944394",
+      "replacement": "The 1864 law creates the township"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        1,
+        "label"
+      ],
+      "original": "The law had immediate effect with a proviso",
+      "expected_sha256": "215e15358729d21d5a7cda7dee752d9e16fad68c33b5a75edf9e8f2c1f944394",
+      "replacement": "The 1864 law creates the township"
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The March 1864 act retained old Newton officers temporarily. The legal transition and prescribed meetings are different questions.",
+      "expected_sha256": "df273119771d3f80f451e203958ef1557fe8d36ac76e0b88b8a15c546eec6ba9",
+      "replacement": "The March 10, 1864 law divided Newton Township and temporarily kept its existing officers in office."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The March 1864 act retained old Newton officers temporarily. The legal transition and prescribed meetings are different questions.",
+      "expected_sha256": "df273119771d3f80f451e203958ef1557fe8d36ac76e0b88b8a15c546eec6ba9",
+      "replacement": "The March 10, 1864 law divided Newton Township and temporarily kept its existing officers in office."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The act prescribed April 11 for first meetings. That instruction does not establish when officials actually met.",
+      "expected_sha256": "31422888f5a2de9b19167d4d21f69eb4e0ed50437a81cf44ac485326376a6ec3",
+      "replacement": "The act called for first meetings on April 11, 1864."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The act prescribed April 11 for first meetings. That instruction does not establish when officials actually met.",
+      "expected_sha256": "31422888f5a2de9b19167d4d21f69eb4e0ed50437a81cf44ac485326376a6ec3",
+      "replacement": "The act called for first meetings on April 11, 1864."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The 1869 transfer is separately indexed. It did not rename the whole township.",
+      "expected_sha256": "8204fc282ad03d0c33e9729177fe20c6215b7b9e57a000aedb1acd6f1b70904d",
+      "replacement": "The 1869 law transferred part of the township to Newton."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The 1869 transfer is separately indexed. It did not rename the whole township.",
+      "expected_sha256": "8204fc282ad03d0c33e9729177fe20c6215b7b9e57a000aedb1acd6f1b70904d",
+      "replacement": "The 1869 law transferred part of the township to Newton."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "The 1904 act is a different government stage from the township’s 1864 formation.",
+      "expected_sha256": "c2d996c3269c4d050d7d7a1e56f9ff0c7d2f2212ed9fdea207443889ff823f86",
+      "replacement": "Andover Borough was formed from township territory in 1904."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "The 1904 act is a different government stage from the township’s 1864 formation.",
+      "expected_sha256": "c2d996c3269c4d050d7d7a1e56f9ff0c7d2f2212ed9fdea207443889ff823f86",
+      "replacement": "Andover Borough was formed from township territory in 1904."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "An older furnace-name witness",
+      "expected_sha256": "e52efb8f29a6fd1c3c26f1985dac70ec97d57a237ea5f55cba4a3bf1d0d17b66",
+      "replacement": "An early record of Andover Furnace"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "An older furnace-name witness",
+      "expected_sha256": "e52efb8f29a6fd1c3c26f1985dac70ec97d57a237ea5f55cba4a3bf1d0d17b66",
+      "replacement": "An early record of Andover Furnace"
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "The January/July 1805 postal conflict remains open. It does not create two independently established events.",
+      "expected_sha256": "522de9b211b13ec2737ba0e6d3f2816f3a2c93ebc17d9c2e7ee1429bcb90a00d",
+      "replacement": "Peck gives January 7, 1805 in one place and July 1 in another as the post office’s establishment date."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "The January/July 1805 postal conflict remains open. It does not create two independently established events.",
+      "expected_sha256": "522de9b211b13ec2737ba0e6d3f2816f3a2c93ebc17d9c2e7ee1429bcb90a00d",
+      "replacement": "Peck gives January 7, 1805 in one place and July 1 in another as the post office’s establishment date."
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "Immediate law, prescribed organization",
+      "expected_sha256": "8d0768b85450e361aeb69fbed356f880d72b63db7bdfa634d3f1bdb3340bd61f",
+      "replacement": "The law and planned first meetings"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "Immediate law, prescribed organization",
+      "expected_sha256": "8d0768b85450e361aeb69fbed356f880d72b63db7bdfa634d3f1bdb3340bd61f",
+      "replacement": "The law and planned first meetings"
+    },
+    {
+      "edition": "primary",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "March 10 effect included an officer-transition provision. April 11 meetings were prescribed, which does not establish when officials actually met.",
+      "expected_sha256": "38c0c6973b48fef2594d33fca99756ce7e075691f941c0e7d4bb946b9688d608",
+      "replacement": "The March 10, 1864 law took effect immediately, temporarily kept Newton’s existing officers in office and called for first meetings on April 11."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1902",
+      "path": [
+        "editorial",
+        "1902",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "March 10 effect included an officer-transition provision. April 11 meetings were prescribed, which does not establish when officials actually met.",
+      "expected_sha256": "38c0c6973b48fef2594d33fca99756ce7e075691f941c0e7d4bb946b9688d608",
+      "replacement": "The March 10, 1864 law took effect immediately, temporarily kept Newton’s existing officers in office and called for first meetings on April 11."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "paragraphs",
+        0
+      ],
+      "original": "Asbury Park began as a planned resort bearing a religious honorific. The local historical-society account credits James A. Bradley with purchasing and developing the tract in 1871 and naming it for Methodist bishop Francis Asbury. The exact original naming statement remains unknown.",
+      "expected_sha256": "dc8637c1b66bf4e453c058919ae918eb21c2c1cc9b5315a686f1c8e38d2ef18f",
+      "replacement": "The local historical society credits James A. Bradley with developing Asbury Park as a resort in 1871 and naming it for Methodist bishop Francis Asbury."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "paragraphs",
+        1
+      ],
+      "original": "Park suited the identity of a planned Shore resort, but Bradley's precise intention in choosing that word is not documented here. Streets, resort promotion, mail service and railroad travel helped carry Asbury Park beyond the original development. They spread the name rather than establishing that one of those institutions invented it.",
+      "expected_sha256": "73af6e56e9f209bb199a9794bc73a33a0c371a340aab9e70b2ac2383f67a59c5",
+      "replacement": "The word Park fit the resort setting, though Bradley’s precise reason for choosing it remains unknown. Resort promotion, streets, mail service and railroad travel helped spread the name."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "paragraphs",
+        2
+      ],
+      "original": "Borough government followed on March 26, 1874. A separate charter-revival process involved a February 27, 1893 vote and February 28 filing. City creation came under the March 25, 1897 act. The development, borough, revived charter and city are successive parts of the same place's history, with the Asbury Park name continuing through them.",
+      "expected_sha256": "bc778f253850258a8495daffdc60a79997eb94103601d8b6ff7e0cde76c18e70",
+      "replacement": "Asbury Park became a borough on March 26, 1874. A vote to revive the borough’s charter took place on February 27, 1893, followed by a county filing on February 28. An act passed on March 25, 1897 created the city under the established name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "paragraphs",
+        0
+      ],
+      "original": "Francis Asbury was a Methodist bishop. The local historical-society account credits James A. Bradley with using his name for a resort developed in 1871. The exact words of the original naming choice remain unknown.",
+      "expected_sha256": "c0e755374afc5b8f2a31095eef9ee76e31deecb645b5984a813e8853af682173",
+      "replacement": "According to the local historical society, James A. Bradley developed the resort in 1871 and named it for Methodist bishop Francis Asbury."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "paragraphs",
+        2
+      ],
+      "original": "The resort became a borough in 1874. A charter revival followed in 1893, and a law created the city on March 25, 1897. Those government steps happened after the resort had already received its name.",
+      "expected_sha256": "2f980aa73d636ed8c165910ec4bc4e971966d5e5f0d98547c6dfb5ada8383444",
+      "replacement": "The resort became a borough in 1874. A charter revival followed in 1893, and a law created the city on March 25, 1897."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The February 27 vote was followed by a separate February 28 county filing, not city creation.",
+      "expected_sha256": "8a7eb6c60227077d99e999bf378ecf3441cd1ecb546bf7442ad9895374bd8773",
+      "replacement": "A vote to revive the borough’s charter took place on February 27, 1893, followed by a county filing on February 28."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The February 27 vote was followed by a separate February 28 county filing, not city creation.",
+      "expected_sha256": "8a7eb6c60227077d99e999bf378ecf3441cd1ecb546bf7442ad9895374bd8773",
+      "replacement": "A vote to revive the borough’s charter took place on February 27, 1893, followed by a county filing on February 28."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The March 25, 1897 act created the city under the established Asbury Park name. This was a later stage than the borough and its charter revival.",
+      "expected_sha256": "494a59ca1795d5dba6ba5ab475475a171cb2498809c125d3139884c3cceec52e",
+      "replacement": "The March 25, 1897 act created the city under the established Asbury Park name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The March 25, 1897 act created the city under the established Asbury Park name. This was a later stage than the borough and its charter revival.",
+      "expected_sha256": "494a59ca1795d5dba6ba5ab475475a171cb2498809c125d3139884c3cceec52e",
+      "replacement": "The March 25, 1897 act created the city under the established Asbury Park name."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Mail and railway travel spread an existing resort identity. A postal beginning in 1874 is reported, without an established exact first postal naming day.",
+      "expected_sha256": "4995d3c552bc2610afd00fb998a0d875556229832161d1dda73a1fb74de88fbd",
+      "replacement": "The post office is reported to have begun operating in 1874. Mail and railway travel helped spread the existing resort name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Mail and railway travel spread an existing resort identity. A postal beginning in 1874 is reported, without an established exact first postal naming day.",
+      "expected_sha256": "4995d3c552bc2610afd00fb998a0d875556229832161d1dda73a1fb74de88fbd",
+      "replacement": "The post office is reported to have begun operating in 1874. Mail and railway travel helped spread the existing resort name."
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "Revival and city creation differ",
+      "expected_sha256": "783e23b692b7447bbe4a1936a9799693bf209e93940aba15f0bd0b9383b42259",
+      "replacement": "The borough charter and city government"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "Revival and city creation differ",
+      "expected_sha256": "783e23b692b7447bbe4a1936a9799693bf209e93940aba15f0bd0b9383b42259",
+      "replacement": "The borough charter and city government"
+    },
+    {
+      "edition": "primary",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "The 1893 revival has a February 27 vote and February 28 filing. The March 25, 1897 city act was a different legal stage retaining the established name.",
+      "expected_sha256": "cb4dd3c890b7912943a44aa5c62648d14fefe49b85d8939d40b7303effff0bac",
+      "replacement": "A vote to revive the borough’s charter took place on February 27, 1893, followed by a county filing on February 28. The city was created by an act passed on March 25, 1897 and kept the established name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1304",
+      "path": [
+        "editorial",
+        "1304",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "The 1893 revival has a February 27 vote and February 28 filing. The March 25, 1897 city act was a different legal stage retaining the established name.",
+      "expected_sha256": "cb4dd3c890b7912943a44aa5c62648d14fefe49b85d8939d40b7303effff0bac",
+      "replacement": "A vote to revive the borough’s charter took place on February 27, 1893, followed by a county filing on February 28. The city was created by an act passed on March 25, 1897 and kept the established name."
+    },
+    {
+      "edition": "primary",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "paragraphs",
+        0
+      ],
+      "original": "Atlantic City’s name points to the ocean and the seaside resort its founders hoped to build. A municipal history by Barbara Kozek credits engineer Richard B. Osborne with naming and laying out the resort. Jonathan Pitney helped promote the project, but that does not tell us who first thought of its name.",
+      "expected_sha256": "3ed96aba21099c99c027c492a4bd36ba15a6b34079167f0275cdab81e095871d",
+      "replacement": "Atlantic City’s name points to the ocean and the seaside resort its founders hoped to build. A municipal history by Barbara Kozek credits engineer Richard B. Osborne with naming and laying out the resort, which Jonathan Pitney helped promote."
+    },
+    {
+      "edition": "primary",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "paragraphs",
+        1
+      ],
+      "original": "A Rutgers timeline says the founders adopted Atlantic City on January 15, 1853. That date comes from a later account; the exact original naming decision is still uncertain. Railroad planning and resort development were already giving the place an identity before it had city government.",
+      "expected_sha256": "ba27e2b71859884816744f0a083296a081371af437b66bf63f1aeea01c9dccab",
+      "replacement": "A later Rutgers timeline says the founders adopted Atlantic City on January 15, 1853, though the original naming decision remains uncertain. Railroad planning and resort development were already giving the place an identity before it had city government."
+    },
+    {
+      "edition": "primary",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "paragraphs",
+        2
+      ],
+      "original": "The city charter was approved on March 3, 1854 and took effect on May 1. Rutgers separately reports a first mayoral election on May 1. The resort’s name came first; the government followed.",
+      "expected_sha256": "32514ff3bdd761c9e69f11a260e000bfc01e3bd2146d2fbb31338b7f886adbcd",
+      "replacement": "The city charter was approved on March 3, 1854 and took effect on May 1. The Rutgers timeline also reports the first mayoral election on May 1."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "paragraphs",
+        1
+      ],
+      "original": "A town history credits engineer Richard B. Osborne with naming and planning the resort. Jonathan Pitney helped promote it. Those were different parts of building a new place, and we do not know exactly who first suggested the name.",
+      "expected_sha256": "bd8ab4e5fd4b91476db5e6937320a1e0b072f5a6d3c29d03bb3176c7a93f5151",
+      "replacement": "A town history credits engineer Richard B. Osborne with naming and planning the resort, which Jonathan Pitney helped promote. We do not know exactly who first suggested the name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "paragraphs",
+        2
+      ],
+      "original": "A Rutgers timeline says the founders chose Atlantic City on January 15, 1853. That is a later account of the decision. The city law was approved on March 3, 1854 and began on May 1. Rutgers separately reports a first mayoral election that day. People were using the resort name before the government began.",
+      "expected_sha256": "21a9b367ca6eebea46d718e1606270f0eb8fa5451420bf6bc566d5cbafc3a410",
+      "replacement": "A later Rutgers timeline says the founders chose Atlantic City on January 15, 1853. The city law was approved on March 3, 1854 and took effect on May 1. The timeline also reports the first mayoral election on May 1."
+    },
+    {
+      "edition": "primary",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The law fixes May 1 as its effective day. Rutgers separately reports a mayoral election that day; the statutory start and reported election are different claims.",
+      "expected_sha256": "8eda0089ca7ac98bdf6f58d6b68550dd1f5eabf717f15802a91f26477a333e06",
+      "replacement": "The charter took effect on May 1, 1854. The Rutgers timeline also reports a mayoral election that day."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The law fixes May 1 as its effective day. Rutgers separately reports a mayoral election that day; the statutory start and reported election are different claims.",
+      "expected_sha256": "8eda0089ca7ac98bdf6f58d6b68550dd1f5eabf717f15802a91f26477a333e06",
+      "replacement": "The charter took effect on May 1, 1854. The Rutgers timeline also reports a mayoral election that day."
+    },
+    {
+      "edition": "primary",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "sidebar",
+        "fields",
+        "earlier",
+        "text"
+      ],
+      "original": "Absecon Island and Absecom or Absecon Beach describe the coastal setting of the planned resort. These were not earlier city governments.",
+      "expected_sha256": "66e636bda49c29a28f53d011f1db4618d358d080b70afcecb8678ac021cf8498",
+      "replacement": "Absecon Island and Absecom or Absecon Beach describe the coastal setting where the resort was planned."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "sidebar",
+        "fields",
+        "earlier",
+        "text"
+      ],
+      "original": "Absecon Island and Absecom or Absecon Beach describe the coastal setting of the planned resort. These were not earlier city governments.",
+      "expected_sha256": "66e636bda49c29a28f53d011f1db4618d358d080b70afcecb8678ac021cf8498",
+      "replacement": "Absecon Island and Absecom or Absecon Beach describe the coastal setting where the resort was planned."
+    },
+    {
+      "edition": "primary",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "The charter was approved March 3, 1854 and took effect May 1. Rutgers separately reports the first mayoral election on May 1; an effective-date clause does not establish the election result.",
+      "expected_sha256": "e97fc19ba36150f49b27ba03765765607e95e7b0e9f8a93a565c2011f9bde95e",
+      "replacement": "The charter was approved on March 3, 1854 and took effect on May 1. The Rutgers timeline also reports the first mayoral election on May 1."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0102",
+      "path": [
+        "editorial",
+        "0102",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "The charter was approved March 3, 1854 and took effect May 1. Rutgers separately reports the first mayoral election on May 1; an effective-date clause does not establish the election result.",
+      "expected_sha256": "e97fc19ba36150f49b27ba03765765607e95e7b0e9f8a93a565c2011f9bde95e",
+      "replacement": "The charter was approved on March 3, 1854 and took effect on May 1. The Rutgers timeline also reports the first mayoral election on May 1."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "preview"
+      ],
+      "original": "Atlantic Highlands combines a Shore setting with elevated bluffs, promoted as a resort name over the older Portland Point locality.",
+      "expected_sha256": "4b3c7c4cc85da4d829ee0267261ba68ab25ffd2c7298b7b87134b3b9426604f8",
+      "replacement": "Atlantic Highlands describes its Shore setting and the high bluffs above Sandy Hook Bay. Developers promoted the name for a resort at Portland Point."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "paragraphs",
+        0
+      ],
+      "original": "Atlantic Highlands makes its landscape part of its identity. Atlantic evokes the Shore setting, while Highlands emphasizes the elevated bluffs overlooking Sandy Hook Bay. The older Portland Point locality became the site of an ambitious Methodist and railroad-era resort project in the early 1880s.",
+      "expected_sha256": "231097e057d6717a0b385fc2e99597ee9ce2d0ab922e94349ca34d6498945f8f",
+      "replacement": "Atlantic evokes the Shore setting, while Highlands describes the elevated bluffs overlooking Sandy Hook Bay. In the early 1880s, Methodist development interests planned a resort at the older Portland Point locality."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "paragraphs",
+        1
+      ],
+      "original": "Development interests associated with the Atlantic Highlands Association promoted the compound name through plans, lot sales and excursion traffic. The association is the likely naming body, but the individual proposer and meeting at which the words were chosen remain unknown. Railroad travel helped advertise the resort without proving that the railroad coined its name.",
+      "expected_sha256": "cf8ec5e7c39076665c15648e54132e920fe34e3dc15e90c7e9dfdf56059abd75",
+      "replacement": "Developers associated with the Atlantic Highlands Association promoted the name through plans, lot sales and excursions. The association probably chose the name, though the individual who proposed it remains unknown. Railroad travel helped advertise the resort."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "paragraphs",
+        2
+      ],
+      "original": "The planned community became a borough on the reported date of February 28, 1887. A later indexed procedure revived its charter through a September 1, 1891 vote, with an earlier county paper dated August 18. That revival carried an existing community name forward; it was not another first naming of Atlantic Highlands.",
+      "expected_sha256": "18c951e25425ead70506c982f47d8a8726bc386b819756ff4d8f6f08ab6dab61",
+      "replacement": "The planned community is reported to have become a borough on February 28, 1887. A legal index records a vote to revive the borough charter on September 1, 1891."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "paragraphs",
+        0
+      ],
+      "original": "Some place names describe what people can see. Atlantic Highlands points toward a Shore community and the high ground above Sandy Hook Bay. Before the resort project, the locality had been known as Portland Point.",
+      "expected_sha256": "fc9897bfddc0250eac9889d049a437292be3b76ad806c103e53a6e54e038d5cb",
+      "replacement": "Atlantic describes the Shore setting, and Highlands refers to the high bluffs above Sandy Hook Bay. The locality was earlier known as Portland Point."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "paragraphs",
+        2
+      ],
+      "original": "Borough creation is reported in 1887. A later vote in 1891 concerned reviving the borough charter. That was a government procedure using a name people already knew, rather than a new name for the landscape.",
+      "expected_sha256": "c02c70630d46a0d55894e6ddf5a37889a0254ea25fe5d4f4842bab2b2ed639f0",
+      "replacement": "Borough creation is reported in 1887. A vote to revive the borough charter followed in 1891."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The indexed 1891 vote concerns government procedure, not the first naming of the community.",
+      "expected_sha256": "e303cc1b8927274b3bd545771162957c4b62c8a38b6b06092c71a3916c226493",
+      "replacement": "A legal index dates the charter-revival vote to September 1, 1891."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The indexed 1891 vote concerns government procedure, not the first naming of the community.",
+      "expected_sha256": "e303cc1b8927274b3bd545771162957c4b62c8a38b6b06092c71a3916c226493",
+      "replacement": "A legal index dates the charter-revival vote to September 1, 1891."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Railroad and resort promotion reinforced the identity without proving railroad coinage.",
+      "expected_sha256": "19f57f79cb9cc2e89ea8aea2f63c219fb0c1640e698920c3bad8c2603d23a682",
+      "replacement": "Railroad excursions and resort promotion helped spread the existing name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Railroad and resort promotion reinforced the identity without proving railroad coinage.",
+      "expected_sha256": "19f57f79cb9cc2e89ea8aea2f63c219fb0c1640e698920c3bad8c2603d23a682",
+      "replacement": "Railroad excursions and resort promotion helped spread the existing name."
+    },
+    {
+      "edition": "primary",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Borough creation is reported February 28, 1887. The indexed September 1, 1891 vote concerned charter revival, not first naming.",
+      "expected_sha256": "5287cb2f149a60cf445037020734a7404c8173f2a000187847d3cc2251571fa2",
+      "replacement": "Borough creation is reported on February 28, 1887. A legal index records a county paper dated August 18, 1891 and a vote to revive the charter on September 1."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1305",
+      "path": [
+        "editorial",
+        "1305",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Borough creation is reported February 28, 1887. The indexed September 1, 1891 vote concerned charter revival, not first naming.",
+      "expected_sha256": "5287cb2f149a60cf445037020734a7404c8173f2a000187847d3cc2251571fa2",
+      "replacement": "Borough creation is reported on February 28, 1887. A legal index records a county paper dated August 18, 1891 and a vote to revive the charter on September 1."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "paragraphs",
+        0
+      ],
+      "original": "Audubon is said to honor John James Audubon, the naturalist known for studying and depicting birds. The name belonged to a developing locality before its borough government began. Rhoads-family land and development interests are part of that setting, but neither property ownership nor an interest in birds identifies the first person who chose the name.",
+      "expected_sha256": "9e27645dbe72e5bd4301396c2278233e8eeab138e3d90eb9f711b4dad1c6c88a",
+      "replacement": "Audubon is said to honor John James Audubon, the naturalist known for studying and depicting birds. The name belonged to a developing locality before its borough government began. The Rhoads family helped develop land in the area, but the person who first chose the name remains unknown."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "paragraphs",
+        1
+      ],
+      "original": "An archive catalogue offers early clues. It describes an 1889 letter from Charles Rhoads to George A. Aldrich about land abutting Audubon. Another entry lists a map titled Audubon, N. J., showing lots, a station and landowners. The map accompanies an 1890 indenture—a property agreement—but is explicitly undated. The agreement’s year cannot establish when the map or its station was drawn.",
+      "expected_sha256": "e2c888f244b11927d136593e7a974cf2904b265bde6e3c1511f2a45be7f7f3dc",
+      "replacement": "An archive catalogue describes an 1889 letter from Charles Rhoads to George A. Aldrich about land adjoining Audubon. It also lists an undated map titled Audubon, N. J., showing lots, a station and landowners. The map was kept with a property agreement from 1890, but the map itself has no date."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "paragraphs",
+        2
+      ],
+      "original": "The borough law adopted the existing locality name on March 13, 1905 and took immediate effect. A scheduled election for officers was a later organizational step rather than the origin of the Audubon name; its actual occurrence date remains unconfirmed.",
+      "expected_sha256": "5faf452a55c1dd5d781c11d2d33f31363391a9b6f44b276e108d544114d79434",
+      "replacement": "The law creating Audubon Borough took effect on March 13, 1905 and used the existing locality name. It also called for an election of officers within thirty days."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "paragraphs",
+        1
+      ],
+      "original": "An archive list describes an 1889 letter from Charles Rhoads to George A. Aldrich about land next to Audubon. It also describes an Audubon map with lots and a station. That map was kept with a property agreement dated 1890, but the map itself has no date. Two papers kept together do not necessarily come from the same year.",
+      "expected_sha256": "520e5e36d0f3e1e1367de526e7b2aa76615bed0bd2efb147850259854df6829a",
+      "replacement": "An archive catalogue describes an 1889 letter from Charles Rhoads to George A. Aldrich about land next to Audubon. It also lists a map showing lots and a station. The map was kept with an 1890 property agreement, but it has no date of its own."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "paragraphs",
+        2
+      ],
+      "original": "The borough began under a law effective March 13, 1905. It took an already familiar locality name. The law also planned an election for officers; that later step does not explain who originally named the community.",
+      "expected_sha256": "192e46794ea7b3d86bfb51208f5c7c65843d8f1a2dd05ccc70bba36a68d09fdd",
+      "replacement": "Audubon became a borough on March 13, 1905 under a law that took effect immediately. The law used the existing community name and called for an election of officers."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The catalogue describes a Rhoads-to-Aldrich letter about land beside Audubon. That later description reports locality use without identifying the first name chooser.",
+      "expected_sha256": "56c29bfb14e1ce34d3ea33bd510a89b58b77ce4b1f197ddfed782ec3cbf25c7a",
+      "replacement": "An archive catalogue describes an 1889 letter from Charles Rhoads to George A. Aldrich about land beside Audubon."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The catalogue describes a Rhoads-to-Aldrich letter about land beside Audubon. That later description reports locality use without identifying the first name chooser.",
+      "expected_sha256": "56c29bfb14e1ce34d3ea33bd510a89b58b77ce4b1f197ddfed782ec3cbf25c7a",
+      "replacement": "An archive catalogue describes an 1889 letter from Charles Rhoads to George A. Aldrich about land beside Audubon."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The catalogue lists lots, landowners and a station. The property agreement’s year does not date the map or the station’s name.",
+      "expected_sha256": "dbd5e6b4119b87cacffb8f6d9e7f90aad3392661ddc73e4dde8c8e9b61b9831b",
+      "replacement": "The catalogue describes an undated map showing lots, a station and landowners. It was kept with a property agreement dated 1890."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The catalogue lists lots, landowners and a station. The property agreement’s year does not date the map or the station’s name.",
+      "expected_sha256": "dbd5e6b4119b87cacffb8f6d9e7f90aad3392661ddc73e4dde8c8e9b61b9831b",
+      "replacement": "The catalogue describes an undated map showing lots, a station and landowners. It was kept with a property agreement dated 1890."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The law took immediate effect. It scheduled an officer election as a separate organizational step; the actual election date and original locality-name chooser remain unknown.",
+      "expected_sha256": "171490ca773c6fd0f92495ddd9f272565b95055ea2d829b0a0531cb6239e526a",
+      "replacement": "The law creating Audubon Borough took effect immediately on March 13, 1905 and called for an election of officers within thirty days."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The law took immediate effect. It scheduled an officer election as a separate organizational step; the actual election date and original locality-name chooser remain unknown.",
+      "expected_sha256": "171490ca773c6fd0f92495ddd9f272565b95055ea2d829b0a0531cb6239e526a",
+      "replacement": "The law creating Audubon Borough took effect immediately on March 13, 1905 and called for an election of officers within thirty days."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "Later accounts connect Audubon with naturalist John James Audubon. Who chose the name remains unknown. Rhoads-family land or interest in birds does not prove who made that choice.",
+      "expected_sha256": "8f61e9bba1e532f1a459a350e2af519d667f4f7cd0400405e0a6c6a201dfc848",
+      "replacement": "Later accounts say the community was named for naturalist John James Audubon. The person who chose the name remains unknown."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "Later stories say the name honors bird naturalist John James Audubon. We do not know who chose it. The Rhoads family’s land and interest in birds are clues to the setting, rather than proof that a family member named the place.",
+      "expected_sha256": "667c36dbc659d3c6c1795d7a8fbdcdab74b980f0e0eda9fe00272403e27241a6",
+      "replacement": "Later stories say the community was named for John James Audubon, the naturalist known for studying birds. We do not know who chose the name."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The finding aid describes Charles Rhoads writing to George A. Aldrich in 1889 about land abutting Audubon. It is a catalogue description rather than an original naming declaration.",
+      "expected_sha256": "bc7759622091ada6fa2703c0bdef092bc9a6a8dc9af693e1c045fdc78256e584",
+      "replacement": "The catalogue describes Charles Rhoads writing to George A. Aldrich in 1889 about land abutting Audubon."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The finding aid describes Charles Rhoads writing to George A. Aldrich in 1889 about land abutting Audubon. It is a catalogue description rather than an original naming declaration.",
+      "expected_sha256": "bc7759622091ada6fa2703c0bdef092bc9a6a8dc9af693e1c045fdc78256e584",
+      "replacement": "The catalogue describes Charles Rhoads writing to George A. Aldrich in 1889 about land abutting Audubon."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "A catalogue entry describes an Audubon map with lots, station and landowners, accompanying an 1890 property agreement. The map is explicitly undated; the agreement year cannot date the map or station naming.",
+      "expected_sha256": "0fc94fe2b3a3961e643869f54ccfdbc0e485f505dce94464ff3c0200fa744b1b",
+      "replacement": "A catalogue entry describes an undated Audubon map showing lots, a station and landowners. The map was kept with a property agreement dated 1890."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "A catalogue entry describes an Audubon map with lots, station and landowners, accompanying an 1890 property agreement. The map is explicitly undated; the agreement year cannot date the map or station naming.",
+      "expected_sha256": "0fc94fe2b3a3961e643869f54ccfdbc0e485f505dce94464ff3c0200fa744b1b",
+      "replacement": "A catalogue entry describes an undated Audubon map showing lots, a station and landowners. The map was kept with a property agreement dated 1890."
+    },
+    {
+      "edition": "primary",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "The law gives March 13, 1905 approval and immediate effect. It schedules an officer election within thirty days, without establishing when that election actually occurred.",
+      "expected_sha256": "41878bf460de7a204d6ac22b815f233362bf2fc5e536c8a3eda3771b2c78a204",
+      "replacement": "The law was approved on March 13, 1905 and took effect immediately. It called for an election of officers within thirty days."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0401",
+      "path": [
+        "editorial",
+        "0401",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "The law gives March 13, 1905 approval and immediate effect. It schedules an officer election within thirty days, without establishing when that election actually occurred.",
+      "expected_sha256": "41878bf460de7a204d6ac22b815f233362bf2fc5e536c8a3eda3771b2c78a204",
+      "replacement": "The law was approved on March 13, 1905 and took effect immediately. It called for an election of officers within thirty days."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "paragraphs",
+        0
+      ],
+      "original": "Audubon Park’s name grew out of the community called Audubon Village, a defense-housing project during the Second World War. Its Audubon element came through the surrounding borough and ultimately the reported honor to naturalist John James Audubon. The exact first use of Park, the person who introduced it and the reason for the addition remain unknown.",
+      "expected_sha256": "933e52be334371f22cfaeef57a0d9728e33cb3c05de5daf632d1e61419c79c7c",
+      "replacement": "Audubon Park grew out of Audubon Village, a defense-housing community from the Second World War. It inherited Audubon from the surrounding borough, whose name is reported to honor naturalist John James Audubon."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "paragraphs",
+        1
+      ],
+      "original": "The housing project and the later borough were different beginnings. Municipal history places Audubon Village in the early 1940s. That broad period does not supply an exact naming day, or establish that the project already used Park in 1940.",
+      "expected_sha256": "8adcc2db3386d096530b98af53fbbeb5c84f540f7c0e59e54c2d19df75807f69",
+      "replacement": "Municipal history places the housing project in the early 1940s. When Park was first added, who proposed it and why that word was chosen remain unknown."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "paragraphs",
+        2
+      ],
+      "original": "A legal index separates the steps toward borough government. A law on July 3, 1947 authorized creation subject to local adoption; residents voted to adopt it on October 28. County recording followed October 29 and state filing November 1. Those records explain how a community gained its government, while leaving the earlier word choice unresolved.",
+      "expected_sha256": "d887790bf2434206d2ea8c8e02dca41e17208d8b726f6a155684207a93e0ecfa",
+      "replacement": "According to a legal index, a law passed on July 3, 1947 authorized the borough’s creation if residents approved it. They voted in favor on October 28; county recording followed on October 29 and state filing on November 1."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "paragraphs",
+        1
+      ],
+      "original": "Who added Park? The answer, the reason and the first date of use remain unknown. The housing project’s approximate age cannot tell us that Park was chosen on a particular day in 1940.",
+      "expected_sha256": "39ec97326d155e924d8cbf664c36b87ddee1d98d1aa6ababa4d849473bd2d40f",
+      "replacement": "We do not know who added Park to the name, when it was first used or why that word was chosen."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "paragraphs",
+        2
+      ],
+      "original": "The community became a borough through a later process. A legal index dates permission in law to July 3, 1947 and the residents’ approving vote to October 28. County recording came the next day, followed by state filing November 1. These were different steps in forming a government, rather than four dates for first inventing its name.",
+      "expected_sha256": "19d7b44795e77350e0882e63823da217aa7252490b2d71ed9890e0dfb9a1faa3",
+      "replacement": "According to a legal index, a law passed on July 3, 1947 allowed the community to become a borough if residents voted in favor. They approved the change on October 28. County recording came the next day, followed by state filing on November 1."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The housing project carried Audubon before borough government. The broad period does not establish when Park was first added.",
+      "expected_sha256": "5f921d9e8c37c86a469664b85d14eb3228af11d5f3438c4d1f83cbe382c3facb",
+      "replacement": "Audubon Village was a wartime housing project in the early 1940s. We do not know when Park was first added to the name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The housing project carried Audubon before borough government. The broad period does not establish when Park was first added.",
+      "expected_sha256": "5f921d9e8c37c86a469664b85d14eb3228af11d5f3438c4d1f83cbe382c3facb",
+      "replacement": "Audubon Village was a wartime housing project in the early 1940s. We do not know when Park was first added to the name."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "County recording and state filing follow the adoption vote. They do not establish the project’s first name or the reason for Park.",
+      "expected_sha256": "216106c771e192f8ea30e32df26e94eeee7519333dde392caab663675c64d368",
+      "replacement": "The legal index lists county recording on October 29, 1947 and state filing on November 1."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "County recording and state filing follow the adoption vote. They do not establish the project’s first name or the reason for Park.",
+      "expected_sha256": "216106c771e192f8ea30e32df26e94eeee7519333dde392caab663675c64d368",
+      "replacement": "The legal index lists county recording on October 29, 1947 and state filing on November 1."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "meaning",
+        "label"
+      ],
+      "original": "An inherited name, an unexplained addition",
+      "expected_sha256": "8745f7490a86cd9674a408317e436a50b3b34c2c9c1c884f9b462b15bed6d211",
+      "replacement": "Audubon and Park"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "meaning",
+        "label"
+      ],
+      "original": "An inherited name, an unexplained addition",
+      "expected_sha256": "8745f7490a86cd9674a408317e436a50b3b34c2c9c1c884f9b462b15bed6d211",
+      "replacement": "Audubon and Park"
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "The project and borough have different dates",
+      "expected_sha256": "fa63a85eb1bb79b2f9c2efbb7572f296e85e05ada6520812439b1964359d651a",
+      "replacement": "The housing project and borough"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "The project and borough have different dates",
+      "expected_sha256": "fa63a85eb1bb79b2f9c2efbb7572f296e85e05ada6520812439b1964359d651a",
+      "replacement": "The housing project and borough"
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The broad wartime period does not establish a Park naming event in 1940. The borough’s legal title is separately recorded in 1947.",
+      "expected_sha256": "1b5a29fe27ec025b1e61fde123ac8ba080486ebb7cfe5c1ebd0c8323f8f5d82a",
+      "replacement": "Municipal history places Audubon Village in the early 1940s. The legal index records Audubon Park as the borough name in 1947, but the first use of Park remains undated."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The broad wartime period does not establish a Park naming event in 1940. The borough’s legal title is separately recorded in 1947.",
+      "expected_sha256": "1b5a29fe27ec025b1e61fde123ac8ba080486ebb7cfe5c1ebd0c8323f8f5d82a",
+      "replacement": "Municipal history places Audubon Village in the early 1940s. The legal index records Audubon Park as the borough name in 1947, but the first use of Park remains undated."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "No independent railway naming origin is established. The federal housing program and community transmitted Audubon Village, followed by borough adoption.",
+      "expected_sha256": "2b548b684894954dfe4aca1f0f7f52f7ffd268cb22792c9322400bb5214c1b51",
+      "replacement": "The federal housing project used Audubon Village, while the later borough adopted Audubon Park."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "No independent railway naming origin is established. The federal housing program and community transmitted Audubon Village, followed by borough adoption.",
+      "expected_sha256": "2b548b684894954dfe4aca1f0f7f52f7ffd268cb22792c9322400bb5214c1b51",
+      "replacement": "The federal housing project used Audubon Village, while the later borough adopted Audubon Park."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "parent",
+        "text"
+      ],
+      "original": "Residents of the former Audubon Borough area adopted the new borough government. The housing project itself was a different kind of institution.",
+      "expected_sha256": "7f400c9233f1efdc6cbbb241a6b6ef263751dc06116b755c0d60a3ef1c8606e3",
+      "replacement": "Residents of territory formerly in Audubon Borough adopted the new borough government."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "parent",
+        "text"
+      ],
+      "original": "Residents of the former Audubon Borough area adopted the new borough government. The housing project itself was a different kind of institution.",
+      "expected_sha256": "7f400c9233f1efdc6cbbb241a6b6ef263751dc06116b755c0d60a3ef1c8606e3",
+      "replacement": "Residents of territory formerly in Audubon Borough adopted the new borough government."
+    },
+    {
+      "edition": "primary",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "process",
+        "text"
+      ],
+      "original": "The index lists October 29 county recording and November 1 state filing. These later records do not establish the first use or meaning of Park.",
+      "expected_sha256": "b9640e156c588ad4347997aa4633379036da0d21f0cbaf14a27f78f0cf5a5000",
+      "replacement": "The legal index lists county recording on October 29, 1947 and state filing on November 1."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0402",
+      "path": [
+        "editorial",
+        "0402",
+        "sidebar",
+        "fields",
+        "process",
+        "text"
+      ],
+      "original": "The index lists October 29 county recording and November 1 state filing. These later records do not establish the first use or meaning of Park.",
+      "expected_sha256": "b9640e156c588ad4347997aa4633379036da0d21f0cbaf14a27f78f0cf5a5000",
+      "replacement": "The legal index lists county recording on October 29, 1947 and state filing on November 1."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "paragraphs",
+        0
+      ],
+      "original": "A later feature credits Rev. Charles H. Bond with selecting Avalon, the island in King Arthur’s legend, in 1887 for the Seven Mile Beach Company’s resort. It reports Avalon and Hotel Avalon promotion by January 1888. Bond’s role remains an attribution of that later account rather than an established original naming declaration.",
+      "expected_sha256": "7dfe2fde9561d97de6e605ed13c836b5de8cb81ef1242da9fcebed87a97a947b",
+      "replacement": "A later feature credits the Rev. Charles H. Bond with choosing Avalon, the island in King Arthur’s legend, for the Seven Mile Beach Company’s resort in 1887. It reports promotion of Avalon and Hotel Avalon by January 1888."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "paragraphs",
+        0
+      ],
+      "original": "In King Arthur’s legends, Avalon is an island. A later feature credits Rev. Charles H. Bond with choosing the name in 1887 for the Seven Mile Beach Company’s resort. It reports Avalon and Hotel Avalon promotion by January 1888. That naming credit belongs to the later account.",
+      "expected_sha256": "36e644d182e25bd21d7387005a6ea555d4e22a2ceb8eed87d393591b80cfdb1a",
+      "replacement": "In King Arthur’s legends, Avalon is an island. A later feature credits the Rev. Charles H. Bond with choosing the name in 1887 for the Seven Mile Beach Company’s resort. It reports Avalon and Hotel Avalon promotion by January 1888."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "paragraphs",
+        1
+      ],
+      "original": "Publicity, railway arrangements and mail helped establish the resort identity. A later railway chronology records a June 19, 1888 agreement with the developers; Mary Law’s postal compilation gives July 9 for the post office. Neither institution is shown to have invented the name. Peermont and Holiday Beach were parallel localities or developments, rather than successive names for Avalon.",
+      "expected_sha256": "56c194831c47e541692a9b1dfb7ce9c3188997c3f058a94bedd8ca401b88936c",
+      "replacement": "Publicity, railway arrangements and mail helped spread the resort name. A later railway chronology records a June 19, 1888 agreement with the developers, while Mary Law’s postal compilation dates the post office’s establishment to July 9. Peermont and Holiday Beach were parallel localities or developments, rather than successive names for Avalon."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "paragraphs",
+        1
+      ],
+      "original": "A railway agreement and a post office followed in 1888, according to later histories. They helped spread the resort name without proving they invented it. Nearby Peermont and Holiday Beach were other local places, rather than earlier names for the same borough.",
+      "expected_sha256": "785f083fe677d1f976fa4cc0e6ddfb5b8920cba0fa0dacba9ebbf20260586156",
+      "replacement": "A railway agreement and a post office followed in 1888, according to later histories. They helped spread the resort name. Nearby Peermont and Holiday Beach were other local places, rather than earlier names for the same borough."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "paragraphs",
+        2
+      ],
+      "original": "The legal index separates the April 16, 1892 formation vote from April 18 creation of the borough from Middle Township. A conflicting local 1891 tradition remains unresolved. Charter revivals followed in 1896 and 1897, keeping the earlier resort name rather than choosing it again. Later boundary procedures likewise did not supply its original meaning.",
+      "expected_sha256": "d8022c91638a5cbd260fe8beb521f15e14c4da7128cdd5b60b5dfc8fe361065a",
+      "replacement": "A legal index records a vote on April 16, 1892 and the creation of Avalon Borough from Middle Township on April 18, though a local tradition places formation in 1891. The borough kept the resort name when its charter was revived in 1896 and 1897."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "paragraphs",
+        2
+      ],
+      "original": "The legal index gives an April 1892 vote and borough creation as separate steps. An older local claim of 1891 still disagrees. Later charter revivals concerned the government, rather than a new name for the resort. Avalon’s story began before its borough government.",
+      "expected_sha256": "7171f34c94817878ace9dbf9106a0980fcbb6196cd7bc9a954ac4ac8557429c9",
+      "replacement": "A legal index places the formation vote and borough creation in April 1892, though a local tradition gives 1891. The borough kept the resort name when its charter was later revived."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The later feature credits Bond with choosing Avalon in 1887 and reports Avalon and Hotel Avalon promotion by January 1888. January is a reported month rather than an exact naming day.",
+      "expected_sha256": "fc95940fb992949240328b1ce1dfd8203e13cf1c84889443549ebd2d5beefd6c",
+      "replacement": "A later feature credits the Rev. Charles H. Bond with choosing Avalon in 1887 and reports promotion of Avalon and Hotel Avalon by January 1888."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The later feature credits Bond with choosing Avalon in 1887 and reports Avalon and Hotel Avalon promotion by January 1888. January is a reported month rather than an exact naming day.",
+      "expected_sha256": "fc95940fb992949240328b1ce1dfd8203e13cf1c84889443549ebd2d5beefd6c",
+      "replacement": "A later feature credits the Rev. Charles H. Bond with choosing Avalon in 1887 and reports promotion of Avalon and Hotel Avalon by January 1888."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Baer’s chronology reports a June 19, 1888 railway agreement. Law’s compilation gives July 9 postal establishment. These are separate institutional uses of an existing resort name.",
+      "expected_sha256": "910d4524402b8e1dbb8b41742b6fa26650a714c117399ca9870dc5d88168b05b",
+      "replacement": "Baer’s railway chronology records an agreement on June 19, 1888. Law’s postal compilation dates the post office’s establishment to July 9."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Baer’s chronology reports a June 19, 1888 railway agreement. Law’s compilation gives July 9 postal establishment. These are separate institutional uses of an existing resort name.",
+      "expected_sha256": "910d4524402b8e1dbb8b41742b6fa26650a714c117399ca9870dc5d88168b05b",
+      "replacement": "Baer’s railway chronology records an agreement on June 19, 1888. Law’s postal compilation dates the post office’s establishment to July 9."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The index separates the formation stages and later revivals. A local 1891 claim remains conflicting; the 1897 action is legislative, rather than a local naming resolution.",
+      "expected_sha256": "a15307af7d3b4c67c32b55c31917c9bc9880eb9100d7824cf61affc5067d9ca8",
+      "replacement": "The legal index records the April 16, 1892 formation vote, April 18 creation and charter revivals in 1896 and 1897. A local tradition instead places borough formation in 1891. The 1897 revival was by legislative act."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The index separates the formation stages and later revivals. A local 1891 claim remains conflicting; the 1897 action is legislative, rather than a local naming resolution.",
+      "expected_sha256": "a15307af7d3b4c67c32b55c31917c9bc9880eb9100d7824cf61affc5067d9ca8",
+      "replacement": "The legal index records the April 16, 1892 formation vote, April 18 creation and charter revivals in 1896 and 1897. A local tradition instead places borough formation in 1891. The 1897 revival was by legislative act."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        3,
+        "label"
+      ],
+      "original": "Boundary procedures do not settle every outcome",
+      "expected_sha256": "74b169f5e99c24cab0f661f203e2d7ab89e9a37c017859f9bb42a22d931f6fae",
+      "replacement": "The 1910 expansion and 1941 proposal"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        3,
+        "label"
+      ],
+      "original": "Boundary procedures do not settle every outcome",
+      "expected_sha256": "74b169f5e99c24cab0f661f203e2d7ab89e9a37c017859f9bb42a22d931f6fae",
+      "replacement": "The 1910 expansion and 1941 proposal"
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The later index calls the proposed 1941 annexation outcome unknown. Its ordinance and state filing do not prove a completed transfer or another naming decision.",
+      "expected_sha256": "2888f446dcf72e72a2ce906fb945769e2035e565244b4f60462a5bac164b42ce",
+      "replacement": "A later legal index records a December 1941 annexation ordinance and a January 1942 state filing, but does not establish whether the proposed transfer was completed."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The later index calls the proposed 1941 annexation outcome unknown. Its ordinance and state filing do not prove a completed transfer or another naming decision.",
+      "expected_sha256": "2888f446dcf72e72a2ce906fb945769e2035e565244b4f60462a5bac164b42ce",
+      "replacement": "A later legal index records a December 1941 annexation ordinance and a January 1942 state filing, but does not establish whether the proposed transfer was completed."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The 2019 feature reports Avalon and Hotel Avalon promotion by January 1888. This is a reported month of public use rather than the first naming day.",
+      "expected_sha256": "ce84a80d7a2e549d7c9c436ee32751bfb535b96a69dcc6352223005f5b308714",
+      "replacement": "The 2019 feature reports Avalon and Hotel Avalon promotion by January 1888."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "The 2019 feature reports Avalon and Hotel Avalon promotion by January 1888. This is a reported month of public use rather than the first naming day.",
+      "expected_sha256": "ce84a80d7a2e549d7c9c436ee32751bfb535b96a69dcc6352223005f5b308714",
+      "replacement": "The 2019 feature reports Avalon and Hotel Avalon promotion by January 1888."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "label"
+      ],
+      "original": "Two later institutional dates",
+      "expected_sha256": "b510985179c960edb95c6b7a951b8cf1aabfd05bc79ed6fddc75b6e3797fc7af",
+      "replacement": "Railway and postal service"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "label"
+      ],
+      "original": "Two later institutional dates",
+      "expected_sha256": "b510985179c960edb95c6b7a951b8cf1aabfd05bc79ed6fddc75b6e3797fc7af",
+      "replacement": "Railway and postal service"
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Baer’s chronology records the June 19, 1888 railway agreement; Law’s compilation reports July 9 postal establishment under George W. Smith. Neither institutional date establishes who first named Avalon.",
+      "expected_sha256": "6b7181be7c32f43212b8153a9640c7f0f977b7ccd441a0850d6172c1ace6cdaf",
+      "replacement": "Baer’s chronology records the June 19, 1888 railway agreement. Law’s postal compilation reports establishment of the post office under George W. Smith on July 9."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Baer’s chronology records the June 19, 1888 railway agreement; Law’s compilation reports July 9 postal establishment under George W. Smith. Neither institutional date establishes who first named Avalon.",
+      "expected_sha256": "6b7181be7c32f43212b8153a9640c7f0f977b7ccd441a0850d6172c1ace6cdaf",
+      "replacement": "Baer’s chronology records the June 19, 1888 railway agreement. Law’s postal compilation reports establishment of the post office under George W. Smith on July 9."
+    },
+    {
+      "edition": "primary",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Charter revivals in 1896 and 1897 kept the resort name. A 1910 expansion is separate from the proposed 1941 road annexation: the index records a December ordinance and January 1942 filing while leaving its overall outcome unknown.",
+      "expected_sha256": "8b8ff9339ecb8ff3e77d7a21d0ae4786ea6b1cc329dd5eeddd17acd412a10b76",
+      "replacement": "The borough’s charter was revived in 1896 and 1897, and it expanded in 1910. A legal index records an annexation ordinance in December 1941 and a state filing in January 1942, but leaves the proposed transfer’s outcome unknown."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0501",
+      "path": [
+        "editorial",
+        "0501",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Charter revivals in 1896 and 1897 kept the resort name. A 1910 expansion is separate from the proposed 1941 road annexation: the index records a December ordinance and January 1942 filing while leaving its overall outcome unknown.",
+      "expected_sha256": "8b8ff9339ecb8ff3e77d7a21d0ae4786ea6b1cc329dd5eeddd17acd412a10b76",
+      "replacement": "The borough’s charter was revived in 1896 and 1897, and it expanded in 1910. A legal index records an annexation ordinance in December 1941 and a state filing in January 1942, but leaves the proposed transfer’s outcome unknown."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "preview"
+      ],
+      "original": "New Branch and Key East came before Avon-by-the-Sea. The Avon Inn helped anchor the resort name before borough government began.",
+      "expected_sha256": "9b3aea9ebafa35cfb152dc2569f1935617b0e58171e81dae6892b4c1514f1492",
+      "replacement": "New Branch and Key East came before Avon-by-the-Sea. The Avon Inn and the community shared the Avon name before borough government began."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "paragraphs",
+        0
+      ],
+      "original": "Avon-by-the-Sea has several layers of resort history in its name. The area was earlier called New Branch, then promoted as Key East. During Edward Batchelor's development period, the Avon Inn became an important anchor and the shorter Avon identity spread through the community.",
+      "expected_sha256": "dae176c734d583229754124c8abd6844906ec93b5b9c9d659860423f8b31bbdf",
+      "replacement": "The area was earlier called New Branch and later promoted as Key East. During Edward Batchelor’s development of the area, the Avon Inn became an important resort landmark and the shorter name Avon spread through the community."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "paragraphs",
+        1
+      ],
+      "original": "Later accounts report construction of the inn in 1883 and an 1884 opening. They do not fully settle whether the town borrowed its name from the hotel or whether both shared a development name inspired by an English Avon. An English connection is likely, but the exact place and first coiner remain uncertain.",
+      "expected_sha256": "d20dceff46fd31b5ef9fd065b3a66004cd00db6e7f8b95f56310960855231fa5",
+      "replacement": "Later accounts describe construction of the inn in 1883 and an opening in 1884. It is unclear whether the community took its name from the inn or both used a name chosen for the development. A connection with an English Avon is likely, but the particular place and original name chooser remain unknown."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "paragraphs",
+        2
+      ],
+      "original": "A historical-society display reports Avon-by-the-Sea on an 1892 railway ticket. That attributed use predates borough government without establishing the first naming day. On March 23, 1900, the borough was created from Neptune City. By-the-Sea made the resort’s coastal identity explicit in its municipal name.",
+      "expected_sha256": "6fe625b21c8f3607b8e45877dd0b1bad15fd4c7d57566682bbd6963d6b1d794e",
+      "replacement": "A historical-society display reports Avon-by-the-Sea on an 1892 railway ticket. On March 23, 1900, the borough was created from Neptune City. By-the-Sea made the resort’s coastal identity explicit in its municipal name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "paragraphs",
+        0
+      ],
+      "original": "This resort did not always use Avon-by-the-Sea. New Branch and Key East are older names in its history. During Edward Batchelor's development period, the Avon Inn and the name Avon became important parts of the community.",
+      "expected_sha256": "9a094337a7513d2123bcaf775966d6477aae28ddc7158b108e4d8ad9e9acac45",
+      "replacement": "New Branch and Key East were older names used in the area. During Edward Batchelor’s development of the resort, the Avon Inn became a local landmark and the name Avon spread through the community."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "paragraphs",
+        1
+      ],
+      "original": "A later memoir reports the inn opening in 1884, following reported construction in 1883. Did the hotel give the town its name, or did both use a name chosen for the development? That question remains open. An English Avon probably lies behind the choice, but the exact English place is not established.",
+      "expected_sha256": "bfbdd6e472ec5ff6d8a2a460d96a240d9f622ecf523da71aff1a7ab8196a3bba",
+      "replacement": "A later memoir dates the inn’s opening to 1884, after reported construction in 1883. It is unclear whether the community took its name from the hotel or both used a development name. An English Avon probably inspired the choice, but we do not know which place."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "paragraphs",
+        2
+      ],
+      "original": "A historical display reports an 1892 railway ticket using Avon-by-the-Sea, before the borough was created in 1900. That attributed wording describes an earlier public identity, rather than the exact first naming day or a municipal naming act.",
+      "expected_sha256": "40a5158d16b5f9a633982f77afc643f704090e330c11ad8fc9bb6d3cc5cebe85",
+      "replacement": "A historical display reports an 1892 railway ticket using Avon-by-the-Sea. The borough was created from Neptune City in 1900, keeping the coastal name."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The tract was promoted as Key East. The broad period does not fix one exact naming day.",
+      "expected_sha256": "517e32992178395a53c0e9919ce1b5eefe5d12b65555fec9b572acae840daf46",
+      "replacement": "The tract was promoted as Key East."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "The tract was promoted as Key East. The broad period does not fix one exact naming day.",
+      "expected_sha256": "517e32992178395a53c0e9919ce1b5eefe5d12b65555fec9b572acae840daf46",
+      "replacement": "The tract was promoted as Key East."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "Reported construction in 1883 differs from the memoir’s 1884 opening. Hotel-to-town naming direction remains uncertain.",
+      "expected_sha256": "bf8c37d40aaa484b1644842752587dedf56c1e600715d6f94bd04bd3b3f201ec",
+      "replacement": "Later accounts report construction of the Avon Inn in 1883, and a memoir places its opening in 1884. It remains unclear whether the inn named the community or both shared a development name."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "Reported construction in 1883 differs from the memoir’s 1884 opening. Hotel-to-town naming direction remains uncertain.",
+      "expected_sha256": "bf8c37d40aaa484b1644842752587dedf56c1e600715d6f94bd04bd3b3f201ec",
+      "replacement": "Later accounts report construction of the Avon Inn in 1883, and a memoir places its opening in 1884. It remains unclear whether the inn named the community or both shared a development name."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The historical display describes an 1892 railway ticket with Avon-by-the-Sea. That reported use does not establish first naming or municipal incorporation.",
+      "expected_sha256": "260f0aa83ec02fc0e0874d2fcbaab83ac86b4b9c50fd88a7d03d867e9a74f182",
+      "replacement": "A historical-society display reports an 1892 railway ticket using Avon-by-the-Sea."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The historical display describes an 1892 railway ticket with Avon-by-the-Sea. That reported use does not establish first naming or municipal incorporation.",
+      "expected_sha256": "260f0aa83ec02fc0e0874d2fcbaab83ac86b4b9c50fd88a7d03d867e9a74f182",
+      "replacement": "A historical-society display reports an 1892 railway ticket using Avon-by-the-Sea."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "Construction and opening differ",
+      "expected_sha256": "995c96fd620f472800eeea738f2cbefee9f633fefbb401c7835d5d5f1d3389be",
+      "replacement": "The Avon Inn’s construction and opening"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "Construction and opening differ",
+      "expected_sha256": "995c96fd620f472800eeea738f2cbefee9f633fefbb401c7835d5d5f1d3389be",
+      "replacement": "The Avon Inn’s construction and opening"
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "Later accounts report 1883 construction and an 1884 inn opening. They do not establish the first day the community used Avon.",
+      "expected_sha256": "7bf900f994925ec15264edfdeb6304d7d3fa79ee18788b04f84835f7b6aad9e1",
+      "replacement": "Later accounts report construction in 1883 and the inn’s opening in 1884. The community’s first use of Avon remains undated."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "Later accounts report 1883 construction and an 1884 inn opening. They do not establish the first day the community used Avon.",
+      "expected_sha256": "7bf900f994925ec15264edfdeb6304d7d3fa79ee18788b04f84835f7b6aad9e1",
+      "replacement": "Later accounts report construction in 1883 and the inn’s opening in 1884. The community’s first use of Avon remains undated."
+    },
+    {
+      "edition": "primary",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "A historical display reports Avon-by-the-Sea on an 1892 ticket. That attributed wording predates borough creation without establishing municipal adoption in 1892.",
+      "expected_sha256": "f18f0d19d3e3af7466cacbe9e76356fa7b8157cf1c6350ed721b351d666611e1",
+      "replacement": "A historical display reports Avon-by-the-Sea on an 1892 railway ticket, before the borough’s creation in 1900."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1306",
+      "path": [
+        "editorial",
+        "1306",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "A historical display reports Avon-by-the-Sea on an 1892 ticket. That attributed wording predates borough creation without establishing municipal adoption in 1892.",
+      "expected_sha256": "f18f0d19d3e3af7466cacbe9e76356fa7b8157cf1c6350ed721b351d666611e1",
+      "replacement": "A historical display reports Avon-by-the-Sea on an 1892 railway ticket, before the borough’s creation in 1900."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "preview"
+      ],
+      "original": "Barnegat Light replaced Barnegat City in a 1948 vote, linking the borough directly with its lighthouse. The older Dutch coastal name retains competing interpretations.",
+      "expected_sha256": "305ea29828d6284387bfcb2ab3a6d1494a3506715a47f437c507485dbcb593a9",
+      "replacement": "Voters replaced Barnegat City with Barnegat Light in 1948 to emphasize the borough’s lighthouse. The older Dutch name’s exact meaning remains disputed."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "paragraphs",
+        0
+      ],
+      "original": "Barnegat Light’s present name points directly to the lighthouse. Voters chose it in 1948 to replace Barnegat City, the title inherited from an earlier planned resort. Despite City in its name, that municipality was legally a borough.",
+      "expected_sha256": "f40888a873b40dd31a180f7ceda47efce99a9d0c97a3940d74d8f25876f797f0",
+      "replacement": "In 1948, voters replaced Barnegat City with Barnegat Light to emphasize the borough’s lighthouse. The older name came from a planned resort, and the municipality was legally a borough despite City in its title. The lighthouse’s service changed in 1927; its light was extinguished in 1944 and relit in 2009."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "paragraphs",
+        1
+      ],
+      "original": "The earlier resort has its own chronology. A 1957 court account gives December 21, 1880 for a Barnegat City survey and June 14, 1881 for filing. These are separate stages reported in later litigation. Company, streets, hotels and institutions carried an older regional name into the resort; the individual name chooser remains unknown. The Dutch root is commonly explained through inlet breakers, with dike-breach or pool explanations also reported. No secure attribution establishes Hudson as its original name chooser.",
+      "expected_sha256": "6a261f31cd0d8811462b0dc2842eaeccac60a460697e4f6a30d02d9b3c849d52",
+      "replacement": "The older Barnegat name has Dutch roots and is commonly linked with breaking waves at the inlet, though dike-breach and pool interpretations are also reported. Its original name chooser is unknown, and Hudson’s role has not been established. Company, street, hotel and institutional use carried the regional name into the resort. A 1957 court account dates a Barnegat City survey to December 21, 1880 and its filing to June 14, 1881."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "paragraphs",
+        2
+      ],
+      "original": "Barnegat City’s incorporation is indexed in 1904. For the rename, the published filing records a November 2, 1948 vote and November 10 state filing. The index separately gives a November 6 resolution and November 9 county recording. Lighthouse service changes in 1927 and 1944, and the 2009 relighting, belong to the light’s operations rather than the municipal rename.",
+      "expected_sha256": "e565d93983eef387f8a8dc43e2d45efdf8e141ea4f6614db8c032ba4b7b635f4",
+      "replacement": "Barnegat City’s incorporation is indexed in 1904. A published filing records the vote to adopt Barnegat Light on November 2, 1948. The legal index dates the resolution to November 6 and county recording to November 9; the published filing gives November 10 for state filing."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "paragraphs",
+        1
+      ],
+      "original": "The earlier resort used Barnegat City in a plan described by a later court account. The survey and filing had different dates in 1880 and 1881. Those stages came long before the 1948 vote.",
+      "expected_sha256": "9960407db1432ca21b7585f44a8e0da18e1500b5757dcc84d37208004e8dd67f",
+      "replacement": "The earlier resort used Barnegat City before borough government began in 1904. A later court account dates its survey to 1880 and the filing to 1881."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "paragraphs",
+        2
+      ],
+      "original": "The older Barnegat word belongs to the coastal region. Its Dutch meaning is disputed, so we should not choose one translation or credit Hudson as a proved coiner. Lighthouse operations also have their own timeline: service changes, extinguishment and relighting are different from naming the borough. The vote, resolution and recordings in 1948 likewise keep their separate roles.",
+      "expected_sha256": "fdb0fbeb7fe40faf9e5f9179fa457f247a49504bc72c15472209c5d39f602076",
+      "replacement": "The older Barnegat word has Dutch roots. The usual explanation links it with breaking waves at the inlet, though other accounts suggest a dike breach or a pool. The exact meaning and original name chooser remain uncertain, and Hudson’s role in choosing it has not been established."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The 1835 structure is a lighthouse-construction stage, not a railway event or municipal naming act.",
+      "expected_sha256": "d55d7e29d27d4d3dcccc7106894fb2b4a049fd3a06a07452d238a479769a020a",
+      "replacement": "An earlier lighthouse was built in 1835."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The 1835 structure is a lighthouse-construction stage, not a railway event or municipal naming act.",
+      "expected_sha256": "d55d7e29d27d4d3dcccc7106894fb2b4a049fd3a06a07452d238a479769a020a",
+      "replacement": "An earlier lighthouse was built in 1835."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "Construction and the 1859 opening belong to the light station’s history. They are separate from the borough’s later name.",
+      "expected_sha256": "f7f26304003e7d771b9247eade32c1a36dd6ab327eefe92429083fb6ecc63ba2",
+      "replacement": "The replacement lighthouse opened in 1859 after a period of construction."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "Construction and the 1859 opening belong to the light station’s history. They are separate from the borough’s later name.",
+      "expected_sha256": "f7f26304003e7d771b9247eade32c1a36dd6ab327eefe92429083fb6ecc63ba2",
+      "replacement": "The replacement lighthouse opened in 1859 after a period of construction."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "The 1957 court account dates preparation of the Barnegat City survey to December 21, 1880. That is a later account, distinct from its reported filing date.",
+      "expected_sha256": "3ceed435c3b5866dabe92b2f0fc593b5a51eae1776778f33073c75cf95865fc4",
+      "replacement": "The 1957 court account dates preparation of the Barnegat City survey to December 21, 1880."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "The 1957 court account dates preparation of the Barnegat City survey to December 21, 1880. That is a later account, distinct from its reported filing date.",
+      "expected_sha256": "3ceed435c3b5866dabe92b2f0fc593b5a51eae1776778f33073c75cf95865fc4",
+      "replacement": "The 1957 court account dates preparation of the Barnegat City survey to December 21, 1880."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        5,
+        "detail"
+      ],
+      "original": "The later court account gives June 14, 1881 filing. Filing is distinct from the earlier survey preparation.",
+      "expected_sha256": "1161cf27ced946af156f78e07dbd6a178114045b027e72cff96dcdf26a283456",
+      "replacement": "The later court account gives June 14, 1881 for the plan’s filing."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        5,
+        "detail"
+      ],
+      "original": "The later court account gives June 14, 1881 filing. Filing is distinct from the earlier survey preparation.",
+      "expected_sha256": "1161cf27ced946af156f78e07dbd6a178114045b027e72cff96dcdf26a283456",
+      "replacement": "The later court account gives June 14, 1881 for the plan’s filing."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        7,
+        "detail"
+      ],
+      "original": "The reported 1927 stage remains separate from the later extinguishment and municipal rename.",
+      "expected_sha256": "1dab7911ee3f6b1555ef10a2d61d443a2ba37dc094cd105b89feb417ac6c8ef7",
+      "replacement": "A change to the lighthouse’s lens or service is reported in 1927."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        7,
+        "detail"
+      ],
+      "original": "The reported 1927 stage remains separate from the later extinguishment and municipal rename.",
+      "expected_sha256": "1dab7911ee3f6b1555ef10a2d61d443a2ba37dc094cd105b89feb417ac6c8ef7",
+      "replacement": "A change to the lighthouse’s lens or service is reported in 1927."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        8,
+        "detail"
+      ],
+      "original": "The reported 1944 operational change is not the borough’s naming date.",
+      "expected_sha256": "b56b617b3ee3c5f892e2606f8f08ad23226753e30b4491989ed6e15cb1a06ccc",
+      "replacement": "The light is reported to have been extinguished in 1944."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        8,
+        "detail"
+      ],
+      "original": "The reported 1944 operational change is not the borough’s naming date.",
+      "expected_sha256": "b56b617b3ee3c5f892e2606f8f08ad23226753e30b4491989ed6e15cb1a06ccc",
+      "replacement": "The light is reported to have been extinguished in 1944."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        10,
+        "detail"
+      ],
+      "original": "The index gives November 6, 1948 for the municipal resolution. This was a separate stage after the vote.",
+      "expected_sha256": "cd9a5c99a8dd54859994a69bdf27282c7994d9b0b4a37f0b5c68bd2b01f4210f",
+      "replacement": "The legal index dates the municipal name-change resolution to November 6, 1948."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        10,
+        "detail"
+      ],
+      "original": "The index gives November 6, 1948 for the municipal resolution. This was a separate stage after the vote.",
+      "expected_sha256": "cd9a5c99a8dd54859994a69bdf27282c7994d9b0b4a37f0b5c68bd2b01f4210f",
+      "replacement": "The legal index dates the municipal name-change resolution to November 6, 1948."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        11,
+        "detail"
+      ],
+      "original": "The index supplies a November 9 county book reference. Recording is a distinct procedural stage.",
+      "expected_sha256": "601bec55362f48138614da47ac7bf00d2389270aff740ef148636ea0386cd1d8",
+      "replacement": "The legal index records county recording on November 9, 1948."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        11,
+        "detail"
+      ],
+      "original": "The index supplies a November 9 county book reference. Recording is a distinct procedural stage.",
+      "expected_sha256": "601bec55362f48138614da47ac7bf00d2389270aff740ef148636ea0386cd1d8",
+      "replacement": "The legal index records county recording on November 9, 1948."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        12,
+        "detail"
+      ],
+      "original": "The published filing records November 10, 1948 state filing. It is separate from the November 2 vote and does not identify the full tally or original proposer.",
+      "expected_sha256": "6894155a816028bd914eb4ca86e3edc0979d2ac7e36a1918a4cb855005a8d3e5",
+      "replacement": "The published state filing is dated November 10, 1948."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        12,
+        "detail"
+      ],
+      "original": "The published filing records November 10, 1948 state filing. It is separate from the November 2 vote and does not identify the full tally or original proposer.",
+      "expected_sha256": "6894155a816028bd914eb4ca86e3edc0979d2ac7e36a1918a4cb855005a8d3e5",
+      "replacement": "The published state filing is dated November 10, 1948."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        13,
+        "detail"
+      ],
+      "original": "The reported January 1, 2009 relighting is an operational event. It did not change the municipality’s name.",
+      "expected_sha256": "d8e92c230e0454f6dc40d13e4823e294831a0999cf32c4d0a7f4034fecfa5614",
+      "replacement": "The lighthouse is reported to have been relit on January 1, 2009."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "journey",
+        13,
+        "detail"
+      ],
+      "original": "The reported January 1, 2009 relighting is an operational event. It did not change the municipality’s name.",
+      "expected_sha256": "d8e92c230e0454f6dc40d13e4823e294831a0999cf32c4d0a7f4034fecfa5614",
+      "replacement": "The lighthouse is reported to have been relit on January 1, 2009."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "Light identifies the lighthouse or light station. The older Barnegat root is Dutch-derived, with competing literal interpretations retained.",
+      "expected_sha256": "b657668ed9a12a0c724da073307af1e5b4b8ea2914efc5cc1be01cd529e41965",
+      "replacement": "Light identifies the lighthouse or light station. Barnegat has Dutch roots, but accounts differ on whether it refers to breaking waves at the inlet, a dike breach or a pool."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "earliest_form",
+        "text"
+      ],
+      "original": "A later court account reports a December 21, 1880 survey and June 14, 1881 filing. These are separate development stages, without an established first naming occasion.",
+      "expected_sha256": "2bb96a7fcba0eb0e9fa19b4722c40a68a903d3f7e032e84767e72af0c64b4a84",
+      "replacement": "A later court account reports a December 21, 1880 survey for Barnegat City and a June 14, 1881 filing."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "earliest_form",
+        "text"
+      ],
+      "original": "A later court account reports a December 21, 1880 survey and June 14, 1881 filing. These are separate development stages, without an established first naming occasion.",
+      "expected_sha256": "2bb96a7fcba0eb0e9fa19b4722c40a68a903d3f7e032e84767e72af0c64b4a84",
+      "replacement": "A later court account reports a December 21, 1880 survey for Barnegat City and a June 14, 1881 filing."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "community",
+        "text"
+      ],
+      "original": "Construction, the 1927 service change, 1944 extinguishment and 2009 relighting are institutional events, not municipal naming dates.",
+      "expected_sha256": "5b7ad8a98d3fa13e79aa5a6774f81987568fb08a829c84c936d77d5b0493ae50",
+      "replacement": "The lighthouse’s service changed in 1927. Its light was extinguished in 1944 and relit in 2009."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "community",
+        "text"
+      ],
+      "original": "Building, changing or relighting the lighthouse is different from changing the borough’s name.",
+      "expected_sha256": "d5a4db4ae5a91c3e955f5d8271b0dcc3f3bf91cdad10aad8f98f862847163eec",
+      "replacement": "The lighthouse’s service changed in 1927. Its light was extinguished in 1944 and relit in 2009."
+    },
+    {
+      "edition": "primary",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "legal_procedure",
+        "label"
+      ],
+      "original": "Other 1948 steps",
+      "expected_sha256": "bb0d8d3207af9dba77862260511a519b35d0a07686a4554adf15c40506c12970",
+      "replacement": "The resolution and county recording"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1502",
+      "path": [
+        "editorial",
+        "1502",
+        "sidebar",
+        "fields",
+        "legal_procedure",
+        "label"
+      ],
+      "original": "Other 1948 steps",
+      "expected_sha256": "bb0d8d3207af9dba77862260511a519b35d0a07686a4554adf15c40506c12970",
+      "replacement": "The resolution and county recording"
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "preview"
+      ],
+      "original": "Barnegat Township adopted an older village and coastal name after a 1976 vote. The same township had been Union; the exact effective-date conflict and Dutch meaning remain unresolved.",
+      "expected_sha256": "801679f462a3d42c62642d8ea3abb919c5040ea4385d76bd87bef078326dcd89",
+      "replacement": "Barnegat Township adopted an older village and coastal name after a 1976 vote. The municipality had been Union Township since 1846."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "paragraphs",
+        0
+      ],
+      "original": "Barnegat was a village and regional coastal name long before it became this township’s legal title. The municipality was created as Union Township from Dover and Stafford in 1846. For generations, Barnegat village and Union Township coexisted: they were not consecutive names for exactly the same place.",
+      "expected_sha256": "5aa153642b8ccbb2b21bf16c0392513b4cec89040d8888f3888e360611a392a6",
+      "replacement": "Barnegat was a village and regional coastal name long before it became this township’s legal title. The municipality was created as Union Township from Dover and Stafford in 1846. Barnegat remained in use for the village while Union named the township."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "paragraphs",
+        1
+      ],
+      "original": "The older coastal root is usually explained as Dutch for inlet of the breakers; a competing dike-breach interpretation also remains. Voyage and chart traditions do not establish an exact first spelling, original name chooser or settled translation. The reason for Union in 1846 is undocumented; a joining-of-territories explanation remains possible rather than proved.",
+      "expected_sha256": "4128ecc94837b91f945f8e9d2840154452e41f1444c0e46bad8a4b6064119ee3",
+      "replacement": "The older coastal name is usually explained as Dutch for “inlet of the breakers,” though another interpretation links it to a breach in a dike. The original spelling, name chooser and exact meaning remain uncertain. The reason for choosing Union in 1846 is undocumented; a reference to the joining of territories remains possible rather than proved."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "paragraphs",
+        2
+      ],
+      "original": "Voters approved Barnegat for the existing township in 1976. The index separates the November 2 vote, December 6 Resolution 196, December 9 state filing and December 21 county recording. Its immediate-effect account conflicts with a January 1, 1977 practical-use claim, which remains unconfirmed. The exact effect is unresolved, without an established separate implementation stage. The same corporation was renamed; village, township, bay, inlet and Barnegat Light retain distinct identities.",
+      "expected_sha256": "aa4622426057fa8118f364fca8087914293a0fb4d2671c4780c947a53307c5d8",
+      "replacement": "Voters approved renaming Union Township Barnegat on November 2, 1976, according to a legal index. It lists Resolution 196 on December 6, state filing on December 9 and county recording on December 21. Its account of immediate effect after the vote conflicts with an unconfirmed claim of practical use beginning January 1, 1977. The effective date remains unresolved."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "paragraphs",
+        0
+      ],
+      "original": "A village could be called Barnegat while its township government was called Union. That was the situation here for many years after Union Township began in 1846. The older village and coastal name was not just an earlier legal title for exactly the same area.",
+      "expected_sha256": "a228f15eb6671fef07703ed33ee31777f0fc27339f70e04eb6a7b88be5ac2b31",
+      "replacement": "Barnegat was the village’s name while Union was the township’s name. The township was formed in 1846 and kept Union until the 1976 rename."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "paragraphs",
+        2
+      ],
+      "original": "Voters approved Barnegat in 1976. A resolution and state and county records followed on separate dates. Accounts disagree about when the change took effect: the index reports immediate effect after the vote, while a January 1977 claim remains unverified. The township was renamed, not created again. The village, bay, inlet and Barnegat Light still have distinct identities.",
+      "expected_sha256": "de674503e819cf03dbdee9d2a3c2ef5481aafae070c913e1b87ba06beb3ff759",
+      "replacement": "Voters approved renaming Union Township Barnegat in 1976. A resolution and state and county records followed. Accounts disagree about when the change took effect: the legal index says it immediately followed the vote, but an unconfirmed account gives January 1, 1977. The village, bay, inlet and Barnegat Light still have distinct identities."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "Reported eighteenth-century settlement use is separate from Union Township’s legal creation and later rename.",
+      "expected_sha256": "36c18978199a06b3159987a2e758d071fed61a9d744ce06525a6626e0819334d",
+      "replacement": "Later histories report Barnegat as a village name in the eighteenth century."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "Reported eighteenth-century settlement use is separate from Union Township’s legal creation and later rename.",
+      "expected_sha256": "36c18978199a06b3159987a2e758d071fed61a9d744ce06525a6626e0819334d",
+      "replacement": "Later histories report Barnegat as a village name in the eighteenth century."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        4,
+        "label"
+      ],
+      "original": "Two identities coexist",
+      "expected_sha256": "929174ec6198b7985b3db282108f261a2aea7a6393a3716870bbc9b60fbd73d0",
+      "replacement": "Barnegat village and Union Township"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        4,
+        "label"
+      ],
+      "original": "Two identities coexist",
+      "expected_sha256": "929174ec6198b7985b3db282108f261a2aea7a6393a3716870bbc9b60fbd73d0",
+      "replacement": "Barnegat village and Union Township"
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "Barnegat village and Union Township were concurrent names for different identities. They were not consecutive titles for an identical geographic entity.",
+      "expected_sha256": "6d1a98f34b4fd75a4ae2edfa9997f30439b4c55a866fe2acfa37175d1d3eff13",
+      "replacement": "From 1846 to 1976, the village was called Barnegat while township government used Union."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        4,
+        "detail"
+      ],
+      "original": "Barnegat village and Union Township were concurrent names for different identities. They were not consecutive titles for an identical geographic entity.",
+      "expected_sha256": "6d1a98f34b4fd75a4ae2edfa9997f30439b4c55a866fe2acfa37175d1d3eff13",
+      "replacement": "From 1846 to 1976, the village was called Barnegat while township government used Union."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        6,
+        "detail"
+      ],
+      "original": "This territorial contribution belongs to Lacey’s creation. It did not create or rename Barnegat Township.",
+      "expected_sha256": "8e4cb9d8aab59a1d26f34f3bfc3469df72b32e2fae08db5bae04a3d6b2f4f7d7",
+      "replacement": "Union Township contributed territory when Lacey Township was created in 1871."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        6,
+        "detail"
+      ],
+      "original": "This territorial contribution belongs to Lacey’s creation. It did not create or rename Barnegat Township.",
+      "expected_sha256": "8e4cb9d8aab59a1d26f34f3bfc3469df72b32e2fae08db5bae04a3d6b2f4f7d7",
+      "replacement": "Union Township contributed territory when Lacey Township was created in 1871."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        7,
+        "detail"
+      ],
+      "original": "The new township is in Ocean County. It must remain distinct from Ocean Township in Monmouth County.",
+      "expected_sha256": "1de3fcfe68d16067ab64529fe92308143a7b53f473f0210960407529d46c3003",
+      "replacement": "The new Ocean Township was in Ocean County, distinct from the municipality of the same name in Monmouth County."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        7,
+        "detail"
+      ],
+      "original": "The new township is in Ocean County. It must remain distinct from Ocean Township in Monmouth County.",
+      "expected_sha256": "1de3fcfe68d16067ab64529fe92308143a7b53f473f0210960407529d46c3003",
+      "replacement": "The new Ocean Township was in Ocean County, distinct from the municipality of the same name in Monmouth County."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        8,
+        "label"
+      ],
+      "original": "Harvey Cedars has two legal stages",
+      "expected_sha256": "2583ccc3a0ee22267b94592820ede2fc83a70b2e8ac36b17bb5e9d69690d23f7",
+      "replacement": "Harvey Cedars forms and separates"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        8,
+        "label"
+      ],
+      "original": "Harvey Cedars has two legal stages",
+      "expected_sha256": "2583ccc3a0ee22267b94592820ede2fc83a70b2e8ac36b17bb5e9d69690d23f7",
+      "replacement": "Harvey Cedars forms and separates"
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        8,
+        "detail"
+      ],
+      "original": "Harvey Cedars formed as an internal borough in 1894 and became separate in 1895. These were different municipal stages, rather than a new naming of Union Township.",
+      "expected_sha256": "ec1c4edcd1a1e55bfa3bd2f9f7144e0c4d7dfe2fc5edf180bdc87c8d2a10d022",
+      "replacement": "Harvey Cedars formed as a borough within its parent townships in 1894 and became separate in 1895."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        8,
+        "detail"
+      ],
+      "original": "Harvey Cedars formed as an internal borough in 1894 and became separate in 1895. These were different municipal stages, rather than a new naming of Union Township.",
+      "expected_sha256": "ec1c4edcd1a1e55bfa3bd2f9f7144e0c4d7dfe2fc5edf180bdc87c8d2a10d022",
+      "replacement": "Harvey Cedars formed as a borough within its parent townships in 1894 and became separate in 1895."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        9,
+        "detail"
+      ],
+      "original": "The territorial transfer formed Long Beach Township. It was not a new creation of modern Barnegat Township.",
+      "expected_sha256": "c3c7b3dc8d3287bdf73465269b39f642b4b1b8e74dfd2e526598914580b0ed61",
+      "replacement": "Territory was transferred from Union Township to form Long Beach Township in 1899."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        9,
+        "detail"
+      ],
+      "original": "The territorial transfer formed Long Beach Township. It was not a new creation of modern Barnegat Township.",
+      "expected_sha256": "c3c7b3dc8d3287bdf73465269b39f642b4b1b8e74dfd2e526598914580b0ed61",
+      "replacement": "Territory was transferred from Union Township to form Long Beach Township in 1899."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        11,
+        "detail"
+      ],
+      "original": "The index dates Resolution 196 to December 6. The vote and later filings remain separate stages.",
+      "expected_sha256": "1718abfcb7f9c931085b752309818bf501797876f2c2d678b63ca32af8ae9d1b",
+      "replacement": "The legal index dates the township committee’s adoption of Resolution 196 to December 6, 1976."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        11,
+        "detail"
+      ],
+      "original": "The index dates Resolution 196 to December 6. The vote and later filings remain separate stages.",
+      "expected_sha256": "1718abfcb7f9c931085b752309818bf501797876f2c2d678b63ca32af8ae9d1b",
+      "replacement": "The legal index dates the township committee’s adoption of Resolution 196 to December 6, 1976."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        12,
+        "detail"
+      ],
+      "original": "The index gives December 9, 1976 state filing, after the vote and resolution. The filing date does not by itself resolve the legal-effect question.",
+      "expected_sha256": "3598f6be4d8eb0162989af413b103cde7bc73806ae9e6162fbf1441ee5ae813a",
+      "replacement": "The legal index gives December 9, 1976 for state filing."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        12,
+        "detail"
+      ],
+      "original": "The index gives December 9, 1976 state filing, after the vote and resolution. The filing date does not by itself resolve the legal-effect question.",
+      "expected_sha256": "3598f6be4d8eb0162989af413b103cde7bc73806ae9e6162fbf1441ee5ae813a",
+      "replacement": "The legal index gives December 9, 1976 for state filing."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        13,
+        "detail"
+      ],
+      "original": "The index gives December 21 and a county book locator. Recording is distinct from the vote, resolution and legal-effect question.",
+      "expected_sha256": "b979a77f89ed25d6c4a12d2d4e8fb2c3b3a01aec59a12057f4ef3486793a0fc8",
+      "replacement": "The legal index records the county entry on December 21, 1976."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        13,
+        "detail"
+      ],
+      "original": "The index gives December 21 and a county book locator. Recording is distinct from the vote, resolution and legal-effect question.",
+      "expected_sha256": "b979a77f89ed25d6c4a12d2d4e8fb2c3b3a01aec59a12057f4ef3486793a0fc8",
+      "replacement": "The legal index records the county entry on December 21, 1976."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        14,
+        "label"
+      ],
+      "original": "A January effect claim remains unverified",
+      "expected_sha256": "901873892725e1886745bd7275a8ea4d9a522b923be91d463ff06e1567f05d8c",
+      "replacement": "Accounts disagree about the effective date"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        14,
+        "label"
+      ],
+      "original": "A January effect claim remains unverified",
+      "expected_sha256": "901873892725e1886745bd7275a8ea4d9a522b923be91d463ff06e1567f05d8c",
+      "replacement": "Accounts disagree about the effective date"
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        14,
+        "detail"
+      ],
+      "original": "The January 1, 1977 practical-use claim remains unconfirmed and conflicts with the index’s immediate-effect account. It does not establish a separate implementation stage.",
+      "expected_sha256": "ed90cdc1adec408d3af801b6be321e5545111c26317a7e345f843a35dc2cef91",
+      "replacement": "An unconfirmed account places practical use of Barnegat on January 1, 1977, which conflicts with the legal index’s account of immediate effect after the vote."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "journey",
+        14,
+        "detail"
+      ],
+      "original": "The January 1, 1977 practical-use claim remains unconfirmed and conflicts with the index’s immediate-effect account. It does not establish a separate implementation stage.",
+      "expected_sha256": "ed90cdc1adec408d3af801b6be321e5545111c26317a7e345f843a35dc2cef91",
+      "replacement": "An unconfirmed account places practical use of Barnegat on January 1, 1977, which conflicts with the legal index’s account of immediate effect after the vote."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "sidebar",
+        "fields",
+        "process",
+        "text"
+      ],
+      "original": "The existing township changed its name. The index reports immediate effect after the vote, while the January 1, 1977 claim remains unverified. We cannot assume that January was a separate implementation stage.",
+      "expected_sha256": "1f4cc41c7de4f0608f24b23ee317ccf54b50b9fb85ebdacc3f820440af0dfcc2",
+      "replacement": "The legal index reports immediate effect after the November 2, 1976 vote, but an unconfirmed account places practical use on January 1, 1977. The effective date remains unresolved."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "sidebar",
+        "fields",
+        "process",
+        "text"
+      ],
+      "original": "The existing township changed its name. Accounts about when that change took effect still disagree; a later start cannot be assumed.",
+      "expected_sha256": "b6982ac3dc7da049fa74ee48630d2236c6ab86f8c2863aeae70b546818b7fe7b",
+      "replacement": "The legal index says the change took effect immediately after the 1976 vote. An unconfirmed account gives January 1, 1977 instead, so the effective date remains uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "sidebar",
+        "fields",
+        "legal_procedure",
+        "text"
+      ],
+      "original": "The index gives November 2 voting, December 6 Resolution 196, December 9 state filing and December 21 county recording in 1976. These were separate stages; the exact legal effect remains unresolved.",
+      "expected_sha256": "44cb3bf2dabcb567003e00b08acf975cb84e6149cdc71932584a313fefd0aeb8",
+      "replacement": "The legal index lists the November 2 vote, December 6 adoption of Resolution 196, December 9 state filing and December 21 county recording in 1976. The exact effective date remains unresolved."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "1501",
+      "path": [
+        "editorial",
+        "1501",
+        "sidebar",
+        "fields",
+        "legal_procedure",
+        "text"
+      ],
+      "original": "The index gives November 2 voting, December 6 Resolution 196, December 9 state filing and December 21 county recording in 1976. These were separate stages; the exact legal effect remains unresolved.",
+      "expected_sha256": "44cb3bf2dabcb567003e00b08acf975cb84e6149cdc71932584a313fefd0aeb8",
+      "replacement": "The legal index lists the November 2 vote, December 6 adoption of Resolution 196, December 9 state filing and December 21 county recording in 1976. The exact effective date remains unresolved."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "preview"
+      ],
+      "original": "Barrington’s development name was borrowed from Great Barrington, Massachusetts. Later borough history credits William Simpson with favoring it over Burrwood, before railway, postal and municipal use made it a durable local identity.",
+      "expected_sha256": "4a17a499546f62bf8c36b327c2f5351621539c772557aabf48748d673427b77d",
+      "replacement": "Barrington’s name was borrowed from Great Barrington, Massachusetts. Later borough history credits William Simpson with supporting it over the proposed Burrwood around 1880."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "paragraphs",
+        0
+      ],
+      "original": "The borough’s later history describes a development group considering Burrwood before William Simpson advocated Barrington, after Great Barrington, Massachusetts, a place associated with him. It places the choice around 1880. This is a retrospective naming account, without an established original selection vote.",
+      "expected_sha256": "32c2b8ab104cd99536b8fffd7ccd088fea27fe36404151e4a961cc2614aea4c3",
+      "replacement": "According to later borough history, a development group considered Burrwood around 1880 but chose Barrington after William Simpson supported the name. It was borrowed from Great Barrington, Massachusetts."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "paragraphs",
+        1
+      ],
+      "original": "The adopted name became useful beyond the developers’ plan. Municipal history reports a railroad flag station in 1894 and a Barrington post office in 1911. These were separate stages, not one station-and-office opening. Union Grove and Cooper’s Corner belong to older locality history, while Centre Township supplied the surrounding government; they do not form a neat list of former municipal titles.",
+      "expected_sha256": "c41fc21d4d83b57e47c6e962bb36e35be39cc6a02ec845ed5da2d345e4d19abc",
+      "replacement": "Municipal history reports a railroad flag station in 1894 and a Barrington post office in 1911, both using the development name. Union Grove and Cooper’s Corner were older locality names, while Centre Township was the parent government."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "paragraphs",
+        2
+      ],
+      "original": "Borough efforts in 1915 and 1916 failed before the successful 1917 process. The earlier index gives a March 27 enabling act, April 17 effect and April 19 county recording. The municipal history confirms an April referendum but does not independently establish April 17 as its day. By then, residents were choosing government for a community whose development name had already traveled through several institutions.",
+      "expected_sha256": "bad182bea5f8dea28e75872d1d70f4569722787c21bb5c4e04ccb25d6c8f8a5f",
+      "replacement": "After unsuccessful efforts in 1915 and 1916, Barrington gained borough government in 1917. A legal index dates the authorizing law to March 27, the borough’s effective date to April 17 and county recording to April 19. The municipal history places a referendum in April but does not give its exact day."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "paragraphs",
+        0
+      ],
+      "original": "Later borough history says a development group considered Burrwood before William Simpson supported Barrington, after Great Barrington in Massachusetts. It places the choice around 1880. The individual advocacy is known through that later account rather than a recorded original naming vote.",
+      "expected_sha256": "5fb0ddbaad51da94bf846d68a4e6e76115fdb36e523268627903c8e2d180c16e",
+      "replacement": "Later borough history says a development group considered Burrwood around 1880 before choosing Barrington. It credits William Simpson with supporting the name, which came from Great Barrington in Massachusetts."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "paragraphs",
+        1
+      ],
+      "original": "A flag station reportedly followed in 1894 and a post office in 1911. They helped people use the community name, but they were not the same event. Older local names such as Union Grove and Cooper’s Corner did not describe one borough repeatedly changing its title.",
+      "expected_sha256": "770d55fdf4900481318f057ffc4f372927d5d8e3176216fadb5c2a32cc4e0266",
+      "replacement": "A flag station followed in 1894 and a post office in 1911, according to later borough history. Both used Barrington. Union Grove and Cooper’s Corner were older local names."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "paragraphs",
+        2
+      ],
+      "original": "After two unsuccessful efforts, residents gained borough government in 1917. The law, the borough taking effect and the county record have separate dates. A later history says the referendum was in April, without proving its exact day. The name was already familiar before the borough existed.",
+      "expected_sha256": "1f6d3f45d18614347c263461fffdfe4f52b9cb4e807b046a737b46f8fcf7b50b",
+      "replacement": "After unsuccessful efforts in 1915 and 1916, the community became a borough in 1917 and kept the development name."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "Later municipal history credits Simpson with Barrington after Great Barrington rather than Burrwood, around 1880.",
+      "expected_sha256": "df17d86b928300506ca1dd5569bd88377a0c5e199562d0d2b99fd8beafd2cf17",
+      "replacement": "Later borough history says a development group chose Barrington over Burrwood around 1880. It credits William Simpson with supporting the name borrowed from Great Barrington, Massachusetts."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "Later municipal history credits Simpson with Barrington after Great Barrington rather than Burrwood, around 1880.",
+      "expected_sha256": "df17d86b928300506ca1dd5569bd88377a0c5e199562d0d2b99fd8beafd2cf17",
+      "replacement": "Later borough history says a development group chose Barrington over Burrwood around 1880. It credits William Simpson with supporting the name borrowed from Great Barrington, Massachusetts."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Municipal history dates construction to 1894. This is not the post-office opening.",
+      "expected_sha256": "48221d989fbfca25b778ce52fa0948d45c652e692840c332e4dcf40cb6a0cfa4",
+      "replacement": "Municipal history dates construction of the flag station to 1894."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Municipal history dates construction to 1894. This is not the post-office opening.",
+      "expected_sha256": "48221d989fbfca25b778ce52fa0948d45c652e692840c332e4dcf40cb6a0cfa4",
+      "replacement": "Municipal history dates construction of the flag station to 1894."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The borough account reports 1911 establishment and McMenomay as first postmaster. No exact opening day is established.",
+      "expected_sha256": "40618f7bb4fbc85076b31274494690ede4b20f30cd4c2304317fd39426f0494f",
+      "replacement": "The borough account reports establishment of the post office in 1911 and identifies McMenomay as its first postmaster."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "The borough account reports 1911 establishment and McMenomay as first postmaster. No exact opening day is established.",
+      "expected_sha256": "40618f7bb4fbc85076b31274494690ede4b20f30cd4c2304317fd39426f0494f",
+      "replacement": "The borough account reports establishment of the post office in 1911 and identifies McMenomay as its first postmaster."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The legal index dates enabling legislation March 27, 1917. Authorization preceded the separately indexed effect and county record.",
+      "expected_sha256": "3c405cd4fb3f2e845256ca2e9c04c00e55b09e699bd3743ef6b556f0f2ec31ca",
+      "replacement": "The legal index dates the authorizing legislation to March 27, 1917."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The legal index dates enabling legislation March 27, 1917. Authorization preceded the separately indexed effect and county record.",
+      "expected_sha256": "3c405cd4fb3f2e845256ca2e9c04c00e55b09e699bd3743ef6b556f0f2ec31ca",
+      "replacement": "The legal index dates the authorizing legislation to March 27, 1917."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        4,
+        "label"
+      ],
+      "original": "The borough took effect in the index",
+      "expected_sha256": "4b5985de0d229bbe7d329ff7487e0beb574b4143d54f256ac428d12e4de45878",
+      "replacement": "The borough’s reported start date"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        4,
+        "label"
+      ],
+      "original": "The borough took effect in the index",
+      "expected_sha256": "4b5985de0d229bbe7d329ff7487e0beb574b4143d54f256ac428d12e4de45878",
+      "replacement": "The borough’s reported start date"
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        5,
+        "detail"
+      ],
+      "original": "The index gives April 19, 1917, separate from authorization and effect.",
+      "expected_sha256": "baff36040c29fc3d52548d088dab2d817882c2cece06a139071441aad2c63597",
+      "replacement": "The legal index gives April 19, 1917 for county recording."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "journey",
+        5,
+        "detail"
+      ],
+      "original": "The index gives April 19, 1917, separate from authorization and effect.",
+      "expected_sha256": "baff36040c29fc3d52548d088dab2d817882c2cece06a139071441aad2c63597",
+      "replacement": "The legal index gives April 19, 1917 for county recording."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "earlier",
+        "text"
+      ],
+      "original": "Older local names and the parent township are different parts of the story.",
+      "expected_sha256": "549104c192c73071e14fb2755c4791591ee52ef5a36ce2af26ee3ddefc0a3ef0",
+      "replacement": "Union Grove and Cooper’s Corner were older local names. The borough was formed from Centre Township."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "alternatives",
+        "text"
+      ],
+      "original": "A proposed name can lose without ever becoming an official town name.",
+      "expected_sha256": "611119483797e3973da2522329ce2e88d3e52d5c9ce0b92508a85a514f583652",
+      "replacement": "The development group considered Burrwood before choosing Barrington, according to later borough history."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "Later municipal history connects Barrington to Great Barrington, Massachusetts, associated with Simpson.",
+      "expected_sha256": "534bf39732f4cb1c8823b623700b870b8c83c3ebc3f08879af0b64221280af52",
+      "replacement": "Later municipal history says the development was named after Great Barrington, Massachusetts."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "The development borrowed its name from a Massachusetts place.",
+      "expected_sha256": "ddd961253bf96ed33ed3aa349fc2c3e3f6864fadefbe0d014a6b41615ad157da",
+      "replacement": "Later borough history traces the name to Great Barrington, Massachusetts."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "label"
+      ],
+      "original": "Station and office came separately",
+      "expected_sha256": "c572de93a02b4baf068a01c1539653cd1e6f5f5069cd518696a2319b18612a04",
+      "replacement": "The station and post office"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "label"
+      ],
+      "original": "Station and office came separately",
+      "expected_sha256": "c572de93a02b4baf068a01c1539653cd1e6f5f5069cd518696a2319b18612a04",
+      "replacement": "The station and post office"
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "The borough history reports a flag station in 1894 and a post office in 1911. They were separate institutions and separate milestones under the same community name.",
+      "expected_sha256": "7dbb6e4503e8f82528d073bacd42a0a6c338300ed7113dcecbca437099bca190",
+      "replacement": "According to borough history, the flag station was built in 1894 and the post office was established in 1911."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "The station came before the reported post office. They were separate milestones.",
+      "expected_sha256": "6c907811dd4f27e1a753371da14c327b75c17c6812b3fb6342bea664a61c1ae0",
+      "replacement": "Later borough history dates the station to 1894 and the post office to 1911."
+    },
+    {
+      "edition": "primary",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "An indexed effect is not a proved vote day",
+      "expected_sha256": "cf01b099e1ceedbeb2132d82cb4936dfa0c19976d21b15a7e283822bf7a2eb2b",
+      "replacement": "Borough formation and the April referendum"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "An indexed effect is not a proved vote day",
+      "expected_sha256": "cf01b099e1ceedbeb2132d82cb4936dfa0c19976d21b15a7e283822bf7a2eb2b",
+      "replacement": "Borough formation and the April referendum"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0403",
+      "path": [
+        "editorial",
+        "0403",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Three dates describe different steps. The exact referendum day remains unconfirmed.",
+      "expected_sha256": "37c4ca2bc280a5b4e448e23cb18c8f710e892f9bad9557a6ae0d043fd0adba48",
+      "replacement": "The legal index gives a March 27 law, an April 17 start date and an April 19 county record for 1917. The town history says the referendum was in April without giving its day."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "preview"
+      ],
+      "original": "Bass River Township borrowed its river’s name. A later book connects the older name with Jeremiah Basse, but the first naming decision is unverified.",
+      "expected_sha256": "2a7497b7634f39bd63ad4ad4a1b528d40d00f2735d5ea611997a4a4850eaa43e",
+      "replacement": "Bass River Township borrowed its river’s name. A later book links the older name to colonial official Jeremiah Basse, though that origin remains uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "paragraphs",
+        0
+      ],
+      "original": "Bass River Township took its name from the river and the surrounding locality. A 1945 place-name catalogue traces the deeper name to Jeremiah Basse, a colonial official. That remains a later attribution: his biography records his career, rather than a decision to name the river. The modern word Bass does not by itself establish a fish origin.",
+      "expected_sha256": "7f50dff323f9ecf7e07c9138fa1ccac6a1322b86ac7cfb2e826cec8fd981a306",
+      "replacement": "Bass River Township took its name from the river and the surrounding locality. Hutchinson’s 1945 place-name catalogue links the older name to colonial official Jeremiah Basse, though the original naming decision remains uncertain. The modern spelling Bass does not establish a connection with fish."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "paragraphs",
+        1
+      ],
+      "original": "Local history places John Mathis along the river in 1713, on an island later called Daniel Mathis’ Island or Biddle’s Island. Farms, mills, lumber transport and shipbuilding helped make the river a community identity. The earliest original spelling, and exactly how Basse may have become Bass, remain open.",
+      "expected_sha256": "69ddfecdfecdeb927dd31083a9a0e08fb05142c076e2f07b2836eef777e7b20e",
+      "replacement": "Local history places settler John Mathis along the river in 1713, on an island later called Daniel Mathis’ Island or Biddle’s Island. Farms, mills, lumber transport and shipbuilding helped make the river a community identity. The earliest spelling and the relationship between Basse and Bass remain uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "paragraphs",
+        2
+      ],
+      "original": "Mail service came before township government. A compiled list reports Bass River Hotel’s office in 1827 and a separate New Gretna office in 1850. They overlapped until the Hotel office closed in 1854, so this was not a demonstrated one-office rename. A legal index places township creation from Washington and Little Egg Harbor on March 30, 1864.",
+      "expected_sha256": "1b5d886d76236039da36968131592f9f1b3d804806c5739f53867ae3008dd66a",
+      "replacement": "According to a postal compilation, Bass River Hotel’s post office was established in 1827. New Gretna’s followed in 1850 while the older office continued until 1854. A legal index dates the township’s creation from Washington and Little Egg Harbor to March 30, 1864."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "paragraphs",
+        0
+      ],
+      "original": "Bass River Township got its immediate name from the river. A later place-name book says the deeper connection is Jeremiah Basse, a colonial official. His life story does not prove he named the river, and today’s spelling does not prove a connection with bass fish.",
+      "expected_sha256": "a621564e218034da0710c4cb025e8fa81224afb8573eba3a6f6513a6573a8653",
+      "replacement": "Bass River Township took its name from the river. A later place-name book links the older name to colonial official Jeremiah Basse, though the original naming decision remains uncertain. Today’s spelling does not establish a connection with bass fish."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "paragraphs",
+        1
+      ],
+      "original": "A local history places John Mathis beside the river in 1713. Later accounts give his island different names: Daniel Mathis’ Island and Biddle’s Island. Farming, mills, shipbuilding and river trade helped shape the community. Its earliest name spelling is still uncertain.",
+      "expected_sha256": "fd14e277dc62b30bc65f70d60149f4198cfc50d3901202bd9bd445c5e0e4da46",
+      "replacement": "A local history places settler John Mathis beside the river in 1713. Later accounts call his island Daniel Mathis’ Island or Biddle’s Island. Farming, mills, shipbuilding and river trade helped shape the community. The river’s earliest spelling is still uncertain."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "paragraphs",
+        2
+      ],
+      "original": "The mail story has two offices. A compiled list puts Bass River Hotel’s office in 1827 and New Gretna’s in 1850. Both existed on the list until 1854, so we should not turn them into one office changing its name. Township government followed in 1864, with land from Washington and Little Egg Harbor.",
+      "expected_sha256": "516b508bf04f109e64ea4678f17a3156cb33f679ba6a9661f13cce52427d884d",
+      "replacement": "According to a compiled list, Bass River Hotel’s post office was established in 1827. New Gretna’s was established in 1850, and the Hotel office continued until 1854. The township was formed from Washington and Little Egg Harbor in 1864."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The compiled date concerns establishment of Bass River Hotel’s office. It does not establish the first day it served customers.",
+      "expected_sha256": "da5eccc787fc81179a7ec0a192f7a1449271369c78861be0d667f5fef37ab290",
+      "replacement": "A postal compilation dates establishment of Bass River Hotel’s office to February 23, 1827."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        0,
+        "detail"
+      ],
+      "original": "The compiled date concerns establishment of Bass River Hotel’s office. It does not establish the first day it served customers.",
+      "expected_sha256": "da5eccc787fc81179a7ec0a192f7a1449271369c78861be0d667f5fef37ab290",
+      "replacement": "A postal compilation dates establishment of Bass River Hotel’s office to February 23, 1827."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Edge’s compiled list reports a move to Lower Bridge on May 8, 1840 and a return on November 6, 1841. The exact office geography remains unconfirmed.",
+      "expected_sha256": "8f315b45ae7f3f4c6cd22fb1ed48e792380045611a4227857ef7b3cae4ff29c9",
+      "replacement": "Edge’s postal compilation reports a move to Lower Bridge on May 8, 1840 and a return on November 6, 1841. The precise office locations remain uncertain."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        1,
+        "detail"
+      ],
+      "original": "Edge’s compiled list reports a move to Lower Bridge on May 8, 1840 and a return on November 6, 1841. The exact office geography remains unconfirmed.",
+      "expected_sha256": "8f315b45ae7f3f4c6cd22fb1ed48e792380045611a4227857ef7b3cae4ff29c9",
+      "replacement": "Edge’s postal compilation reports a move to Lower Bridge on May 8, 1840 and a return on November 6, 1841. The precise office locations remain uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "New Gretna’s office is listed from August 6, 1850, while Bass River Hotel continues until November 29, 1854. This does not establish one office simply changing its name in 1850.",
+      "expected_sha256": "055dabbc7b866404242b73287ab76060969ef9515b3d71d9f3f27579f05731dc",
+      "replacement": "Edge’s compilation lists New Gretna’s office from August 6, 1850 and Bass River Hotel’s closure on November 29, 1854."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        2,
+        "detail"
+      ],
+      "original": "New Gretna’s office is listed from August 6, 1850, while Bass River Hotel continues until November 29, 1854. This does not establish one office simply changing its name in 1850.",
+      "expected_sha256": "055dabbc7b866404242b73287ab76060969ef9515b3d71d9f3f27579f05731dc",
+      "replacement": "Edge’s compilation lists New Gretna’s office from August 6, 1850 and Bass River Hotel’s closure on November 29, 1854."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The retained records describe one creation from Washington and Little Egg Harbor. They do not establish who first named the river.",
+      "expected_sha256": "18c6e63f9f5b71841158d8a3d27bb3c5ce5a14f2ab267369fe4ed59dbbed7d5a",
+      "replacement": "A legal index dates Bass River Township’s creation from Washington and Little Egg Harbor to March 30, 1864."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "journey",
+        3,
+        "detail"
+      ],
+      "original": "The retained records describe one creation from Washington and Little Egg Harbor. They do not establish who first named the river.",
+      "expected_sha256": "18c6e63f9f5b71841158d8a3d27bb3c5ce5a14f2ab267369fe4ed59dbbed7d5a",
+      "replacement": "A legal index dates Bass River Township’s creation from Washington and Little Egg Harbor to March 30, 1864."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "meaning",
+        "label"
+      ],
+      "original": "River first, deeper origin uncertain",
+      "expected_sha256": "bd8d5a14831165c7b67f31b4487d2fad7e816231c3d4d2b1774daec91ecee937",
+      "replacement": "The river’s name and Jeremiah Basse"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "meaning",
+        "label"
+      ],
+      "original": "River first, deeper origin uncertain",
+      "expected_sha256": "bd8d5a14831165c7b67f31b4487d2fad7e816231c3d4d2b1774daec91ecee937",
+      "replacement": "The river’s name and Jeremiah Basse"
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "The township inherited the river’s name. Hutchinson’s 1945 catalogue links it to Jeremiah Basse. His biography supplies career context without proving a river-naming decision; the spelling Bass alone does not establish a fish origin.",
+      "expected_sha256": "0bb00ec30189cfc06aeda3ae1d9d5edd4aa8c2e4e51fbe25f6302aeb9122b7a0",
+      "replacement": "The township inherited the river’s name. Hutchinson’s 1945 catalogue links the older name to colonial official Jeremiah Basse, though the original choice remains uncertain. The modern spelling does not establish a fish origin."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "meaning",
+        "text"
+      ],
+      "original": "The township inherited the river’s name. Hutchinson’s 1945 catalogue links it to Jeremiah Basse. His biography supplies career context without proving a river-naming decision; the spelling Bass alone does not establish a fish origin.",
+      "expected_sha256": "0bb00ec30189cfc06aeda3ae1d9d5edd4aa8c2e4e51fbe25f6302aeb9122b7a0",
+      "replacement": "The township inherited the river’s name. Hutchinson’s 1945 catalogue links the older name to colonial official Jeremiah Basse, though the original choice remains uncertain. The modern spelling does not establish a fish origin."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "Early use is not yet pinned down",
+      "expected_sha256": "66ad9701693249fa0dc9e70203a6acf47afc9cf4ecce9b7bd0bc2e305d77b2e8",
+      "replacement": "The river’s early name and settlement"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "earliest",
+        "label"
+      ],
+      "original": "Early use is not yet pinned down",
+      "expected_sha256": "66ad9701693249fa0dc9e70203a6acf47afc9cf4ecce9b7bd0bc2e305d77b2e8",
+      "replacement": "The river’s early name and settlement"
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "Local history places John Mathis by the river in 1713, but that settlement story does not establish an original spelling from that year. The first namer and Basse-to-Bass spelling history remain open.",
+      "expected_sha256": "3a93d55331d0d3f6982467038864879fb01cdd1d43bcf7910724b8fdd8f2333b",
+      "replacement": "Local history places settler John Mathis by the river in 1713. The earliest spelling, first name chooser and relationship between Basse and Bass remain uncertain."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "earliest",
+        "text"
+      ],
+      "original": "Local history places John Mathis by the river in 1713, but that settlement story does not establish an original spelling from that year. The first namer and Basse-to-Bass spelling history remain open.",
+      "expected_sha256": "3a93d55331d0d3f6982467038864879fb01cdd1d43bcf7910724b8fdd8f2333b",
+      "replacement": "Local history places settler John Mathis by the river in 1713. The earliest spelling, first name chooser and relationship between Basse and Bass remain uncertain."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Edge’s compilation lists Bass River Hotel establishment on February 23, 1827, relocation to Lower Bridge on May 8, 1840, return on November 6, 1841 and closure on November 29, 1854. It separately lists New Gretna from August 6, 1850. The overlap does not establish a one-office rename.",
+      "expected_sha256": "49e6c02ceef51e9c3ef3f1d4101c4de04a079fd5a23bcbb8c0437cd8172b624c",
+      "replacement": "Edge’s compilation lists Bass River Hotel’s establishment on February 23, 1827, relocation to Lower Bridge on May 8, 1840, return on November 6, 1841 and closure on November 29, 1854. It separately lists New Gretna from August 6, 1850."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "rail_postal",
+        "text"
+      ],
+      "original": "Edge’s compilation lists Bass River Hotel establishment on February 23, 1827, relocation to Lower Bridge on May 8, 1840, return on November 6, 1841 and closure on November 29, 1854. It separately lists New Gretna from August 6, 1850. The overlap does not establish a one-office rename.",
+      "expected_sha256": "49e6c02ceef51e9c3ef3f1d4101c4de04a079fd5a23bcbb8c0437cd8172b624c",
+      "replacement": "Edge’s compilation lists Bass River Hotel’s establishment on February 23, 1827, relocation to Lower Bridge on May 8, 1840, return on November 6, 1841 and closure on November 29, 1854. It separately lists New Gretna from August 6, 1850."
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "The municipal step",
+      "expected_sha256": "bc68ca016d622181e33e7a699bba9914f300d16c832470b8ebe0df4515221a4d",
+      "replacement": "Township creation"
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "legal",
+        "label"
+      ],
+      "original": "The municipal step",
+      "expected_sha256": "bc68ca016d622181e33e7a699bba9914f300d16c832470b8ebe0df4515221a4d",
+      "replacement": "Township creation"
+    },
+    {
+      "edition": "primary",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Legislative creation adopted an older river and community name. No incorporation referendum or original municipal name proposer has been identified. Postal establishment dates do not prove first operation.",
+      "expected_sha256": "bdbfa0dc17975f9f8936880508c05d890f5767aa68cb9c866bc7991b0e783ad9",
+      "replacement": "The township was created in 1864 under the river and community’s older name. The original municipal name proposer remains unknown."
+    },
+    {
+      "edition": "young-explorers",
+      "code": "0301",
+      "path": [
+        "editorial",
+        "0301",
+        "sidebar",
+        "fields",
+        "legal",
+        "text"
+      ],
+      "original": "Legislative creation adopted an older river and community name. No incorporation referendum or original municipal name proposer has been identified. Postal establishment dates do not prove first operation.",
+      "expected_sha256": "bdbfa0dc17975f9f8936880508c05d890f5767aa68cb9c866bc7991b0e783ad9",
+      "replacement": "The township was created in 1864 under the river and community’s older name. The original municipal name proposer remains unknown."
     }
   ],
   "editions": {
     "primary": {
       "before_payload_sha256": "d63052c1c653e507e085c556dc0d479dc891ace3d7d29e04b77d0c8beb8a1fb5",
-      "after_payload_sha256": "be736bb92d2f6fa63419aa5dc9c6c946db92e231e78c9567867ba1bafc8ae82b"
+      "after_payload_sha256": "386a7eaed09f48f3600b5447d8dd228473dd5b835251be0705346ed37b4d667a"
     },
     "young-explorers": {
       "before_payload_sha256": "175e6d8713bf11c1e137e8554d43d793f113cb44d3951651ec498b31182a19d1",
-      "after_payload_sha256": "b418379fbd9778148f02f42febc94836331766a89931a244d159141ea4e2a88a"
+      "after_payload_sha256": "7d2764eeea837e1ac2c4155dfba0d6cdeae60da764c37138ed222acbde2d03f7"
     }
   }
 }
