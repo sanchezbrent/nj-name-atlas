@@ -1,5 +1,22 @@
 # Current project state
 
+## Approved third flow checkpoint — December 14, 2026
+
+The owner approved the revised twelve-town draft after requesting “were used”
+in the Bay Head preview. [The contract](FLOW_CHECKPOINT_03.md) and
+[exact evidence](flow-checkpoint-03-evidence.json) record 369 field changes
+in both editions. The cumulative manifest contains 774 distinct fields, with
+all earlier corrections and frozen authority, date, source, category and lesson
+guards preserved. Only the two edition HTML assets change.
+
+Implementation, required local checks and rendered verification of all 369
+fields and 24 complete stories are complete. A checked PR, Pages deployment
+and live readback remain. Allow 5–10 active minutes, excluding external waits. This is the first
+twelve-town checkpoint of run 2 (positions 25–36). Twelve more towns may then
+be drafted for review before the run stops at 48 total towns. Statewide
+editorial certification and source holds remain open. Earlier entries retain
+their checkpoint-time status.
+
 ## Approved second flow checkpoint — December 9, 2026
 
 The owner approved 276 exact reader-field changes across twelve municipalities

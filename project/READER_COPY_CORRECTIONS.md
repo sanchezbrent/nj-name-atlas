@@ -1,5 +1,11 @@
 # Approved reader-copy corrections — December 2, 2026
 
+The [third reader-flow checkpoint](FLOW_CHECKPOINT_03.md) adds 369 approved
+fields across twelve towns in both editions. The cumulative manifest contains
+774 distinct fields. Earlier corrections, evidence and frozen baselines remain
+intact. This is the first twelve-town checkpoint of run 2.
+
+
 The [second reader-flow checkpoint](FLOW_CHECKPOINT_02.md) adds 276 approved
 fields across twelve towns in both editions. The cumulative manifest contains
 405 distinct fields. All earlier corrections and evidence remain intact; the
